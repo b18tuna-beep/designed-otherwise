@@ -70,7 +70,7 @@ The cone has one more trick. On straight track, it also nudges the wheelset back
 Version three doesn't change the wheel. It changes what we can calculate. [none]
 Start with that nudge back toward the center. A displaced wheelset steers back to the middle, overshoots, steers back, and snakes from side to side. [3.1]
 A purely geometric weave. [3.1]
-George Stephenson, the English railway engineer, had already noticed it in eighteen twenty-one. [3.2, role?]
+George Stephenson, the English railway engineer, had already noticed it in eighteen twenty-one. [3.2, role: fact-checked]
 Edge-railway wheels are conical, he wrote, and the wheels alternately gain and lose ground on each other. [3.2]
 Which, he said, would cause an oscillatory but easy motion. [3.2]
 In eighteen fifty-five, Ferdinand Redtenbacher, an engineering professor at Karlsruhe, gave the first theoretical analysis of how a wheelset curves. [6.2, role: fact-checked]
