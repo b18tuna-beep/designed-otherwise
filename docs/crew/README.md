@@ -9,6 +9,7 @@ Each crew brief below is a specialist. Spawn it with the Agent tool, `model` as 
 | Topic pick, lineup, creative judgment, Michael's notes | showrunner (main chat) | Opus |
 | Research dossier | `research.md` | Sonnet |
 | Fact check (fresh agent, never the researcher) | `research.md` (check mode) | Sonnet |
+| Script and voice-over (cold open judged by the showrunner) | `script.md` | Sonnet |
 | Visual treatment before storyboarding | `art-director.md` | Sonnet |
 | Storyboard | `storyboard.md` | Sonnet |
 | Music picks | `music.md` | Haiku |
