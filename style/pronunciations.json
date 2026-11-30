@@ -1,5 +1,5 @@
 {
- "_note": "Kokoro (misaki) phoneme overrides, applied at synthesis only; the word check still uses the plain script. British phoneme set: Q = əʊ, A = eɪ, I = aɪ. Secondary stress on 'tane' keeps isobutane from drifting toward 'isobutene'. Békésy: Hungarian BAY-kay-shee (é = eɪ, s = ʃ). prestin: PRES-tin; the light second stress keeps it from collapsing to 'Preston'. braccia: Italian BRAH-cha (historical length unit). Joly: John Joly, JOH-lee (not 'Jolie'). Bramah: Joseph Bramah, BRAH-muh. Beau de Rochas: Alphonse Beau de Rochas, French, boh duh rosh-AH. P6: Klingel KLING-el; Redtenbacher REHD-ten-bah-ker (German ch approximated as k); Heumann HOY-man; Shinkansen shin-KAHN-sen; AAR2A / AAR1B spelled out letter by letter (AAR = ay ay ar, then two A / one B).",
+ "_note": "Kokoro (misaki) phoneme overrides, applied at synthesis only; the word check still uses the plain script. British phoneme set: Q = əʊ, A = eɪ, I = aɪ. Secondary stress on 'tane' keeps isobutane from drifting toward 'isobutene'. Békésy: Hungarian BAY-kay-shee (é = eɪ, s = ʃ). prestin: PRES-tin; the light second stress keeps it from collapsing to 'Preston'. braccia: Italian BRAH-cha (historical length unit). Joly: John Joly, JOH-lee (not 'Jolie'). Bramah: Joseph Bramah, BRAH-muh. Beau de Rochas: Alphonse Beau de Rochas, French, boh duh rosh-AH. P6: Klingel KLING-el; Redtenbacher REHD-ten-bah-ker (German ch approximated as k); Heumann HOY-man; Shinkansen shin-KAHN-sen; AAR2A / AAR1B spelled out letter by letter (AAR = ay ay ar, then two A / one B). Stephenson STEE-ven-son (George Stephenson, not 'Steffensen'); Wickens WIK-enz.",
  "isobutane": "ˌIsQbjˈuːtˌAn",
  "Békésy": "bˈAkAʃi",
  "prestin": "pɹˈɛsˌtɪn",
@@ -15,5 +15,7 @@
  "Heumann": "hˈɔɪmən",
  "Shinkansen": "ʃˈɪnkɑːnsˌɛn",
  "AAR2A": "ˌAˌAˈɑːtˈuːˈA",
- "AAR1B": "ˌAˌAˈɑːwˈʌnbˈiː"
+ "AAR1B": "ˌAˌAˈɑːwˈʌnbˈiː",
+ "Stephenson": "stˈiːvənsən",
+ "Wickens": "wˈɪkənz"
 }
