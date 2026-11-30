@@ -182,5 +182,66 @@
    "safe_wording": "A US patent filed in 1978 (granted 1980, inventor Thomas Aldington, US 4,230,043) says the flanges can be omitted without departing from the concept and that a rigid-axle coned wheelset rolls as a cone whose apex is at the centre of the curve.",
    "notes": "Google Patents page: filed 24 Mar 1978, granted 28 Oct 1980. 'A 1978 US patent' was wrong. Quotes confirmed. Moody supports only the shifting-wheelset geometry. The flangeless point is the patentee's claim, not evidence flangeless rail works; optional."
   }
- ]
+ ],
+ "script_v1_check": {
+  "date": "2026-11-30",
+  "role_lines": {
+   "Stephenson": {
+    "verdict": "PASS",
+    "sources": [
+     "Britannica",
+     "Science Museum Group"
+    ]
+   },
+   "Redtenbacher": {
+    "verdict": "FIX",
+    "wording": "an engineering professor at Karlsruhe",
+    "sources": [
+     "KIT",
+     "Deutsche Biographie"
+    ]
+   },
+   "Klingel": {
+    "verdict": "FIX",
+    "wording": "an engineer called Klingel, writing in Karlsruhe",
+    "sources": [
+     "Organ 1883 byline (single source)"
+    ]
+   },
+   "Carter": {
+    "verdict": "PASS",
+    "wording": "a British engineer",
+    "sources": [
+     "Grace's Guide",
+     "Royal Society Making Science"
+    ]
+   },
+   "Heumann": {
+    "verdict": "FIX",
+    "wording": "a German engineering professor named Heumann",
+    "sources": [
+     "Organ 1937 byline",
+     "TRID Railway Gazette 1965"
+    ]
+   },
+   "Wickens": {
+    "verdict": "PASS",
+    "sources": [
+     "Handbook chapter",
+     "Science Museum Group oral history"
+    ]
+   }
+  },
+  "other_fixes": [
+   "S1 steers on most bends",
+   "S4 one-kilometer radius, in this example",
+   "S8 a better wheel",
+   "S4 Brunel 1838 attributed, small movements"
+  ],
+  "counts": {
+   "role_PASS": 3,
+   "role_FIX": 3,
+   "other_FIX": 4
+  }
+ }
 }
