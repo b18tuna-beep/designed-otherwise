@@ -1,85 +1,89 @@
-Next time you're on a train, or waiting at a crossing while one goes by, look at the wheels.
-They look like flat rollers. They aren't.
-Each one is a cone, sloping about one part in twenty.
-That slope does the steering on most bends, with no sensor and no motor.
-But the same slope makes every wheelset weave from side to side, and it's one reason a train can't just go as fast as it likes.
-So today we're reading the wheel's patch notes. Six versions. And every fix is the next version's bug.
-Version zero is the wheel you'd design first. A plain cylinder. Flat tread, no lip.
+The lip on a train wheel is not what keeps it on the track.
+Not on most bends. There, the lip is only the backup.
+Something quieter does the work.
+In our sums, a difference of under a millimeter between the two wheels.
+No sensor. No motor.
+And that quiet fix has a catch.
+Past a certain speed, the fix becomes the problem.
+So today, the wheel's patch notes. Six versions.
+And every fix is the next version's bug.
+Version zero is the wheel you'd draw first. A plain drum. No lip.
 Both wheels are fixed to one axle, so they always turn at the same rate.
 But on a curve, the outer rail is longer than the inner one.
 Same turn rate, different distances. With equal-size wheels, one of them has to slip.
-And a plain cylinder gives no steering at all. If it drifts to one side, nothing pulls it back.
+And a plain drum gives no steering at all. If it drifts to one side, nothing pulls it back.
 Known issues: it slips, and it can't steer.
 Version one adds a lip on the inner edge of each wheel. The flange.
-It's there to keep the train on the track.
+It's there to stop the wheel running off the edge. Remember that job.
 But on a tight curve, the flange has to take the load.
-And a flange rubbing on a rail dissipates a lot of energy, mostly as heat and noise.
-So version one works, but only by touching. Known issues: heat, noise, wasted energy.
+And a flange rubbing on a rail turns a lot of energy into heat and noise.
+So version one works, but only by touching.
 Version two changes the shape of the tread.
-It's no longer flat. It's wider on the inside, next to the flange, and it tapers toward the outside. A cone.
+Wider next to the flange. Narrower toward the outside. A cone.
 The usual slope is about one in twenty.
-By eighteen twenty-one, this cone was already well established on the early railways. One standard history of the subject says nobody knows when it was first introduced.
+By eighteen twenty-one, the cone was already well established on the early railways. Even the standard history can't say when it began.
 Now watch what it does in a curve.
-The train swings toward the outside of the bend, and the whole wheelset drifts that way with it.
+The train swings toward the outside of the bend. The wheelset drifts with it.
 That puts the outer wheel on a wider part of its cone, and the inner wheel on a narrower part.
-So the outer wheel covers more ground with every turn, the inner wheel covers less, and both still turn at the same rate.
+The outer wheel covers more ground per turn. The inner covers less. Same axle, same turn rate.
 A car needs a differential gear to do that. A train gets it from a shape.
 No sensor. No motor. No moving part.
-Let's put numbers on it. These are a worked example, with assumed figures, not any particular train.
-A wheel about thirty-six inches across. Contact points about one and a half meters apart. A slope of one in twenty.
-On a curve with a radius of one kilometer, the wheelset only has to shift sideways by about seven millimeters.
-And the difference in radius between the two wheels, the part that does the steering, is about seven tenths of a millimeter.
-Under one millimeter. In this example, that's all it takes to steer around a curve with a one-kilometer radius.
-And all of this happens at a patch of contact about the size of a coin.
-On a loaded North American freight car, each wheel carries about thirty-six thousand pounds through it.
-So where did the flange go? It's still there, but now it's the backup.
-For small movements, the cone does the guiding. The engineer Brunel was describing it that way in eighteen thirty-eight.
-On sharper curves, switches and crossings, the flange becomes essential. And in the tightest curves, flange contact can't be avoided.
+Let's put numbers on it. This is a worked example, with assumed figures. Not any particular train.
+Take a wheel about three feet across. Contact points about five feet apart. One in twenty.
+Round a bend a kilometer in radius, the wheels shift sideways about seven millimeters.
+And the outer wheel ends up rolling on a circle under a millimeter bigger than the inner one. In this example, that's the whole steering.
+All of that rides on a patch the size of a coin.
+On a loaded North American freight car, about thirty-six thousand pounds a wheel.
+So the lip from version one lost its main job. It's still there, but now it's the backup.
+For small movements, the cone does the guiding. The engineer Brunel described it that way in eighteen thirty-eight.
+On sharper bends and switches, the flange takes over. In the tightest bends, there's no avoiding it.
 The cone has one more trick. On straight track, it also nudges the wheelset back toward the center.
 Version three doesn't change the wheel. It changes what we can calculate.
-Start with that nudge back toward the center. A displaced wheelset steers back to the middle, overshoots, steers back, and snakes from side to side.
+Start with that nudge. Push the wheelset off center and it steers back. Overshoots. Steers back again. It snakes.
 A purely geometric weave.
-George Stephenson, the English railway engineer, had already noticed it in eighteen twenty-one.
+George Stephenson, an English railway engineer, noticed it in eighteen twenty-one.
 Edge-railway wheels are conical, he wrote, and the wheels alternately gain and lose ground on each other.
-Which, he said, would cause an oscillatory but easy motion.
-In eighteen fifty-five, Ferdinand Redtenbacher, an engineering professor at Karlsruhe, gave the first theoretical analysis of how a wheelset curves.
-That's where the seven millimeters came from. The sideways shift depends on the wheel's radius, half the spacing between the contact points, the radius of the curve, and the taper.
-A bigger taper, or a gentler curve, means a smaller shift.
-Then, in eighteen eighty-three, an engineer called Klingel, writing in Karlsruhe, gave the first mathematical analysis of the weave on straight track.
-His result: the length of one full weave depends on the wheel radius, the spacing, and the taper.
-More taper, shorter and quicker weave.
-With our example figures, a one in twenty slope gives a weave about sixteen and a half meters long. At one in forty, about twenty-three meters.
+The result, he said, would be an oscillatory but easy motion.
+Eighteen fifty-five. Ferdinand Redtenbacher, an engineering professor at Karlsruhe, gives the first theoretical analysis of how a wheelset curves.
+Tighter bend, bigger shift. That's where our seven millimeters came from.
+Eighteen eighty-three. An engineer called Klingel, writing in Karlsruhe, gives the first mathematical analysis of the weave on straight track.
+More taper, a shorter, quicker weave.
+With our example figures, one in twenty gives a weave about sixteen and a half meters long.
 At a hundred kilometers an hour, that's about one point seven weaves every second.
 Sixty-two years between seeing the weave and being able to calculate it.
-Below a certain speed, the weave dies away. Above it, the weave stops dying out and starts to grow.
+Below a certain speed, the weave dies away. Above it, the weave grows.
 That critical speed limits how fast steel-wheeled trains can run.
-It's been a problem since the early railways. Early short-wheelbase coaches were reputed to hunt violently at any speed.
-Hunting is what the weave is called once you add the forces between wheel and rail, the creep forces.
+It's been a problem since the early railways. Early coaches with short wheelbases were reputed to hunt violently at any speed.
+Add the forces between steel and steel, and the weave gets a name: hunting.
 Same cone. The shape that steers the train is the shape that makes it weave.
-So what taper do you pick?
+So what taper do you pick? Any number you pick costs you something.
 A bigger taper steers round tighter curves without the flange touching. But it's less stable at speed.
 A smaller taper is stable at speed, but needs the flange sooner in a curve.
-More taper makes hunting worse. It raises the creep forces that cause it, and it lowers the speed at which hunting starts.
-A. H. Wickens, a former research director at British Railways, who wrote a history of railway vehicle dynamics, calls this the fundamental conflict between stability and curving.
-Some high-speed lines use one in forty instead, half the taper.
-Japan's long endurance test of Shinkansen cars at two hundred and forty kilometers an hour used wheels with exactly that one in forty cone.
-The wheel isn't left to cope alone, either. The truck, the frame that holds the wheelsets, and its suspension, are designed to raise the speed at which hunting starts.
+More taper makes hunting worse. It raises the forces that cause it, and it lowers the speed at which hunting starts.
+A. H. Wickens, who ran research at British Railways, calls this the fundamental conflict between stability and curving.
+Some high-speed lines use one in forty instead. Half the taper.
+Japan tested Shinkansen cars at two hundred and forty kilometers an hour on wheels with a one in forty taper.
+The frame that holds the wheels is built to help too. It raises the speed where hunting starts.
 Known issues: whatever taper you choose, the wheel won't keep it.
 A pure cone doesn't stay a cone.
 The tread wears quickly, and settles into a hollow shape.
-And a worn wheel steers and hunts differently from a new one. A hollowed tread can act like a much steeper cone, which lowers the speed at which hunting starts.
+A worn wheel steers differently.
+A hollow tread can act like a much steeper cone, so hunting starts at a lower speed.
 So in nineteen thirty-seven, a German engineering professor named Heumann suggested something strange.
-Stop making wheels with the purely coned treads then standard. Make them close to the fully worn shape instead.
+Don't build pure cones, he said. Build something close to the fully worn shape.
 Design the wheel to look like an old one.
-The AAR2A, the main freight wheel profile in North America since January twenty twenty, started from measured wheels and rails that had worn in service.
-In service tests, it wore its tread about forty percent less than the older AAR1B profile.
+The main freight wheel in North America is called the AAR2A. It's been the standard since January twenty twenty.
+Its designers started from wheels and rails that had already worn in service.
+In service tests, it wore its tread about forty percent less than the older AAR1B.
 And it spreads the wear more evenly across flange and tread.
 Worn wheel shapes are often similar, but they don't converge on a single shape across fleets.
 Known issues: the bargain is never closed.
 That's the patch history.
-A cone, sloping about one in twenty, steers a loaded train round a bend with no sensor, no motor, and no computer.
-The price is a weave that grows with speed.
-More taper, tighter curves, less stability. Less taper, the other way round.
+A cone, sloping about one in twenty, steers a loaded train round a bend.
+No sensor. No motor. No computer.
+The cone steers the train. The cone is also the problem. The price is a weave that grows with speed.
+Steeper, you can take tighter bends. Shallower, you can go faster.
 A better wheel isn't the sharp new cone. It's one designed to look worn.
+And the lip you thought was holding the train on? It's the backup.
 That's the wheel under a train. Designed otherwise.
 Next time on Designed Otherwise.
