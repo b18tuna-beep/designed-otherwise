@@ -1,0 +1,1561 @@
+[
+ {
+  "id": "1.1",
+  "beat": 1,
+  "claim": "GPS satellite clocks, if left alone, would run about 38 microseconds per day faster than identical clocks on the ground.",
+  "numbers": [
+   {
+    "value": "about 38",
+    "unit": "microseconds per day",
+    "context": "net"
+   }
+  ],
+  "status": "supported",
+  "sources": [
+   {
+    "title": "Putting Einstein to the Test With the World's Most Accurate Clocks (G. Popkin, 25 Feb 2026)",
+    "publisher": "NIST Taking Measure",
+    "url": "https://www.nist.gov/blogs/taking-measure/putting-einstein-test-worlds-most-accurate-clocks",
+    "type": "government",
+    "quote": "GPS clocks run 38 microseconds per day faster than Earth clocks",
+    "locator": "body",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   },
+   {
+    "title": "Introduction to GPS and other GNSS (M. Moreau, L. Winternitz, NASA GSFC, 2012)",
+    "publisher": "NASA via NTRS",
+    "url": "https://ntrs.nasa.gov/api/citations/20120010317/downloads/20120010317.pdf",
+    "type": "government",
+    "quote": "Without this offset, GPS satellite clocks would gain ~38 microseconds per day relative to clocks on the ground",
+    "locator": "Relativity slide",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   },
+   {
+    "title": "GPS and relativity (Astronomy 162, Unit 5; R. W. Pogge)",
+    "publisher": "Ohio State University astronomy",
+    "url": "https://www.astronomy.ohio-state.edu/pogge.1/Ast162/Unit5/gps",
+    "type": "course",
+    "quote": "Satellite clocks run about 38 microseconds per day faster than identical ground clocks (45 - 7)",
+    "locator": "fetch summary; direct quote not captured",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   },
+   {
+    "title": "The Satellite Clock (GEOG 862, GPS and GNSS for Geospatial Professionals)",
+    "publisher": "Penn State e-Education",
+    "url": "https://www.e-education.psu.edu/geog862/node/1714",
+    "type": "course",
+    "quote": "appear to run faster by about 38 microseconds a day",
+    "locator": "Relativity",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   }
+  ]
+ },
+ {
+  "id": "1.2",
+  "beat": 1,
+  "claim": "The 38 microseconds is the net of two opposite effects: orbital speed (special relativity) slows the clocks by about 7 microseconds per day, and weaker gravity at altitude (general relativity) speeds them up by about 45 microseconds per day.",
+  "numbers": [
+   {
+    "value": "about 7",
+    "unit": "microseconds per day",
+    "context": "special relativity, slower"
+   },
+   {
+    "value": "about 45",
+    "unit": "microseconds per day",
+    "context": "general relativity, faster"
+   },
+   {
+    "value": "about 38",
+    "unit": "microseconds per day",
+    "context": "net"
+   }
+  ],
+  "status": "supported",
+  "sources": [
+   {
+    "title": "Putting Einstein to the Test With the World's Most Accurate Clocks (G. Popkin, 25 Feb 2026)",
+    "publisher": "NIST Taking Measure",
+    "url": "https://www.nist.gov/blogs/taking-measure/putting-einstein-test-worlds-most-accurate-clocks",
+    "type": "government",
+    "quote": "special relativity indicates they should fall behind earthbound clocks by seven microseconds; lower gravity ... should speed them up by 45 microseconds per day",
+    "locator": "body",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   },
+   {
+    "title": "GPS and relativity (Astronomy 162, Unit 5; R. W. Pogge)",
+    "publisher": "Ohio State University astronomy",
+    "url": "https://www.astronomy.ohio-state.edu/pogge.1/Ast162/Unit5/gps",
+    "type": "course",
+    "quote": "~7 us/day slower from motion, ~45 us/day faster from weaker gravity",
+    "locator": "fetch summary",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   },
+   {
+    "title": "Introducing Relativity in Global Navigation Satellite Systems (J.-F. Pascual-Sanchez, arXiv gr-qc/0507121, 2005)",
+    "publisher": "arXiv",
+    "url": "https://arxiv.org/pdf/gr-qc/0507121",
+    "type": "paper",
+    "quote": "goes ahead about 45.7 us/d (gravitational term); Doppler term 7,100 ns/d; net -38.58 us/d (Eq. 23)",
+    "locator": "Sec. on net offset",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   }
+  ],
+  "note": "Pascual-Sanchez says 45.7 and 7.1; NIST says 45 and 7. Say 'about 45' and 'about 7'. General relativity wins by a ratio of roughly 6 to 1."
+ },
+ {
+  "id": "1.3",
+  "beat": 1,
+  "claim": "Before launch the satellite clock is deliberately set slow: its frequency is lowered by a fractional offset of about 4.46 parts in ten billion (negative), so the nominal 10.23 MHz becomes about 10.22999999543 MHz.",
+  "numbers": [
+   {
+    "value": "about -4.46e-10",
+    "unit": "fractional",
+    "context": "offset"
+   },
+   {
+    "value": "10.23",
+    "unit": "MHz",
+    "context": "nominal"
+   },
+   {
+    "value": "10.22999999543",
+    "unit": "MHz",
+    "context": "as set on the ground"
+   }
+  ],
+  "status": "supported",
+  "sources": [
+   {
+    "title": "Relativity in the Global Positioning System (N. Ashby, Living Reviews in Relativity 6, 1, 2003)",
+    "publisher": "Springer / Living Reviews",
+    "url": "https://link.springer.com/article/10.12942%2Flrr-2003-1",
+    "type": "peer-reviewed",
+    "quote": "[1 - 4.4647 x 10^-10] x 10.23 MHz = 10.229999995 43 MHz",
+    "locator": "Sec. 5 after Eq. 35",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   },
+   {
+    "title": "IS-GPS-200N Navstar GPS Space Segment / User Segment L1 Interfaces",
+    "publisher": "GPS.gov (US Space Force / GPS Directorate)",
+    "url": "https://www.gps.gov/technical/icwg/IS-GPS-200N.pdf",
+    "type": "government",
+    "quote": "This is equal to 10.2299999954326 MHz.",
+    "locator": "Sec. 3.3.1.1 Frequency Plan",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   },
+   {
+    "title": "Timekeeping and Time Dissemination in a Distributed Space-Based Clock Ensemble (Francis et al., 34th PTTI)",
+    "publisher": "tf.nist.gov (PTTI proceedings)",
+    "url": "https://tf.nist.gov/general/pdf/1869.pdf",
+    "type": "paper",
+    "quote": "the clock is given a fractional rate offset prior to launch of -4.465 x 10^-10 from its nominal frequency of exactly 10.23 MHz",
+    "locator": "text on clock offset",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   },
+   {
+    "title": "The Satellite Clock (GEOG 862, GPS and GNSS for Geospatial Professionals)",
+    "publisher": "Penn State e-Education",
+    "url": "https://www.e-education.psu.edu/geog862/node/1714",
+    "type": "course",
+    "quote": "set to 10.22999999543 MHz before they are launched",
+    "locator": "Frequency offset",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   }
+  ],
+  "note": "Last digits of the fractional offset differ: Ashby LRR 4.4647, Ashby Physics Today 4.4645, NASA 4.46475, PTTI 4.465. Use 'about 4.46 parts in ten billion' and the 10.22999999543 MHz figure (three sources agree). The IS-GPS-200 figure 10.2299999954326 is the same number to more digits."
+ },
+ {
+  "id": "1.4",
+  "beat": 1,
+  "claim": "The offset makes the clock tick correctly as seen from the ground: once it is in orbit, where it would otherwise run fast, it appears to tick at the nominal 10.23 MHz.",
+  "numbers": [],
+  "status": "supported",
+  "sources": [
+   {
+    "title": "The Satellite Clock (GEOG 862, GPS and GNSS for Geospatial Professionals)",
+    "publisher": "Penn State e-Education",
+    "url": "https://www.e-education.psu.edu/geog862/node/1714",
+    "type": "course",
+    "quote": "The satellite clocks are pre-set to a slightly lower frequency so they produce the nominal 10.23 MHz once in orbit (fetch summary of 'set to 10.22999999543 MHz before they are launched')",
+    "locator": "Frequency offset",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   },
+   {
+    "title": "Introduction to GPS and other GNSS (M. Moreau, L. Winternitz, NASA GSFC, 2012)",
+    "publisher": "NASA via NTRS",
+    "url": "https://ntrs.nasa.gov/api/citations/20120010317/downloads/20120010317.pdf",
+    "type": "government",
+    "quote": "a fixed fractional frequency offset of -4.46475x10-10 to compensate for relativistic effects",
+    "locator": "Relativity slide",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   },
+   {
+    "title": "Timekeeping and Time Dissemination in a Distributed Space-Based Clock Ensemble (Francis et al., 34th PTTI)",
+    "publisher": "tf.nist.gov (PTTI proceedings)",
+    "url": "https://tf.nist.gov/general/pdf/1869.pdf",
+    "type": "paper",
+    "quote": "satellite clock appears to run fast by approximately 38 us per day relative to a similar clock on the geoid",
+    "locator": "text",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   }
+  ],
+  "note": "Wording risk: the clock is not 'wrong'; it is set off-nominal on the ground so it is right in orbit. The mechanism is a frequency synthesizer in the payload (Ashby 1997, 2003), not a differently built oscillator."
+ },
+ {
+  "id": "1.5",
+  "beat": 1,
+  "claim": "The satellite carries atomic clocks (rubidium or cesium).",
+  "numbers": [],
+  "status": "supported",
+  "sources": [
+   {
+    "title": "Introduction to GPS and other GNSS (M. Moreau, L. Winternitz, NASA GSFC, 2012)",
+    "publisher": "NASA via NTRS",
+    "url": "https://ntrs.nasa.gov/api/citations/20120010317/downloads/20120010317.pdf",
+    "type": "government",
+    "quote": "GPS satellites carry redundant rubidium or cesium oscillators (or a combination)",
+    "locator": "slide",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   },
+   {
+    "title": "Global Positioning System (NASA SCaN GPS page)",
+    "publisher": "NASA",
+    "url": "https://www.nasa.gov/directorates/somd/space-communications-navigation-program/gps/",
+    "type": "government",
+    "quote": "redundant atomic clocks",
+    "locator": "How GPS works",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   },
+   {
+    "title": "Putting Einstein to the Test With the World's Most Accurate Clocks (G. Popkin, 25 Feb 2026)",
+    "publisher": "NIST Taking Measure",
+    "url": "https://www.nist.gov/blogs/taking-measure/putting-einstein-test-worlds-most-accurate-clocks",
+    "type": "government",
+    "quote": "GPS satellites all carry atomic clocks",
+    "locator": "body",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   }
+  ]
+ },
+ {
+  "id": "2.1",
+  "beat": 2,
+  "claim": "One nanosecond of timing error is about 30 centimetres of ranging error, because radio signals travel at the speed of light.",
+  "numbers": [
+   {
+    "value": "1",
+    "unit": "ns",
+    "context": "30 cm"
+   }
+  ],
+  "status": "supported",
+  "sources": [
+   {
+    "title": "Relativity in the Global Positioning System (N. Ashby, Living Reviews in Relativity 6, 1, 2003)",
+    "publisher": "Springer / Living Reviews",
+    "url": "https://link.springer.com/article/10.12942%2Flrr-2003-1",
+    "type": "peer-reviewed",
+    "quote": "Timing errors of one ns will lead to positioning errors of the order of 30 cm.",
+    "locator": "Sec. 1",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   },
+   {
+    "title": "Introducing Relativity in Global Navigation Satellite Systems (J.-F. Pascual-Sanchez, arXiv gr-qc/0507121, 2005)",
+    "publisher": "arXiv",
+    "url": "https://arxiv.org/pdf/gr-qc/0507121",
+    "type": "paper",
+    "quote": "in one nanosecond an electromagnetic signal travels about 30 cm",
+    "locator": "text",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   }
+  ]
+ },
+ {
+  "id": "2.2",
+  "beat": 2,
+  "claim": "If the relativistic rate offset were not applied, the satellite clock errors would build up to navigation errors of more than 10 kilometres in one day (Ashby and Pascual-Sanchez say more than 11 km; Pogge says about 10 km).",
+  "numbers": [
+   {
+    "value": "more than 10",
+    "unit": "km per day",
+    "context": "uncorrected position error"
+   }
+  ],
+  "status": "supported",
+  "sources": [
+   {
+    "title": "Relativity and the Global Positioning System (N. Ashby, Physics Today 55(5), May 2002)",
+    "publisher": "AIP Physics Today",
+    "url": "https://aip.brightspotcdn.com/PTO.v55.i5.41_1.online.pdf",
+    "type": "peer-reviewed",
+    "quote": "satellite clock errors building up in just one day would cause navigational errors of more than 11 km",
+    "locator": "Physics Today",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   },
+   {
+    "title": "Introducing Relativity in Global Navigation Satellite Systems (J.-F. Pascual-Sanchez, arXiv gr-qc/0507121, 2005)",
+    "publisher": "arXiv",
+    "url": "https://arxiv.org/pdf/gr-qc/0507121",
+    "type": "paper",
+    "quote": "produce an error of more than 11 km in the horizontal positioning of the receiver",
+    "locator": "text",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   },
+   {
+    "title": "GPS and relativity (Astronomy 162, Unit 5; R. W. Pogge)",
+    "publisher": "Ohio State University astronomy",
+    "url": "https://www.astronomy.ohio-state.edu/pogge.1/Ast162/Unit5/gps",
+    "type": "course",
+    "quote": "errors in global positions would continue to accumulate at a rate of about 10 kilometers each day",
+    "locator": "text",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   }
+  ],
+  "note": "Conflict 10 vs 11. Check: 38.6 us x c = 11.6 km (my arithmetic). Script says 'more than 10 kilometres a day'. Ashby (Physics Today and UW copy) is one source."
+ },
+ {
+  "id": "2.3",
+  "beat": 2,
+  "claim": "Derived: the uncorrected drift is a steady rate of about 4.5 parts in ten billion, so it grows about 13 centimetres of range error per second and about 8 metres per minute.",
+  "numbers": [
+   {
+    "value": "0.13",
+    "unit": "m per s",
+    "context": "derived: 4.4647e-10 x 299792458 m/s"
+   },
+   {
+    "value": "8",
+    "unit": "m per min",
+    "context": "derived"
+   }
+  ],
+  "status": "derived",
+  "sources": [
+   {
+    "title": "Relativity in the Global Positioning System (N. Ashby, Living Reviews in Relativity 6, 1, 2003)",
+    "publisher": "Springer / Living Reviews",
+    "url": "https://link.springer.com/article/10.12942%2Flrr-2003-1",
+    "type": "peer-reviewed",
+    "quote": "net fractional offset -4.4647 x 10^-10 (Eq. 35)",
+    "locator": "Sec. 5",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   },
+   {
+    "title": "Relativity in the Global Positioning System (N. Ashby, Living Reviews in Relativity 6, 1, 2003)",
+    "publisher": "Springer / Living Reviews",
+    "url": "https://link.springer.com/article/10.12942%2Flrr-2003-1",
+    "type": "peer-reviewed",
+    "quote": "Timing errors of one ns will lead to positioning errors of the order of 30 cm.",
+    "locator": "Sec. 1",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   }
+  ],
+  "note": "Arithmetic by the researcher from a sourced rate and c; the fact check should recompute. Needed for the 'how fast does it grow' beat."
+ },
+ {
+  "id": "2.4",
+  "beat": 2,
+  "claim": "GPS.gov quotes a worst-case signal-in-space pseudorange accuracy of 7.8 metres (95%), so about a minute of uncorrected relativistic drift (about 8 m) would use up the entire error budget.",
+  "numbers": [
+   {
+    "value": "7.8",
+    "unit": "m",
+    "context": "95% worst-case user range error"
+   }
+  ],
+  "status": "derived",
+  "sources": [
+   {
+    "title": "GPS Accuracy",
+    "publisher": "GPS.gov",
+    "url": "https://www.gps.gov/systems/gps/performance/accuracy/",
+    "type": "government",
+    "quote": "worst case pseudorange accuracy of 7.8 meters at a 95% confidence level",
+    "locator": "GPS accuracy page",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   },
+   {
+    "title": "Article spotlight: David Kaiser on GPS and general relativity (W. Thomas, AIP History Weekly)",
+    "publisher": "AIP",
+    "url": "https://www.aip.org/history/kaiser-gps-gr",
+    "type": "article",
+    "quote": "compounding error that would exhaust the system's error budget within seconds (Alley, per Kaiser)",
+    "locator": "summary of Kaiser, Alley paragraph",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   }
+  ],
+  "note": "The 'about a minute' is derived (2.3 divided into 7.8 m); AIP/Kaiser say 'within seconds'. Conflict in how loosely 'budget' is defined; script uses 'about a minute' or 'minutes', not seconds."
+ },
+ {
+  "id": "3.1",
+  "beat": 3,
+  "claim": "In the late 1960s Carroll Alley applied John Cocke's 1966 relativistic clock analysis to GPS and predicted orbiting clocks would tick about 445 trillionths faster than ground clocks; some project engineers doubted the effect was real.",
+  "numbers": [
+   {
+    "value": "445",
+    "unit": "parts in 10^12",
+    "context": "predicted rate offset"
+   }
+  ],
+  "status": "supported",
+  "sources": [
+   {
+    "title": "Secret Clocks: The U.S. Military, Einstein's Relativity, and GPS (D. Kaiser, Hist. Stud. Nat. Sci., 2026)",
+    "publisher": "MIT",
+    "url": "https://web.mit.edu/dikaiser/www/Kaiser.SecretClocks.HSNS(2026).pdf",
+    "type": "peer-reviewed",
+    "quote": "orbiting clocks would tick '445 trillionths faster'; 'Some project engineers remained skeptical that any esoteric effects from relativity could be relevant'",
+    "locator": "pp. 226-228",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   },
+   {
+    "title": "Article spotlight: David Kaiser on GPS and general relativity (W. Thomas, AIP History Weekly)",
+    "publisher": "AIP",
+    "url": "https://www.aip.org/history/kaiser-gps-gr",
+    "type": "article",
+    "quote": "Late 1960s: Carroll Alley ... found orbiting clocks would run about 445 trillionths faster than ground clocks",
+    "locator": "summary",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   }
+  ],
+  "note": "Kaiser and AIP are one source family (AIP summarises Kaiser). Second independent source for the skepticism not yet found."
+ },
+ {
+  "id": "3.2",
+  "beat": 3,
+  "claim": "The first purpose-built GPS satellite, NTS-2, launched in June 1977 carrying the first cesium clock in orbit. Its clock ran uncorrected for about 20 days to measure its rate, then a frequency synthesizer was switched on.",
+  "numbers": [
+   {
+    "value": "June 1977",
+    "unit": "date",
+    "context": "launch"
+   },
+   {
+    "value": "about 20",
+    "unit": "days",
+    "context": "uncorrected measuring period"
+   }
+  ],
+  "status": "supported",
+  "sources": [
+   {
+    "title": "General relativity in the global positioning system (N. Ashby, Matters of Gravity no. 9, Spring 1997)",
+    "publisher": "APS Topical Group on Gravitation",
+    "url": "https://arxiv.org/pdf/gr-qc/9702010",
+    "type": "newsletter",
+    "quote": "first NTS-2 satellite launched in June 1977, carrying the first Cesium clock placed in orbit; the clock ran for about 20 days before the frequency synthesizer was turned on",
+    "locator": "Matters of Gravity no. 9",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   },
+   {
+    "title": "Relativity in the Global Positioning System (N. Ashby, Living Reviews in Relativity 6, 1, 2003)",
+    "publisher": "Springer / Living Reviews",
+    "url": "https://link.springer.com/article/10.12942%2Flrr-2003-1",
+    "type": "peer-reviewed",
+    "quote": "was operated for about 20 days to measure its clock rate before turning on the synthesizer",
+    "locator": "Sec. 5",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   },
+   {
+    "title": "Secret Clocks: The U.S. Military, Einstein's Relativity, and GPS (D. Kaiser, Hist. Stud. Nat. Sci., 2026)",
+    "publisher": "MIT",
+    "url": "https://web.mit.edu/dikaiser/www/Kaiser.SecretClocks.HSNS(2026).pdf",
+    "type": "peer-reviewed",
+    "quote": "NTS-2 launched from Vandenberg Air Force Base in June 1977; engineers included a switch",
+    "locator": "pp. 225, 228",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   }
+  ]
+ },
+ {
+  "id": "3.3",
+  "beat": 3,
+  "claim": "The NTS-2 measurement came out at +442.5 parts in 10^12 against a prediction of about 445 to 446.5: a match to within about half a percent.",
+  "numbers": [
+   {
+    "value": "442.5",
+    "unit": "parts in 10^12",
+    "context": "measured"
+   },
+   {
+    "value": "445 or 446.5",
+    "unit": "parts in 10^12",
+    "context": "predicted (sources differ)"
+   },
+   {
+    "value": "0.56",
+    "unit": "percent",
+    "context": "Kaiser: 'within just 0.56%'"
+   }
+  ],
+  "status": "supported",
+  "sources": [
+   {
+    "title": "General relativity in the global positioning system (N. Ashby, Matters of Gravity no. 9, Spring 1997)",
+    "publisher": "APS Topical Group on Gravitation",
+    "url": "https://arxiv.org/pdf/gr-qc/9702010",
+    "type": "newsletter",
+    "quote": "The frequency measured during that interval was +442.5 parts in 10^12 faster than clocks on the ground",
+    "locator": "text",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   },
+   {
+    "title": "Relativity in the Global Positioning System (N. Ashby, Living Reviews in Relativity 6, 1, 2003)",
+    "publisher": "Springer / Living Reviews",
+    "url": "https://link.springer.com/article/10.12942%2Flrr-2003-1",
+    "type": "peer-reviewed",
+    "quote": "The measured shift was +442.5 parts in 10^12 against a predicted +446.5",
+    "locator": "Sec. 5",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   },
+   {
+    "title": "Secret Clocks: The U.S. Military, Einstein's Relativity, and GPS (D. Kaiser, Hist. Stud. Nat. Sci., 2026)",
+    "publisher": "MIT",
+    "url": "https://web.mit.edu/dikaiser/www/Kaiser.SecretClocks.HSNS(2026).pdf",
+    "type": "peer-reviewed",
+    "quote": "NTS-2 showed the clock ticking faster by 442.5 parts per trillion, 'to within just 0.56%' of the prediction",
+    "locator": "p. 228",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   }
+  ],
+  "note": "Predicted figure differs: Kaiser 445 (Alley), Ashby 446.5. Say 'within about half a percent' or omit prediction."
+ },
+ {
+  "id": "3.4",
+  "beat": 3,
+  "claim": "The relativity correction was built in as a switch so it could be tested rather than assumed: if the effect had not been real, the controllers could leave it off.",
+  "numbers": [],
+  "status": "supported",
+  "sources": [
+   {
+    "title": "Article spotlight: David Kaiser on GPS and general relativity (W. Thomas, AIP History Weekly)",
+    "publisher": "AIP",
+    "url": "https://www.aip.org/history/kaiser-gps-gr",
+    "type": "article",
+    "quote": "NTS-2 had a switch to turn the relativity correction on or off, because some people doubted the effect was real",
+    "locator": "summary",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   },
+   {
+    "title": "Secret Clocks: The U.S. Military, Einstein's Relativity, and GPS (D. Kaiser, Hist. Stud. Nat. Sci., 2026)",
+    "publisher": "MIT",
+    "url": "https://web.mit.edu/dikaiser/www/Kaiser.SecretClocks.HSNS(2026).pdf",
+    "type": "peer-reviewed",
+    "quote": "The engineers included a switch that let ground controllers command the onboard computer to change its reported clock rate by a preset amount",
+    "locator": "p. 228",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   },
+   {
+    "title": "General relativity in the global positioning system (N. Ashby, Matters of Gravity no. 9, Spring 1997)",
+    "publisher": "APS Topical Group on Gravitation",
+    "url": "https://arxiv.org/pdf/gr-qc/9702010",
+    "type": "newsletter",
+    "quote": "the synthesizer could be turned on bringing the clock to the coordinate rate necessary for operation",
+    "locator": "text",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   }
+  ],
+  "note": "Kaiser describes the switch as a command to the onboard computer (reported rate); Ashby describes a frequency synthesizer. Script: 'a switch', not 'a synthesizer switch'."
+ },
+ {
+  "id": "3.5",
+  "beat": 3,
+  "claim": "In 1971 Hafele and Keating flew four cesium clocks around the world on airliners, eastward and westward, and found tiny gains and losses matching relativity: predicted -40 and +275 ns, measured -59 and +273 ns.",
+  "numbers": [
+   {
+    "value": "-59 / +273",
+    "unit": "ns",
+    "context": "observed east / west"
+   },
+   {
+    "value": "-40 / +275",
+    "unit": "ns",
+    "context": "predicted"
+   }
+  ],
+  "status": "supported",
+  "sources": [
+   {
+    "title": "USNO Marks 50 Year Anniversary of Breakthrough Relativity Experiment (15 Oct 2021)",
+    "publisher": "US Navy / DVIDS",
+    "url": "https://www.dvidshub.net/news/printable/407785",
+    "type": "government",
+    "quote": "They measured a 59 +/-10 ns loss and a 273 +/-7 ns gain; predicted 40 +/-23 ns loss and 275 +/-21 ns gain",
+    "locator": "USNO article",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   },
+   {
+    "title": "Hafele and Keating Experiment",
+    "publisher": "HyperPhysics (Georgia State)",
+    "url": "https://hyperphysics.gsu.edu/hbase/Relativ/airtim.html",
+    "type": "reference",
+    "quote": "flying clocks lost 59+/-10 ns eastward and gained 273+/-7 ns westward",
+    "locator": "table",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   }
+  ],
+  "note": "Optional. HyperPhysics list gives westward error as +/-21 in one place; use only central values. Not part of the GPS design history; use at most as a one-line aside."
+ },
+ {
+  "id": "3.6",
+  "beat": 3,
+  "claim": "NTS-2 was a test satellite; GPS satellites then used the same approach: apply the offset on the ground before launch (the switch was not needed).",
+  "numbers": [],
+  "status": "needs_check",
+  "sources": [
+   {
+    "title": "Relativity in the Global Positioning System (N. Ashby, Living Reviews in Relativity 6, 1, 2003)",
+    "publisher": "Springer / Living Reviews",
+    "url": "https://link.springer.com/article/10.12942%2Flrr-2003-1",
+    "type": "peer-reviewed",
+    "quote": "synthesizer built so it could be activated if the predicted relativistic rate was confirmed",
+    "locator": "Sec. 5",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   },
+   {
+    "title": "Introduction to GPS and other GNSS (M. Moreau, L. Winternitz, NASA GSFC, 2012)",
+    "publisher": "NASA via NTRS",
+    "url": "https://ntrs.nasa.gov/api/citations/20120010317/downloads/20120010317.pdf",
+    "type": "government",
+    "quote": "a fixed fractional frequency offset of -4.46475x10-10 to compensate for relativistic effects",
+    "locator": "Relativity slide",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   }
+  ],
+  "note": "Weakest link: no source in hand states that operational satellites were launched with the offset already set. PTTI (1.3) says 'prior to launch'; Ashby says the synthesizer on NTS-2 could be turned on. Fact check should confirm or drop."
+ },
+ {
+  "id": "4.1",
+  "beat": 4,
+  "claim": "Special relativity: a moving clock ticks more slowly than one standing still. Orbital speed of about 4 km/s costs a GPS clock about 7 microseconds a day.",
+  "numbers": [
+   {
+    "value": "about 4",
+    "unit": "km/s",
+    "context": "orbital speed (Ashby PT)"
+   },
+   {
+    "value": "about 7",
+    "unit": "microseconds per day",
+    "context": "slowdown"
+   }
+  ],
+  "status": "supported",
+  "sources": [
+   {
+    "title": "Putting Einstein to the Test With the World's Most Accurate Clocks (G. Popkin, 25 Feb 2026)",
+    "publisher": "NIST Taking Measure",
+    "url": "https://www.nist.gov/blogs/taking-measure/putting-einstein-test-worlds-most-accurate-clocks",
+    "type": "government",
+    "quote": "time passes slightly more slowly when you're moving versus when you're standing still; seven microseconds",
+    "locator": "body",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   },
+   {
+    "title": "Relativity and the Global Positioning System (N. Ashby, Physics Today 55(5), May 2002)",
+    "publisher": "AIP Physics Today",
+    "url": "https://aip.brightspotcdn.com/PTO.v55.i5.41_1.online.pdf",
+    "type": "peer-reviewed",
+    "quote": "satellite speed of about 4 km/s",
+    "locator": "Physics Today",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   },
+   {
+    "title": "Introducing Relativity in Global Navigation Satellite Systems (J.-F. Pascual-Sanchez, arXiv gr-qc/0507121, 2005)",
+    "publisher": "arXiv",
+    "url": "https://arxiv.org/pdf/gr-qc/0507121",
+    "type": "paper",
+    "quote": "Doppler term 7,100 ns/d",
+    "locator": "section heading",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   }
+  ]
+ },
+ {
+  "id": "4.2",
+  "beat": 4,
+  "claim": "General relativity: clocks run faster the weaker gravity is. At orbital height the weaker gravity speeds a GPS clock up by about 45 microseconds a day, six times the speed effect.",
+  "numbers": [
+   {
+    "value": "about 45",
+    "unit": "microseconds per day",
+    "context": "faster"
+   }
+  ],
+  "status": "supported",
+  "sources": [
+   {
+    "title": "Putting Einstein to the Test With the World's Most Accurate Clocks (G. Popkin, 25 Feb 2026)",
+    "publisher": "NIST Taking Measure",
+    "url": "https://www.nist.gov/blogs/taking-measure/putting-einstein-test-worlds-most-accurate-clocks",
+    "type": "government",
+    "quote": "lower gravity they experience in medium-Earth orbit should speed them up by 45 microseconds per day",
+    "locator": "body",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   },
+   {
+    "title": "Introducing Relativity in Global Navigation Satellite Systems (J.-F. Pascual-Sanchez, arXiv gr-qc/0507121, 2005)",
+    "publisher": "arXiv",
+    "url": "https://arxiv.org/pdf/gr-qc/0507121",
+    "type": "paper",
+    "quote": "clock goes ahead about 45.7 us/d",
+    "locator": "text",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   }
+  ]
+ },
+ {
+  "id": "4.3",
+  "beat": 4,
+  "claim": "GPS satellites orbit at about 20,200 km altitude (medium Earth orbit), circling the Earth twice a day (about every 12 hours).",
+  "numbers": [
+   {
+    "value": "20,200",
+    "unit": "km",
+    "context": "altitude"
+   },
+   {
+    "value": "12",
+    "unit": "hours",
+    "context": "orbit period"
+   }
+  ],
+  "status": "supported",
+  "sources": [
+   {
+    "title": "Space Segment",
+    "publisher": "GPS.gov",
+    "url": "https://www.gps.gov/systems/gps/space/",
+    "type": "government",
+    "quote": "GPS satellites fly in medium Earth orbit (MEO) at an altitude of approximately 20,200 km; each satellite circles the Earth twice a day",
+    "locator": "Space segment",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   },
+   {
+    "title": "Global Positioning System (NASA SCaN GPS page)",
+    "publisher": "NASA",
+    "url": "https://www.nasa.gov/directorates/somd/space-communications-navigation-program/gps/",
+    "type": "government",
+    "quote": "Medium Earth Orbit at about 20,200 km (12,550 miles), completing an orbit every 12 hours",
+    "locator": "How GPS works",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   },
+   {
+    "title": "Introduction to GPS and other GNSS (M. Moreau, L. Winternitz, NASA GSFC, 2012)",
+    "publisher": "NASA via NTRS",
+    "url": "https://ntrs.nasa.gov/api/citations/20120010317/downloads/20120010317.pdf",
+    "type": "government",
+    "quote": "Semi-synchronous, circular orbits (~20,200 km altitude)",
+    "locator": "slide",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   }
+  ]
+ },
+ {
+  "id": "4.4",
+  "beat": 4,
+  "claim": "The two effects cancel only at an orbit radius of about 9,545 km (about 3,170 km above the surface); below that clocks run slow, above it they run fast.",
+  "numbers": [
+   {
+    "value": "about 9,545",
+    "unit": "km",
+    "context": "orbit radius where net is zero"
+   }
+  ],
+  "status": "needs_check",
+  "sources": [
+   {
+    "title": "Relativity in the Global Positioning System (N. Ashby, Living Reviews in Relativity 6, 1, 2003)",
+    "publisher": "Springer / Living Reviews",
+    "url": "https://link.springer.com/article/10.12942%2Flrr-2003-1",
+    "type": "peer-reviewed",
+    "quote": "the effects cancel at a ~ 9545 km",
+    "locator": "Sec. 9",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   }
+  ],
+  "note": "Single source (Ashby LRR, via fetch summary). Derived altitude = 9,545 minus Earth radius 6,378 km is my arithmetic. Strong fun fact; needs a second source or drop."
+ },
+ {
+  "id": "5.1",
+  "beat": 5,
+  "claim": "A receiver finds its distance to a satellite by measuring how long the signal took to arrive and multiplying by the speed of light; each satellite transmits its own position and time.",
+  "numbers": [],
+  "status": "supported",
+  "sources": [
+   {
+    "title": "Introduction to GPS and other GNSS (M. Moreau, L. Winternitz, NASA GSFC, 2012)",
+    "publisher": "NASA via NTRS",
+    "url": "https://ntrs.nasa.gov/api/citations/20120010317/downloads/20120010317.pdf",
+    "type": "government",
+    "quote": "GPS receiver measures range or distance to the GPS satellite by measuring the transit time of the signal",
+    "locator": "slide",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   },
+   {
+    "title": "Global Positioning System (NASA SCaN GPS page)",
+    "publisher": "NASA",
+    "url": "https://www.nasa.gov/directorates/somd/space-communications-navigation-program/gps/",
+    "type": "government",
+    "quote": "The receiver is able to determine its position by calculating how long it took for the signals to reach it.",
+    "locator": "How GPS works",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   },
+   {
+    "title": "Introducing Relativity in Global Navigation Satellite Systems (J.-F. Pascual-Sanchez, arXiv gr-qc/0507121, 2005)",
+    "publisher": "arXiv",
+    "url": "https://arxiv.org/pdf/gr-qc/0507121",
+    "type": "paper",
+    "quote": "range is the distance that the signal has travelled from the SVs at the speed of light",
+    "locator": "text",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   },
+   {
+    "title": "Relativity and the Global Positioning System (N. Ashby, Physics Today 55(5), May 2002)",
+    "publisher": "AIP Physics Today",
+    "url": "https://aip.brightspotcdn.com/PTO.v55.i5.41_1.online.pdf",
+    "type": "peer-reviewed",
+    "quote": "the receiver measures pseudoranges c(tr - ti)",
+    "locator": "Physics Today",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   }
+  ]
+ },
+ {
+  "id": "5.2",
+  "beat": 5,
+  "claim": "Four satellites are needed because there are four unknowns: x, y, z and the receiver's clock error. Three satellites would fix position only if the receiver clock were perfect.",
+  "numbers": [
+   {
+    "value": "4",
+    "unit": "satellites",
+    "context": "minimum for a fix"
+   }
+  ],
+  "status": "supported",
+  "sources": [
+   {
+    "title": "Introducing Relativity in Global Navigation Satellite Systems (J.-F. Pascual-Sanchez, arXiv gr-qc/0507121, 2005)",
+    "publisher": "arXiv",
+    "url": "https://arxiv.org/pdf/gr-qc/0507121",
+    "type": "paper",
+    "quote": "Four satellites are required to compute the four coordinates of X, Y, Z (position) and T (time).",
+    "locator": "text",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   },
+   {
+    "title": "Introduction to GPS and other GNSS (M. Moreau, L. Winternitz, NASA GSFC, 2012)",
+    "publisher": "NASA via NTRS",
+    "url": "https://ntrs.nasa.gov/api/citations/20120010317/downloads/20120010317.pdf",
+    "type": "government",
+    "quote": "Requires simultaneous measurements from four satellites; the position solution involves four unknowns",
+    "locator": "slide",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   },
+   {
+    "title": "Relativity and the Global Positioning System (N. Ashby, Physics Today 55(5), May 2002)",
+    "publisher": "AIP Physics Today",
+    "url": "https://aip.brightspotcdn.com/PTO.v55.i5.41_1.online.pdf",
+    "type": "peer-reviewed",
+    "quote": "a receiver that simultaneously receives signals from four GPS satellites can determine its position and clock time",
+    "locator": "Physics Today",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   },
+   {
+    "title": "Relativity in the Global Positioning System (N. Ashby, Living Reviews in Relativity 6, 1, 2003)",
+    "publisher": "Springer / Living Reviews",
+    "url": "https://link.springer.com/article/10.12942%2Flrr-2003-1",
+    "type": "peer-reviewed",
+    "quote": "measurements from four satellites are needed for navigation",
+    "locator": "Sec. 5",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   }
+  ]
+ },
+ {
+  "id": "5.3",
+  "beat": 5,
+  "claim": "The receiver's own clock is the weak link: a position accurate to about 1 metre needs the receiver clock known to about 3 nanoseconds.",
+  "numbers": [
+   {
+    "value": "about 1",
+    "unit": "m",
+    "context": "position accuracy"
+   },
+   {
+    "value": "about 3",
+    "unit": "ns",
+    "context": "receiver clock knowledge"
+   }
+  ],
+  "status": "supported",
+  "sources": [
+   {
+    "title": "Introduction to GPS and other GNSS (M. Moreau, L. Winternitz, NASA GSFC, 2012)",
+    "publisher": "NASA via NTRS",
+    "url": "https://ntrs.nasa.gov/api/citations/20120010317/downloads/20120010317.pdf",
+    "type": "government",
+    "quote": "Position accuracy of ~1 m implies knowledge of the receiver clock to within ~3 ns",
+    "locator": "slide",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   },
+   {
+    "title": "Relativity in the Global Positioning System (N. Ashby, Living Reviews in Relativity 6, 1, 2003)",
+    "publisher": "Springer / Living Reviews",
+    "url": "https://link.springer.com/article/10.12942%2Flrr-2003-1",
+    "type": "peer-reviewed",
+    "quote": "Timing errors of one ns will lead to positioning errors of the order of 30 cm.",
+    "locator": "Sec. 1",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   }
+  ],
+  "note": "1 m / c = 3.3 ns confirms. Receiver clock is not an atomic clock: general receivers use quartz oscillators. Source for 'quartz' not yet found; script should not claim it."
+ },
+ {
+  "id": "5.4",
+  "beat": 5,
+  "claim": "A signal straight from overhead (about 20,200 km) takes roughly 0.07 seconds to arrive, so the whole system rests on timing differences of nanoseconds in a signal that travels for tens of milliseconds.",
+  "numbers": [
+   {
+    "value": "about 0.07",
+    "unit": "s",
+    "context": "derived: 20,200 km / c"
+   },
+   {
+    "value": "0.088",
+    "unit": "s",
+    "context": "NASA Space Math: 26,560 km path"
+   }
+  ],
+  "status": "derived",
+  "sources": [
+   {
+    "title": "Space Segment",
+    "publisher": "GPS.gov",
+    "url": "https://www.gps.gov/systems/gps/space/",
+    "type": "government",
+    "quote": "altitude approximately 20,200 km",
+    "locator": "Space segment",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   },
+   {
+    "title": "Timekeeping and Time Dissemination in a Distributed Space-Based Clock Ensemble (Francis et al., 34th PTTI)",
+    "publisher": "tf.nist.gov (PTTI proceedings)",
+    "url": "https://tf.nist.gov/general/pdf/1869.pdf",
+    "type": "paper",
+    "quote": "GPS signal propagation time of 86 ms for the Sagnac example",
+    "locator": "text",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   }
+  ],
+  "note": "Derived. NASA Space Math 'Time Dilation Near the Earth' uses 0.088 s for 26,560 km, which is the orbital radius, not an overhead path. Real range depends on elevation angle."
+ },
+ {
+  "id": "5.5",
+  "beat": 5,
+  "claim": "A receiver can see at least four satellites from almost anywhere on Earth at any moment (up to about 12 at once); the constellation is built that way.",
+  "numbers": [
+   {
+    "value": "at least 4",
+    "unit": "satellites",
+    "context": "visible nearly everywhere"
+   }
+  ],
+  "status": "supported",
+  "sources": [
+   {
+    "title": "Space Segment",
+    "publisher": "GPS.gov",
+    "url": "https://www.gps.gov/systems/gps/space/",
+    "type": "government",
+    "quote": "ensures users can view at least four satellites from virtually any point on the planet",
+    "locator": "Space segment",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   },
+   {
+    "title": "GPS and relativity (Astronomy 162, Unit 5; R. W. Pogge)",
+    "publisher": "Ohio State University astronomy",
+    "url": "https://www.astronomy.ohio-state.edu/pogge.1/Ast162/Unit5/gps",
+    "type": "course",
+    "quote": "at least 4 satellites are always visible from any point on the Earth at any given instant",
+    "locator": "text",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   },
+   {
+    "title": "Relativity and the Global Positioning System (N. Ashby, Physics Today 55(5), May 2002)",
+    "publisher": "AIP Physics Today",
+    "url": "https://aip.brightspotcdn.com/PTO.v55.i5.41_1.online.pdf",
+    "type": "peer-reviewed",
+    "quote": "at least four are above the horizon at any time",
+    "locator": "Physics Today",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   }
+  ]
+ },
+ {
+  "id": "5.6",
+  "beat": 5,
+  "claim": "Without any clock correction, the signal would not just be a little off: the positions computed would drift apart from the truth at a steady rate, so the whole timing scheme (and timing for networks and banking) would be useless.",
+  "numbers": [],
+  "status": "needs_check",
+  "sources": [
+   {
+    "title": "Putting Einstein to the Test With the World's Most Accurate Clocks (G. Popkin, 25 Feb 2026)",
+    "publisher": "NIST Taking Measure",
+    "url": "https://www.nist.gov/blogs/taking-measure/putting-einstein-test-worlds-most-accurate-clocks",
+    "type": "government",
+    "quote": "a discrepancy that would quickly make their positioning and timing signals useless if they were not constantly corrected",
+    "locator": "body",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   }
+  ],
+  "note": "Single source; banking claim is not sourced and is not asserted. Keep to NIST wording."
+ },
+ {
+  "id": "6.1",
+  "beat": 6,
+  "claim": "GPS orbits are slightly elliptical, not perfect circles. The satellite's speed and height change as it goes around, which adds a small, repeating clock error with a period of almost 12 hours.",
+  "numbers": [
+   {
+    "value": "almost 12",
+    "unit": "hours",
+    "context": "period"
+   }
+  ],
+  "status": "supported",
+  "sources": [
+   {
+    "title": "Relativity and the Global Positioning System (N. Ashby, Physics Today 55(5), May 2002)",
+    "publisher": "AIP Physics Today",
+    "url": "https://aip.brightspotcdn.com/PTO.v55.i5.41_1.online.pdf",
+    "type": "peer-reviewed",
+    "quote": "a periodic shift of the clock's rate with a period of almost 12 hours",
+    "locator": "Physics Today",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   },
+   {
+    "title": "Introducing Relativity in Global Navigation Satellite Systems (J.-F. Pascual-Sanchez, arXiv gr-qc/0507121, 2005)",
+    "publisher": "arXiv",
+    "url": "https://arxiv.org/pdf/gr-qc/0507121",
+    "type": "paper",
+    "quote": "the effect of eccentricity (because the orbits are not circumferences but ellipses)",
+    "locator": "text",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   },
+   {
+    "title": "Relativity in the Global Positioning System (N. Ashby, Living Reviews in Relativity 6, 1, 2003)",
+    "publisher": "Springer / Living Reviews",
+    "url": "https://link.springer.com/article/10.12942%2Flrr-2003-1",
+    "type": "peer-reviewed",
+    "quote": "For a satellite of eccentricity e = 0.01, the maximum size of this term is about 23 ns",
+    "locator": "Sec. 5",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   }
+  ]
+ },
+ {
+  "id": "6.2",
+  "beat": 6,
+  "claim": "The eccentricity effect is a few tens of nanoseconds at most, which if ignored would show up as several metres of range error.",
+  "numbers": [
+   {
+    "value": "23 / 28 / 45.8",
+    "unit": "ns",
+    "context": "sources differ (e = 0.01, 0.01, and PSU maximum)"
+   },
+   {
+    "value": "8 / 14",
+    "unit": "m",
+    "context": "range error: Ashby PT 8 m, PSU 14 m"
+   }
+  ],
+  "status": "supported",
+  "sources": [
+   {
+    "title": "Relativity in the Global Positioning System (N. Ashby, Living Reviews in Relativity 6, 1, 2003)",
+    "publisher": "Springer / Living Reviews",
+    "url": "https://link.springer.com/article/10.12942%2Flrr-2003-1",
+    "type": "peer-reviewed",
+    "quote": "for e = 0.01 the maximum size of this term is about 23 ns",
+    "locator": "Sec. 5",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   },
+   {
+    "title": "Relativity and the Global Positioning System (N. Ashby, Physics Today 55(5), May 2002)",
+    "publisher": "AIP Physics Today",
+    "url": "https://aip.brightspotcdn.com/PTO.v55.i5.41_1.online.pdf",
+    "type": "peer-reviewed",
+    "quote": "for 1% eccentricity a 28 ns variation, a navigational error of more than 8 m if uncorrected",
+    "locator": "Physics Today",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   },
+   {
+    "title": "The Satellite Clock (GEOG 862, GPS and GNSS for Geospatial Professionals)",
+    "publisher": "Penn State e-Education",
+    "url": "https://www.e-education.psu.edu/geog862/node/1714",
+    "type": "course",
+    "quote": "offset can reach 45.8 nanoseconds and otherwise cause roughly 14 meters of ranging error",
+    "locator": "Eccentricity",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   }
+  ],
+  "note": "Ashby LRR 23 ns and Ashby PT 28 ns disagree for the same e = 0.01; PSU gives 45.8 ns (a larger eccentricity). Say 'tens of nanoseconds' and 'several metres' without a number."
+ },
+ {
+  "id": "6.3",
+  "beat": 6,
+  "claim": "The correction for this is not done at the factory or the ground station: the satellite broadcasts its orbit, and the receiver computes the correction itself using delta t_r = F e sqrt(A) sin E, with F = -4.442807633e-10 s per root metre.",
+  "numbers": [
+   {
+    "value": "-4.442807633e-10",
+    "unit": "s/sqrt(m)",
+    "context": "constant F"
+   }
+  ],
+  "status": "supported",
+  "sources": [
+   {
+    "title": "IS-GPS-200N Navstar GPS Space Segment / User Segment L1 Interfaces",
+    "publisher": "GPS.gov (US Space Force / GPS Directorate)",
+    "url": "https://www.gps.gov/technical/icwg/IS-GPS-200N.pdf",
+    "type": "government",
+    "quote": "the user's equipment must determine the requisite relativistic correction; delta t_r = F e sqrt(A) sin E_k",
+    "locator": "Sec. 20.3.3.3.3.1",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   },
+   {
+    "title": "Relativity in the Global Positioning System (N. Ashby, Living Reviews in Relativity 6, 1, 2003)",
+    "publisher": "Springer / Living Reviews",
+    "url": "https://link.springer.com/article/10.12942%2Flrr-2003-1",
+    "type": "peer-reviewed",
+    "quote": "Delta t_r = +4.4428e-10 e sqrt(a) sin E (Eq. 39), equivalent to 2 r.v / c^2",
+    "locator": "Sec. 5, Eq. 39-40",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   },
+   {
+    "title": "The Satellite Clock (GEOG 862, GPS and GNSS for Geospatial Professionals)",
+    "publisher": "Penn State e-Education",
+    "url": "https://www.e-education.psu.edu/geog862/node/1714",
+    "type": "course",
+    "quote": "Fortunately, the offset is eliminated by a calculation in the GPS receiver itself",
+    "locator": "Eccentricity",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   }
+  ],
+  "note": "Sign: Ashby writes +4.4428e-10 with a clock-time convention; IS-GPS-200 writes F = -4.4428e-10. Opposite convention, same magnitude. The script need not show the sign. IS-GPS-200 also says the transmitted clock coefficients exclude this term."
+ },
+ {
+  "id": "6.4",
+  "beat": 6,
+  "claim": "The eccentricity correction is the same size as 2 r.v / c^2: twice the dot product of the satellite's position and velocity, divided by the speed of light squared, which is the exact form the control segment uses.",
+  "numbers": [],
+  "status": "supported",
+  "sources": [
+   {
+    "title": "Relativity in the Global Positioning System (N. Ashby, Living Reviews in Relativity 6, 1, 2003)",
+    "publisher": "Springer / Living Reviews",
+    "url": "https://link.springer.com/article/10.12942%2Flrr-2003-1",
+    "type": "peer-reviewed",
+    "quote": "The exact equivalent form is Delta t_r = +2 r.v/c^2",
+    "locator": "Sec. 5 Eq. 40",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   },
+   {
+    "title": "IS-GPS-200N Navstar GPS Space Segment / User Segment L1 Interfaces",
+    "publisher": "GPS.gov (US Space Force / GPS Directorate)",
+    "url": "https://www.gps.gov/technical/icwg/IS-GPS-200N.pdf",
+    "type": "government",
+    "quote": "The Control Segment uses an equivalent expression, -2(R.V)/c^2",
+    "locator": "Sec. 20.3.3.3.3.1",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   }
+  ]
+ },
+ {
+  "id": "6.5",
+  "beat": 6,
+  "claim": "The orbital eccentricity a GPS satellite may broadcast ranges from 0 to 0.03.",
+  "numbers": [
+   {
+    "value": "0 to 0.03",
+    "unit": "e",
+    "context": "valid range"
+   }
+  ],
+  "status": "needs_check",
+  "sources": [
+   {
+    "title": "IS-GPS-200N Navstar GPS Space Segment / User Segment L1 Interfaces",
+    "publisher": "GPS.gov (US Space Force / GPS Directorate)",
+    "url": "https://www.gps.gov/technical/icwg/IS-GPS-200N.pdf",
+    "type": "government",
+    "quote": "valid range for e as '0.0 to 0.03'",
+    "locator": "Table 20-III",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   }
+  ],
+  "note": "Single source (IS-GPS-200). Optional."
+ },
+ {
+  "id": "7.1",
+  "beat": 7,
+  "claim": "Engineers found they needed to account for relativity to get the GPS to work; GPS is described as 'the longest-running test we have of Einstein's theories'.",
+  "numbers": [],
+  "status": "supported",
+  "sources": [
+   {
+    "title": "Putting Einstein to the Test With the World's Most Accurate Clocks (G. Popkin, 25 Feb 2026)",
+    "publisher": "NIST Taking Measure",
+    "url": "https://www.nist.gov/blogs/taking-measure/putting-einstein-test-worlds-most-accurate-clocks",
+    "type": "government",
+    "quote": "the longest-running test we have of Einstein's theories",
+    "locator": "body",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   },
+   {
+    "title": "Putting Einstein to the Test (NIST, 3 Apr 2025)",
+    "publisher": "NIST",
+    "url": "https://www.nist.gov/node/1879246",
+    "type": "government",
+    "quote": "the longest-running test we have of Einstein's theories; engineers realized they needed to correct for relativity",
+    "locator": "body",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   },
+   {
+    "title": "USNO Marks 50 Year Anniversary of Breakthrough Relativity Experiment (15 Oct 2021)",
+    "publisher": "US Navy / DVIDS",
+    "url": "https://www.dvidshub.net/news/printable/407785",
+    "type": "government",
+    "quote": "effects have become 'a routine part of the solution' for GPS positioning and time distribution",
+    "locator": "article",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   }
+  ],
+  "note": "NIST 2025 and NIST 2026 are one publisher; USNO is the second."
+ },
+ {
+  "id": "8.1",
+  "beat": 8,
+  "claim": "Albert Einstein (1879 to 1955) was the theoretical physicist whose special and general relativity predict both clock effects.",
+  "numbers": [
+   {
+    "value": "1879-1955",
+    "unit": "years",
+    "context": "life"
+   }
+  ],
+  "status": "needs_check",
+  "sources": [
+   {
+    "title": "Albert Einstein, Facts",
+    "publisher": "NobelPrize.org",
+    "url": "https://www.nobelprize.org/prizes/physics/1921/einstein/facts/",
+    "type": "reference",
+    "quote": "Born 14 March 1879, Ulm; died 18 April 1955, Princeton; theoretical physicist",
+    "locator": "Nobel facts",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   }
+  ],
+  "note": "Single source for dates; years of special (1905) and general (1915/1916) relativity not opened. NASA brochure ('GR published in 1916') appeared in search only."
+ },
+ {
+  "id": "8.2",
+  "beat": 8,
+  "claim": "Joseph Hafele was a physics professor at Washington University in St. Louis; Richard Keating was an astronomer at the US Naval Observatory. In 1971 they flew atomic clocks around the world.",
+  "numbers": [],
+  "status": "supported",
+  "sources": [
+   {
+    "title": "USNO Marks 50 Year Anniversary of Breakthrough Relativity Experiment (15 Oct 2021)",
+    "publisher": "US Navy / DVIDS",
+    "url": "https://www.dvidshub.net/news/printable/407785",
+    "type": "government",
+    "quote": "Hafele, a physics professor at Washington University in St. Louis; Keating, an astronomer at USNO; October 1971",
+    "locator": "USNO article",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   },
+   {
+    "title": "Hafele and Keating Experiment",
+    "publisher": "HyperPhysics (Georgia State)",
+    "url": "https://hyperphysics.gsu.edu/hbase/Relativ/airtim.html",
+    "type": "reference",
+    "quote": "Hafele and Keating experiment, flying clocks",
+    "locator": "title and table",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   }
+  ]
+ },
+ {
+  "id": "8.3",
+  "beat": 8,
+  "claim": "John (W. J.) Cocke was a civilian astrophysicist contractor at the Aerospace Corporation who published a 1966 Physical Review Letters paper on relativistic clock synchronization.",
+  "numbers": [],
+  "status": "supported",
+  "sources": [
+   {
+    "title": "Secret Clocks: The U.S. Military, Einstein's Relativity, and GPS (D. Kaiser, Hist. Stud. Nat. Sci., 2026)",
+    "publisher": "MIT",
+    "url": "https://web.mit.edu/dikaiser/www/Kaiser.SecretClocks.HSNS(2026).pdf",
+    "type": "peer-reviewed",
+    "quote": "Civilian contractor at the Aerospace Corporation, newly minted astrophysics PhD; 1966 Physical Review Letters paper",
+    "locator": "pp. 226-227",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   },
+   {
+    "title": "Article spotlight: David Kaiser on GPS and general relativity (W. Thomas, AIP History Weekly)",
+    "publisher": "AIP",
+    "url": "https://www.aip.org/history/kaiser-gps-gr",
+    "type": "article",
+    "quote": "Mid-1960s: John Cocke, a physicist at the Aerospace Corporation, published a generalized analysis of relativity's effect on timekeeping satellites in Physical Review Letters",
+    "locator": "summary",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   }
+  ],
+  "note": "Kaiser and AIP are one family; first-name discrepancy (W. J. vs John). Use 'Cocke'."
+ },
+ {
+  "id": "8.4",
+  "beat": 8,
+  "claim": "Carroll Alley was a University of Maryland physicist who consulted for the Air Force and calculated the relativistic clock-rate offset for GPS.",
+  "numbers": [],
+  "status": "supported",
+  "sources": [
+   {
+    "title": "Secret Clocks: The U.S. Military, Einstein's Relativity, and GPS (D. Kaiser, Hist. Stud. Nat. Sci., 2026)",
+    "publisher": "MIT",
+    "url": "https://web.mit.edu/dikaiser/www/Kaiser.SecretClocks.HSNS(2026).pdf",
+    "type": "peer-reviewed",
+    "quote": "Physicist who consulted for the Air Force on GPS and calculated the relativistic clock-rate offset",
+    "locator": "p. 227",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   },
+   {
+    "title": "Article spotlight: David Kaiser on GPS and general relativity (W. Thomas, AIP History Weekly)",
+    "publisher": "AIP",
+    "url": "https://www.aip.org/history/kaiser-gps-gr",
+    "type": "article",
+    "quote": "Carroll Alley, a University of Maryland physicist, applied Cocke's calculation to GPS",
+    "locator": "summary",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   }
+  ]
+ },
+ {
+  "id": "8.5",
+  "beat": 8,
+  "claim": "Neil Ashby is a professor of physics at the University of Colorado, Boulder; he co-wrote the 1979 Radio Science paper on GPS and relativity and later wrote the standard Living Reviews paper.",
+  "numbers": [],
+  "status": "supported",
+  "sources": [
+   {
+    "title": "Relativity and the Global Positioning System (N. Ashby, Physics Today 55(5), May 2002)",
+    "publisher": "AIP Physics Today",
+    "url": "https://aip.brightspotcdn.com/PTO.v55.i5.41_1.online.pdf",
+    "type": "peer-reviewed",
+    "quote": "Neil Ashby is a professor of physics at the University of Colorado in Boulder",
+    "locator": "author note",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   },
+   {
+    "title": "Relativity in the Global Positioning System (N. Ashby, Living Reviews in Relativity 6, 1, 2003)",
+    "publisher": "Springer / Living Reviews",
+    "url": "https://link.springer.com/article/10.12942%2Flrr-2003-1",
+    "type": "peer-reviewed",
+    "quote": "Neil Ashby, Dept. of Physics, University of Colorado, Boulder; Living Reviews 2003",
+    "locator": "citation",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   },
+   {
+    "title": "Article spotlight: David Kaiser on GPS and general relativity (W. Thomas, AIP History Weekly)",
+    "publisher": "AIP",
+    "url": "https://www.aip.org/history/kaiser-gps-gr",
+    "type": "article",
+    "quote": "1979: Neil Ashby and David Allan published a Radio Science article on GPS's approach to relativity",
+    "locator": "summary",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   }
+  ]
+ },
+ {
+  "id": "8.6",
+  "beat": 8,
+  "claim": "David Allan was chief of the Time and Frequency Coordination Group at the National Bureau of Standards in Boulder and co-wrote the 1979 Ashby-Allan article.",
+  "numbers": [],
+  "status": "needs_check",
+  "sources": [
+   {
+    "title": "Secret Clocks: The U.S. Military, Einstein's Relativity, and GPS (D. Kaiser, Hist. Stud. Nat. Sci., 2026)",
+    "publisher": "MIT",
+    "url": "https://web.mit.edu/dikaiser/www/Kaiser.SecretClocks.HSNS(2026).pdf",
+    "type": "peer-reviewed",
+    "quote": "Chief of the Time and Frequency Coordination Group at the National Bureau of Standards in Boulder; co-wrote 1979 Ashby-Allan article",
+    "locator": "p. 232",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   },
+   {
+    "title": "Article spotlight: David Kaiser on GPS and general relativity (W. Thomas, AIP History Weekly)",
+    "publisher": "AIP",
+    "url": "https://www.aip.org/history/kaiser-gps-gr",
+    "type": "article",
+    "quote": "1979: Neil Ashby and David Allan (National Bureau of Standards) published a Radio Science article",
+    "locator": "summary",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   }
+  ],
+  "note": "Kaiser and AIP are one family. Optional person."
+ },
+ {
+  "id": "8.7",
+  "beat": 8,
+  "claim": "Roger Easton was a researcher at the US Naval Research Laboratory who proposed Timation, a satellite navigation system built on atomic clocks.",
+  "numbers": [],
+  "status": "needs_check",
+  "sources": [
+   {
+    "title": "Secret Clocks: The U.S. Military, Einstein's Relativity, and GPS (D. Kaiser, Hist. Stud. Nat. Sci., 2026)",
+    "publisher": "MIT",
+    "url": "https://web.mit.edu/dikaiser/www/Kaiser.SecretClocks.HSNS(2026).pdf",
+    "type": "peer-reviewed",
+    "quote": "Researcher at the US Naval Research Laboratory who proposed 'Timation'",
+    "locator": "pp. 221-222",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   },
+   {
+    "title": "Article spotlight: David Kaiser on GPS and general relativity (W. Thomas, AIP History Weekly)",
+    "publisher": "AIP",
+    "url": "https://www.aip.org/history/kaiser-gps-gr",
+    "type": "article",
+    "quote": "Roger Easton (Naval Research Laboratory) proposed the time-based approach to navigation",
+    "locator": "summary",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   }
+  ],
+  "note": "One family. Optional person."
+ },
+ {
+  "id": "8.8",
+  "beat": 8,
+  "claim": "Brad (Bradford) Parkinson was the Air Force colonel who led the GPS Joint Program Office from autumn 1973.",
+  "numbers": [],
+  "status": "needs_check",
+  "sources": [
+   {
+    "title": "Secret Clocks: The U.S. Military, Einstein's Relativity, and GPS (D. Kaiser, Hist. Stud. Nat. Sci., 2026)",
+    "publisher": "MIT",
+    "url": "https://web.mit.edu/dikaiser/www/Kaiser.SecretClocks.HSNS(2026).pdf",
+    "type": "peer-reviewed",
+    "quote": "Air Force colonel who led the GPS Joint Program Office from autumn 1973",
+    "locator": "p. 224",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   },
+   {
+    "title": "Article spotlight: David Kaiser on GPS and general relativity (W. Thomas, AIP History Weekly)",
+    "publisher": "AIP",
+    "url": "https://www.aip.org/history/kaiser-gps-gr",
+    "type": "article",
+    "quote": "Navy and Air Force programs merged into NAVSTAR GPS in April 1973",
+    "locator": "summary",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   }
+  ],
+  "note": "Single source for his role. Optional person."
+ }
+]
