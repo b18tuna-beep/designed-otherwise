@@ -1,0 +1,1229 @@
+[
+ {
+  "id": "1.1",
+  "beat": 1,
+  "claim": "Inside a lithium-ion cell, lithium ions travel through the electrolyte between the anode and the cathode, while the electrons travel the other way through the external circuit (the device).",
+  "numbers": [],
+  "status": "supported",
+  "sources": [
+   {
+    "title": "What Are Lithium-Ion Batteries? (factsheet)",
+    "publisher": "UL Research Institutes",
+    "url": "https://ul.org/library/what-lithium-ion-battery-factsheet",
+    "type": "factsheet",
+    "quote": "\"Electrons move in the opposite direction in the external circuit.\" / separator: \"A porous polymeric film that separates the electrodes while enabling the exchange of lithium ions from one side to the other.\"",
+    "locator": "Glossary",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   },
+   {
+    "title": "Science 101: Batteries",
+    "publisher": "Argonne National Laboratory (US DOE)",
+    "url": "https://www.anl.gov/science-101/batteries",
+    "type": "lab page",
+    "quote": "\"When the battery is in use, positively charged particles of lithium (ions) move through the electrolyte from the anode to cathode.\" / \"A separator that prevents contact between the anode and cathode.\" / anode \"commonly made out of graphite, the same material found in many pencils.\"",
+    "locator": "Parts of a battery",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   },
+   {
+    "title": "Scientific Background: Lithium-ion batteries (Nobel Prize in Chemistry 2019)",
+    "publisher": "Royal Swedish Academy of Sciences (nobelprize.org)",
+    "url": "https://www.kva.se/app/uploads/2019/10/scibackkeen19.pdf",
+    "type": "Nobel committee report",
+    "quote": "\"resulting in electrons moving from the electrode through the circuit\"; electrodes \"physically separated by a barrier material\"; graphite could \"accommodate up to one lithium ion per six carbon atoms\"; \"ion transfer cell ... (a.k.a. rocking chair cells)\"; \"Separator layers composed of polyethylene or polypropylene were used.\"",
+    "locator": "Sections on cell operation and history",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   }
+  ]
+ },
+ {
+  "id": "1.2",
+  "beat": 1,
+  "claim": "The separator keeps the two electrodes from touching: it prevents physical and electrical contact between them while still letting ions through.",
+  "numbers": [],
+  "status": "supported",
+  "sources": [
+   {
+    "title": "A comprehensive review of separator membranes in lithium-ion batteries (Lingappan, Lee, Passerini, Pecht)",
+    "publisher": "Peer-reviewed review, hosted at KIT repository (year not shown in fetched text)",
+    "url": "https://publikationen.bibliothek.kit.edu/1000162410/157161045",
+    "type": "review",
+    "quote": "\"prevent physical and electrical contact between the electrodes while permitting ion transport\"; \"the separators begin to melt down (130 C for PE and 160 C for PP)\"; \"generally set below 25 um\"; \"around 40%\"; \"average pore size of commercial separators is 30-200 nm\"",
+    "locator": "Introduction; sections on properties",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   },
+   {
+    "title": "A Review and Recent Developments in Membrane Separators for Rechargeable Lithium-ion Batteries (Lee, Yanilmaz, Toprakci, Fu, Zhang)",
+    "publisher": "Energy & Environmental Science, accepted manuscript (RSC)",
+    "url": "https://pubs.rsc.org/en/content/getauthorversionpdf/c4ee01432d",
+    "type": "review",
+    "quote": "\"it provides a physical barrier between the positive and negative electrodes in order to prevent electrical short circuits\"; \"Most separators are not ionically conductive and ion transport occurs only after they are filled with liquid electrolyte.\"; \"the thermal runaway temperature of these separators is typically 130 C\"; \"the PE layer melts and blocks the pathway of ions\"; \"20-25 um\"; \"submicron pore size\"; \"40-60 %\"",
+    "locator": "Separator requirements; shutdown",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   },
+   {
+    "title": "US 6,180,280 Trilayer battery separator",
+    "publisher": "USPTO via Google Patents; assignee Celgard LLC (expired for non-payment, lapse 2009-01-30)",
+    "url": "https://patents.google.com/patent/US6180280B1/en",
+    "type": "patent",
+    "quote": "\"A shutdown battery separator is a microporous membrane which closes its pores at some temperature\"; separator function \"to prevent direct contact between electrodes of opposite polarity and to contain electrolyte\"",
+    "locator": "Background",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   },
+   {
+    "title": "Science 101: Batteries",
+    "publisher": "Argonne National Laboratory (US DOE)",
+    "url": "https://www.anl.gov/science-101/batteries",
+    "type": "lab page",
+    "quote": "\"When the battery is in use, positively charged particles of lithium (ions) move through the electrolyte from the anode to cathode.\" / \"A separator that prevents contact between the anode and cathode.\" / anode \"commonly made out of graphite, the same material found in many pencils.\"",
+    "locator": "Parts of a battery",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   }
+  ]
+ },
+ {
+  "id": "1.3",
+  "beat": 1,
+  "claim": "If electrons could cross inside the cell, that would be an internal short circuit: a large current between the electrodes that produces heat instead of powering anything.",
+  "numbers": [],
+  "status": "supported",
+  "sources": [
+   {
+    "title": "Lithium Battery Cell Separator Dendrite Detection, DOT/FAA/TC-20/31 (J. Kumar, Univ. of Dayton Research Institute, 29 Jun 2020)",
+    "publisher": "US FAA William J. Hughes Technical Center",
+    "url": "https://rosap.ntl.bts.gov/view/dot/57832/dot_57832_DS1.pdf",
+    "type": "government report",
+    "quote": "\"During the shutdown temperature range, the pores of the separator close.\" \"Electrical shorts allow a huge current flow between electrodes that produces heat.\"",
+    "locator": "Introduction",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   },
+   {
+    "title": "A Review and Recent Developments in Membrane Separators for Rechargeable Lithium-ion Batteries (Lee, Yanilmaz, Toprakci, Fu, Zhang)",
+    "publisher": "Energy & Environmental Science, accepted manuscript (RSC)",
+    "url": "https://pubs.rsc.org/en/content/getauthorversionpdf/c4ee01432d",
+    "type": "review",
+    "quote": "\"it provides a physical barrier between the positive and negative electrodes in order to prevent electrical short circuits\"; \"Most separators are not ionically conductive and ion transport occurs only after they are filled with liquid electrolyte.\"; \"the thermal runaway temperature of these separators is typically 130 C\"; \"the PE layer melts and blocks the pathway of ions\"; \"20-25 um\"; \"submicron pore size\"; \"40-60 %\"",
+    "locator": "Separator requirements; shutdown",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   }
+  ],
+  "note": "Inference built from two sources that describe shorts; neither says 'the detour is the useful current'. Script may say it as explanation, not as a quoted fact."
+ },
+ {
+  "id": "1.4",
+  "beat": 2,
+  "claim": "Refinement of the twist: the separator does not sieve electrons by pore size. It is a porous plastic film that does not conduct on its own; ions move only once its pores are filled with liquid electrolyte, and the electrodes are kept from touching so electrons have no inside path.",
+  "numbers": [],
+  "status": "partial",
+  "sources": [
+   {
+    "title": "A Review and Recent Developments in Membrane Separators for Rechargeable Lithium-ion Batteries (Lee, Yanilmaz, Toprakci, Fu, Zhang)",
+    "publisher": "Energy & Environmental Science, accepted manuscript (RSC)",
+    "url": "https://pubs.rsc.org/en/content/getauthorversionpdf/c4ee01432d",
+    "type": "review",
+    "quote": "\"it provides a physical barrier between the positive and negative electrodes in order to prevent electrical short circuits\"; \"Most separators are not ionically conductive and ion transport occurs only after they are filled with liquid electrolyte.\"; \"the thermal runaway temperature of these separators is typically 130 C\"; \"the PE layer melts and blocks the pathway of ions\"; \"20-25 um\"; \"submicron pore size\"; \"40-60 %\"",
+    "locator": "Separator requirements; shutdown",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   },
+   {
+    "title": "Battery separators (The Electrochemical Society Interface, Summer 2012)",
+    "publisher": "The Electrochemical Society",
+    "url": "https://www.electrochem.org/dl/interface/sum/sum12/sum12_p061_065.pdf",
+    "type": "society magazine",
+    "quote": "\"The primary function of the separator is to prevent physical contact between the anode and cathode\"; \"Most commonly, these are polyethylene (PE) or polypropylene (PP)\"; \"typically >40% porosity, approximately 25 um thick\"; \"the lower melting component melts and fills the pores of the other solid layer\"",
+    "locator": "pp. 61-65",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   }
+  ],
+  "note": "Second source only supports 'primary function is to prevent contact'. Fact check should look for a second source for 'ion transport occurs only after filled with electrolyte'. Do not say 'blocks electrons because of tiny pores'."
+ },
+ {
+  "id": "2.1",
+  "beat": 2,
+  "claim": "A typical cell has a graphite anode (the material in pencils) and a cathode that stores lithium; both electrodes store lithium.",
+  "numbers": [],
+  "status": "supported",
+  "sources": [
+   {
+    "title": "Science 101: Batteries",
+    "publisher": "Argonne National Laboratory (US DOE)",
+    "url": "https://www.anl.gov/science-101/batteries",
+    "type": "lab page",
+    "quote": "\"When the battery is in use, positively charged particles of lithium (ions) move through the electrolyte from the anode to cathode.\" / \"A separator that prevents contact between the anode and cathode.\" / anode \"commonly made out of graphite, the same material found in many pencils.\"",
+    "locator": "Parts of a battery",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   },
+   {
+    "title": "Popular information: The Nobel Prize in Chemistry 2019",
+    "publisher": "The Royal Swedish Academy of Sciences (nobelprize.org)",
+    "url": "https://www.nobelprize.org/prizes/chemistry/2019/popular-information/",
+    "type": "Nobel committee",
+    "quote": "Lithium ions \"move back and forth between the electrodes\" and are stored within the electrode materials rather than converted into a metal; metallic lithium grew \"whiskers\" that could short-circuit; Yoshino used cobalt oxide cathode and a carbon anode of petroleum coke",
+    "locator": "Body",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   },
+   {
+    "title": "Advanced Anode Materials for Li-Ion Batteries, LBNL-40721 (K. Kinoshita, 1997)",
+    "publisher": "Lawrence Berkeley National Laboratory (US DOE) via eScholarship",
+    "url": "https://escholarship.org/content/qt1dv7m56d/qt1dv7m56d.pdf?t=p21ml2",
+    "type": "lab report",
+    "quote": "Intercalation is \"the process of inserting a substance between the carbon sheets of the graphite lattice.\" \"The usual limiting composition of Li-intercalated graphite is LiC6.\" reversible capacity of 372 mAh/g",
+    "locator": "Graphite section",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   }
+  ]
+ },
+ {
+  "id": "3.1",
+  "beat": 3,
+  "claim": "Commercial separators are most commonly made of polyethylene (PE) or polypropylene (PP).",
+  "numbers": [],
+  "status": "supported",
+  "sources": [
+   {
+    "title": "Battery separators (The Electrochemical Society Interface, Summer 2012)",
+    "publisher": "The Electrochemical Society",
+    "url": "https://www.electrochem.org/dl/interface/sum/sum12/sum12_p061_065.pdf",
+    "type": "society magazine",
+    "quote": "\"The primary function of the separator is to prevent physical contact between the anode and cathode\"; \"Most commonly, these are polyethylene (PE) or polypropylene (PP)\"; \"typically >40% porosity, approximately 25 um thick\"; \"the lower melting component melts and fills the pores of the other solid layer\"",
+    "locator": "pp. 61-65",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   },
+   {
+    "title": "A comprehensive review of separator membranes in lithium-ion batteries (Lingappan, Lee, Passerini, Pecht)",
+    "publisher": "Peer-reviewed review, hosted at KIT repository (year not shown in fetched text)",
+    "url": "https://publikationen.bibliothek.kit.edu/1000162410/157161045",
+    "type": "review",
+    "quote": "\"prevent physical and electrical contact between the electrodes while permitting ion transport\"; \"the separators begin to melt down (130 C for PE and 160 C for PP)\"; \"generally set below 25 um\"; \"around 40%\"; \"average pore size of commercial separators is 30-200 nm\"",
+    "locator": "Introduction; sections on properties",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   },
+   {
+    "title": "Scientific Background: Lithium-ion batteries (Nobel Prize in Chemistry 2019)",
+    "publisher": "Royal Swedish Academy of Sciences (nobelprize.org)",
+    "url": "https://www.kva.se/app/uploads/2019/10/scibackkeen19.pdf",
+    "type": "Nobel committee report",
+    "quote": "\"resulting in electrons moving from the electrode through the circuit\"; electrodes \"physically separated by a barrier material\"; graphite could \"accommodate up to one lithium ion per six carbon atoms\"; \"ion transfer cell ... (a.k.a. rocking chair cells)\"; \"Separator layers composed of polyethylene or polypropylene were used.\"",
+    "locator": "Sections on cell operation and history",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   }
+  ]
+ },
+ {
+  "id": "3.2",
+  "beat": 3,
+  "claim": "A consumer-electronics separator is about 25 micrometres thick or less.",
+  "numbers": [
+   "about 25 micrometres, generally below 25"
+  ],
+  "status": "supported",
+  "sources": [
+   {
+    "title": "Battery separators (The Electrochemical Society Interface, Summer 2012)",
+    "publisher": "The Electrochemical Society",
+    "url": "https://www.electrochem.org/dl/interface/sum/sum12/sum12_p061_065.pdf",
+    "type": "society magazine",
+    "quote": "\"The primary function of the separator is to prevent physical contact between the anode and cathode\"; \"Most commonly, these are polyethylene (PE) or polypropylene (PP)\"; \"typically >40% porosity, approximately 25 um thick\"; \"the lower melting component melts and fills the pores of the other solid layer\"",
+    "locator": "pp. 61-65",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   },
+   {
+    "title": "A comprehensive review of separator membranes in lithium-ion batteries (Lingappan, Lee, Passerini, Pecht)",
+    "publisher": "Peer-reviewed review, hosted at KIT repository (year not shown in fetched text)",
+    "url": "https://publikationen.bibliothek.kit.edu/1000162410/157161045",
+    "type": "review",
+    "quote": "\"prevent physical and electrical contact between the electrodes while permitting ion transport\"; \"the separators begin to melt down (130 C for PE and 160 C for PP)\"; \"generally set below 25 um\"; \"around 40%\"; \"average pore size of commercial separators is 30-200 nm\"",
+    "locator": "Introduction; sections on properties",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   },
+   {
+    "title": "A Review and Recent Developments in Membrane Separators for Rechargeable Lithium-ion Batteries (Lee, Yanilmaz, Toprakci, Fu, Zhang)",
+    "publisher": "Energy & Environmental Science, accepted manuscript (RSC)",
+    "url": "https://pubs.rsc.org/en/content/getauthorversionpdf/c4ee01432d",
+    "type": "review",
+    "quote": "\"it provides a physical barrier between the positive and negative electrodes in order to prevent electrical short circuits\"; \"Most separators are not ionically conductive and ion transport occurs only after they are filled with liquid electrolyte.\"; \"the thermal runaway temperature of these separators is typically 130 C\"; \"the PE layer melts and blocks the pathway of ions\"; \"20-25 um\"; \"submicron pore size\"; \"40-60 %\"",
+    "locator": "Separator requirements; shutdown",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   }
+  ],
+  "note": "Hair comparison is NOT sourced here; do not use unless the fact checker sources hair width."
+ },
+ {
+  "id": "3.3",
+  "beat": 3,
+  "claim": "Roughly 40 percent of a separator's volume is open pores.",
+  "numbers": [
+   "around 40 percent (sources range 40 to 60)"
+  ],
+  "status": "supported",
+  "sources": [
+   {
+    "title": "Battery separators (The Electrochemical Society Interface, Summer 2012)",
+    "publisher": "The Electrochemical Society",
+    "url": "https://www.electrochem.org/dl/interface/sum/sum12/sum12_p061_065.pdf",
+    "type": "society magazine",
+    "quote": "\"The primary function of the separator is to prevent physical contact between the anode and cathode\"; \"Most commonly, these are polyethylene (PE) or polypropylene (PP)\"; \"typically >40% porosity, approximately 25 um thick\"; \"the lower melting component melts and fills the pores of the other solid layer\"",
+    "locator": "pp. 61-65",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   },
+   {
+    "title": "A comprehensive review of separator membranes in lithium-ion batteries (Lingappan, Lee, Passerini, Pecht)",
+    "publisher": "Peer-reviewed review, hosted at KIT repository (year not shown in fetched text)",
+    "url": "https://publikationen.bibliothek.kit.edu/1000162410/157161045",
+    "type": "review",
+    "quote": "\"prevent physical and electrical contact between the electrodes while permitting ion transport\"; \"the separators begin to melt down (130 C for PE and 160 C for PP)\"; \"generally set below 25 um\"; \"around 40%\"; \"average pore size of commercial separators is 30-200 nm\"",
+    "locator": "Introduction; sections on properties",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   },
+   {
+    "title": "A Review and Recent Developments in Membrane Separators for Rechargeable Lithium-ion Batteries (Lee, Yanilmaz, Toprakci, Fu, Zhang)",
+    "publisher": "Energy & Environmental Science, accepted manuscript (RSC)",
+    "url": "https://pubs.rsc.org/en/content/getauthorversionpdf/c4ee01432d",
+    "type": "review",
+    "quote": "\"it provides a physical barrier between the positive and negative electrodes in order to prevent electrical short circuits\"; \"Most separators are not ionically conductive and ion transport occurs only after they are filled with liquid electrolyte.\"; \"the thermal runaway temperature of these separators is typically 130 C\"; \"the PE layer melts and blocks the pathway of ions\"; \"20-25 um\"; \"submicron pore size\"; \"40-60 %\"",
+    "locator": "Separator requirements; shutdown",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   }
+  ],
+  "note": "Sources differ: 'around 40%' vs '40-60%'. Say 'around 40 percent' or 'about half'? Prefer 'roughly 40 percent or more'."
+ },
+ {
+  "id": "3.4",
+  "beat": 3,
+  "claim": "The pores are submicron: well under one micrometre across (commercial separators average 30 to 200 nanometres).",
+  "numbers": [
+   "30 to 200 nm average (one source); under 1 micrometre (both)"
+  ],
+  "status": "supported",
+  "sources": [
+   {
+    "title": "A comprehensive review of separator membranes in lithium-ion batteries (Lingappan, Lee, Passerini, Pecht)",
+    "publisher": "Peer-reviewed review, hosted at KIT repository (year not shown in fetched text)",
+    "url": "https://publikationen.bibliothek.kit.edu/1000162410/157161045",
+    "type": "review",
+    "quote": "\"prevent physical and electrical contact between the electrodes while permitting ion transport\"; \"the separators begin to melt down (130 C for PE and 160 C for PP)\"; \"generally set below 25 um\"; \"around 40%\"; \"average pore size of commercial separators is 30-200 nm\"",
+    "locator": "Introduction; sections on properties",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   },
+   {
+    "title": "A Review and Recent Developments in Membrane Separators for Rechargeable Lithium-ion Batteries (Lee, Yanilmaz, Toprakci, Fu, Zhang)",
+    "publisher": "Energy & Environmental Science, accepted manuscript (RSC)",
+    "url": "https://pubs.rsc.org/en/content/getauthorversionpdf/c4ee01432d",
+    "type": "review",
+    "quote": "\"it provides a physical barrier between the positive and negative electrodes in order to prevent electrical short circuits\"; \"Most separators are not ionically conductive and ion transport occurs only after they are filled with liquid electrolyte.\"; \"the thermal runaway temperature of these separators is typically 130 C\"; \"the PE layer melts and blocks the pathway of ions\"; \"20-25 um\"; \"submicron pore size\"; \"40-60 %\"",
+    "locator": "Separator requirements; shutdown",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   }
+  ]
+ },
+ {
+  "id": "3.5",
+  "beat": 3,
+  "claim": "The separator was a safety design decision: the Polymer Journal history says the key to LIB safety has been a safety function in the separator, and credits Asahi Kasei with showing microporous polyethylene film as the separator with a fuse function.",
+  "numbers": [],
+  "status": "partial",
+  "sources": [
+   {
+    "title": "Details of LIB development and separator development (Polymer Journal, article pj201025; exact title and authors not shown in fetched text)",
+    "publisher": "Nature Publishing Group / Polymer Journal",
+    "url": "https://www.nature.com/articles/pj201025",
+    "type": "journal article",
+    "quote": "\"The key to ensuring the safety of LIBs has been the use of a safety function in the separator.\" \"The Asahi Kasei Corporation first demonstrated that a microporous PE film is the optimum LIB separator with a fuse function.\" \"If this temperature is reached, the pores of the separator close by melting and stop the flow of Li ions.\"",
+    "locator": "Section heading 'Details of LIB development and separator development'",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   },
+   {
+    "title": "Scientific Background: Lithium-ion batteries (Nobel Prize in Chemistry 2019)",
+    "publisher": "Royal Swedish Academy of Sciences (nobelprize.org)",
+    "url": "https://www.kva.se/app/uploads/2019/10/scibackkeen19.pdf",
+    "type": "Nobel committee report",
+    "quote": "\"resulting in electrons moving from the electrode through the circuit\"; electrodes \"physically separated by a barrier material\"; graphite could \"accommodate up to one lithium ion per six carbon atoms\"; \"ion transfer cell ... (a.k.a. rocking chair cells)\"; \"Separator layers composed of polyethylene or polypropylene were used.\"",
+    "locator": "Sections on cell operation and history",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   }
+  ],
+  "note": "Asahi credit rests on one article; the Nobel background only says Asahi's group (Yoshino) did the 1985 work and that PE or PP separators were used. Second source needed for the 'Asahi first demonstrated' wording, or drop the credit."
+ },
+ {
+  "id": "4.1",
+  "beat": 4,
+  "claim": "The separator is also a thermal fuse: a shutdown separator is a microporous membrane that closes its pores at a set temperature, which stops ions flowing and so stops the cell.",
+  "numbers": [],
+  "status": "supported",
+  "sources": [
+   {
+    "title": "Details of LIB development and separator development (Polymer Journal, article pj201025; exact title and authors not shown in fetched text)",
+    "publisher": "Nature Publishing Group / Polymer Journal",
+    "url": "https://www.nature.com/articles/pj201025",
+    "type": "journal article",
+    "quote": "\"The key to ensuring the safety of LIBs has been the use of a safety function in the separator.\" \"The Asahi Kasei Corporation first demonstrated that a microporous PE film is the optimum LIB separator with a fuse function.\" \"If this temperature is reached, the pores of the separator close by melting and stop the flow of Li ions.\"",
+    "locator": "Section heading 'Details of LIB development and separator development'",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   },
+   {
+    "title": "US 6,180,280 Trilayer battery separator",
+    "publisher": "USPTO via Google Patents; assignee Celgard LLC (expired for non-payment, lapse 2009-01-30)",
+    "url": "https://patents.google.com/patent/US6180280B1/en",
+    "type": "patent",
+    "quote": "\"A shutdown battery separator is a microporous membrane which closes its pores at some temperature\"; separator function \"to prevent direct contact between electrodes of opposite polarity and to contain electrolyte\"",
+    "locator": "Background",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   },
+   {
+    "title": "Lithium Battery Cell Separator Dendrite Detection, DOT/FAA/TC-20/31 (J. Kumar, Univ. of Dayton Research Institute, 29 Jun 2020)",
+    "publisher": "US FAA William J. Hughes Technical Center",
+    "url": "https://rosap.ntl.bts.gov/view/dot/57832/dot_57832_DS1.pdf",
+    "type": "government report",
+    "quote": "\"During the shutdown temperature range, the pores of the separator close.\" \"Electrical shorts allow a huge current flow between electrodes that produces heat.\"",
+    "locator": "Introduction",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   },
+   {
+    "title": "A Review and Recent Developments in Membrane Separators for Rechargeable Lithium-ion Batteries (Lee, Yanilmaz, Toprakci, Fu, Zhang)",
+    "publisher": "Energy & Environmental Science, accepted manuscript (RSC)",
+    "url": "https://pubs.rsc.org/en/content/getauthorversionpdf/c4ee01432d",
+    "type": "review",
+    "quote": "\"it provides a physical barrier between the positive and negative electrodes in order to prevent electrical short circuits\"; \"Most separators are not ionically conductive and ion transport occurs only after they are filled with liquid electrolyte.\"; \"the thermal runaway temperature of these separators is typically 130 C\"; \"the PE layer melts and blocks the pathway of ions\"; \"20-25 um\"; \"submicron pore size\"; \"40-60 %\"",
+    "locator": "Separator requirements; shutdown",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   }
+  ]
+ },
+ {
+  "id": "4.2",
+  "beat": 4,
+  "claim": "Polyethylene softens and shuts down at about 130 degrees C; polypropylene holds to about 160 degrees C.",
+  "numbers": [
+   "PE about 130 C",
+   "PP about 160 C (Lingappan 160; other sources 165 not opened)"
+  ],
+  "status": "supported",
+  "sources": [
+   {
+    "title": "A comprehensive review of separator membranes in lithium-ion batteries (Lingappan, Lee, Passerini, Pecht)",
+    "publisher": "Peer-reviewed review, hosted at KIT repository (year not shown in fetched text)",
+    "url": "https://publikationen.bibliothek.kit.edu/1000162410/157161045",
+    "type": "review",
+    "quote": "\"prevent physical and electrical contact between the electrodes while permitting ion transport\"; \"the separators begin to melt down (130 C for PE and 160 C for PP)\"; \"generally set below 25 um\"; \"around 40%\"; \"average pore size of commercial separators is 30-200 nm\"",
+    "locator": "Introduction; sections on properties",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   },
+   {
+    "title": "A Review and Recent Developments in Membrane Separators for Rechargeable Lithium-ion Batteries (Lee, Yanilmaz, Toprakci, Fu, Zhang)",
+    "publisher": "Energy & Environmental Science, accepted manuscript (RSC)",
+    "url": "https://pubs.rsc.org/en/content/getauthorversionpdf/c4ee01432d",
+    "type": "review",
+    "quote": "\"it provides a physical barrier between the positive and negative electrodes in order to prevent electrical short circuits\"; \"Most separators are not ionically conductive and ion transport occurs only after they are filled with liquid electrolyte.\"; \"the thermal runaway temperature of these separators is typically 130 C\"; \"the PE layer melts and blocks the pathway of ions\"; \"20-25 um\"; \"submicron pore size\"; \"40-60 %\"",
+    "locator": "Separator requirements; shutdown",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   },
+   {
+    "title": "The Role of Separator Thermal Stability in Safety Characteristics of Lithium-ion Batteries (Zhou et al.), J. Electrochem. Soc. 169, 090521 (2022)",
+    "publisher": "Journal of The Electrochemical Society (IOP)",
+    "url": "https://iopscience.iop.org/article/10.1149/1945-7111/ac8edf/meta",
+    "type": "journal article",
+    "quote": "Polymer separators \"can melt, shrink, vaporize, and collapse at high temperatures, causing internal short circuits\"; PE blocks pores near \"around 130 C\"; trilayer PP/PE/PP: middle PE layer melts about 110 C and large-scale collapse between 142 C and 171 C",
+    "locator": "Abstract and results (as summarised by fetch)",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   }
+  ]
+ },
+ {
+  "id": "4.3",
+  "beat": 4,
+  "claim": "Many separators layer polypropylene around polyethylene (PP/PE/PP) so the low-melting middle layer closes the pores while the outer layers keep the film's shape.",
+  "numbers": [],
+  "status": "supported",
+  "sources": [
+   {
+    "title": "Battery separators (The Electrochemical Society Interface, Summer 2012)",
+    "publisher": "The Electrochemical Society",
+    "url": "https://www.electrochem.org/dl/interface/sum/sum12/sum12_p061_065.pdf",
+    "type": "society magazine",
+    "quote": "\"The primary function of the separator is to prevent physical contact between the anode and cathode\"; \"Most commonly, these are polyethylene (PE) or polypropylene (PP)\"; \"typically >40% porosity, approximately 25 um thick\"; \"the lower melting component melts and fills the pores of the other solid layer\"",
+    "locator": "pp. 61-65",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   },
+   {
+    "title": "The Role of Separator Thermal Stability in Safety Characteristics of Lithium-ion Batteries (Zhou et al.), J. Electrochem. Soc. 169, 090521 (2022)",
+    "publisher": "Journal of The Electrochemical Society (IOP)",
+    "url": "https://iopscience.iop.org/article/10.1149/1945-7111/ac8edf/meta",
+    "type": "journal article",
+    "quote": "Polymer separators \"can melt, shrink, vaporize, and collapse at high temperatures, causing internal short circuits\"; PE blocks pores near \"around 130 C\"; trilayer PP/PE/PP: middle PE layer melts about 110 C and large-scale collapse between 142 C and 171 C",
+    "locator": "Abstract and results (as summarised by fetch)",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   },
+   {
+    "title": "US 6,180,280 Trilayer battery separator",
+    "publisher": "USPTO via Google Patents; assignee Celgard LLC (expired for non-payment, lapse 2009-01-30)",
+    "url": "https://patents.google.com/patent/US6180280B1/en",
+    "type": "patent",
+    "quote": "\"A shutdown battery separator is a microporous membrane which closes its pores at some temperature\"; separator function \"to prevent direct contact between electrodes of opposite polarity and to contain electrolyte\"",
+    "locator": "Background",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   }
+  ],
+  "note": "Celgard US 5,691,077 'Shutdown, trilayer battery separator' title seen in search results only; its page failed to fetch. US 6,180,280 describes shutdown separators. Fact check should open 5,691,077."
+ },
+ {
+  "id": "4.4",
+  "beat": 4,
+  "claim": "The fuse has limits: if the cell keeps heating after shutdown, the film can melt, shrink or collapse and the electrodes touch, causing an internal short. Collapse ranges depend on the separator type.",
+  "numbers": [],
+  "status": "supported",
+  "sources": [
+   {
+    "title": "The Role of Separator Thermal Stability in Safety Characteristics of Lithium-ion Batteries (Zhou et al.), J. Electrochem. Soc. 169, 090521 (2022)",
+    "publisher": "Journal of The Electrochemical Society (IOP)",
+    "url": "https://iopscience.iop.org/article/10.1149/1945-7111/ac8edf/meta",
+    "type": "journal article",
+    "quote": "Polymer separators \"can melt, shrink, vaporize, and collapse at high temperatures, causing internal short circuits\"; PE blocks pores near \"around 130 C\"; trilayer PP/PE/PP: middle PE layer melts about 110 C and large-scale collapse between 142 C and 171 C",
+    "locator": "Abstract and results (as summarised by fetch)",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   },
+   {
+    "title": "Lithium Battery Cell Separator Dendrite Detection, DOT/FAA/TC-20/31 (J. Kumar, Univ. of Dayton Research Institute, 29 Jun 2020)",
+    "publisher": "US FAA William J. Hughes Technical Center",
+    "url": "https://rosap.ntl.bts.gov/view/dot/57832/dot_57832_DS1.pdf",
+    "type": "government report",
+    "quote": "\"During the shutdown temperature range, the pores of the separator close.\" \"Electrical shorts allow a huge current flow between electrodes that produces heat.\"",
+    "locator": "Introduction",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   }
+  ],
+  "note": "Zhou gives trilayer collapse 142 to 171 C; FAA gives 100 to 150 C melt/fracture and ceramic-coated above 160. Numbers conflict across types: say it without a number."
+ },
+ {
+  "id": "4.5",
+  "beat": 4,
+  "claim": "Some modern separators add ceramic coatings to survive higher temperatures.",
+  "numbers": [],
+  "status": "partial",
+  "sources": [
+   {
+    "title": "Lithium Battery Cell Separator Dendrite Detection, DOT/FAA/TC-20/31 (J. Kumar, Univ. of Dayton Research Institute, 29 Jun 2020)",
+    "publisher": "US FAA William J. Hughes Technical Center",
+    "url": "https://rosap.ntl.bts.gov/view/dot/57832/dot_57832_DS1.pdf",
+    "type": "government report",
+    "quote": "\"During the shutdown temperature range, the pores of the separator close.\" \"Electrical shorts allow a huge current flow between electrodes that produces heat.\"",
+    "locator": "Introduction",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   },
+   {
+    "title": "Battery separators (The Electrochemical Society Interface, Summer 2012)",
+    "publisher": "The Electrochemical Society",
+    "url": "https://www.electrochem.org/dl/interface/sum/sum12/sum12_p061_065.pdf",
+    "type": "society magazine",
+    "quote": "\"The primary function of the separator is to prevent physical contact between the anode and cathode\"; \"Most commonly, these are polyethylene (PE) or polypropylene (PP)\"; \"typically >40% porosity, approximately 25 um thick\"; \"the lower melting component melts and fills the pores of the other solid layer\"",
+    "locator": "pp. 61-65",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   }
+  ],
+  "note": "Both sources only mention coated/ceramic separators in passing. Optional beat, keep one line or drop."
+ },
+ {
+  "id": "5.1",
+  "beat": 5,
+  "claim": "A lithium-ion battery is not based on chemical reactions that break the electrodes down; it works by lithium ions flowing back and forth between anode and cathode and being stored within the electrode materials.",
+  "numbers": [],
+  "status": "partial",
+  "sources": [
+   {
+    "title": "Press release: The Nobel Prize in Chemistry 2019",
+    "publisher": "The Royal Swedish Academy of Sciences (nobelprize.org)",
+    "url": "https://www.nobelprize.org/prizes/chemistry/2019/press-release/",
+    "type": "Nobel committee",
+    "quote": "\"not based upon chemical reactions that break down the electrodes, but upon lithium ions flowing back and forth between the anode and cathode.\" TiS2 cathode has \"spaces that can house - intercalate - lithium ions.\"",
+    "locator": "Body",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   },
+   {
+    "title": "Popular information: The Nobel Prize in Chemistry 2019",
+    "publisher": "The Royal Swedish Academy of Sciences (nobelprize.org)",
+    "url": "https://www.nobelprize.org/prizes/chemistry/2019/popular-information/",
+    "type": "Nobel committee",
+    "quote": "Lithium ions \"move back and forth between the electrodes\" and are stored within the electrode materials rather than converted into a metal; metallic lithium grew \"whiskers\" that could short-circuit; Yoshino used cobalt oxide cathode and a carbon anode of petroleum coke",
+    "locator": "Body",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   }
+  ],
+  "note": "Both are nobelprize.org pages (one publisher family). Independent second source: Kinoshita definition of intercalation (5.2). Count as thin."
+ },
+ {
+  "id": "5.2",
+  "beat": 5,
+  "claim": "Intercalation means inserting a substance between the carbon sheets of the graphite lattice; in graphite lithium ions slot between the layers.",
+  "numbers": [],
+  "status": "supported",
+  "sources": [
+   {
+    "title": "Advanced Anode Materials for Li-Ion Batteries, LBNL-40721 (K. Kinoshita, 1997)",
+    "publisher": "Lawrence Berkeley National Laboratory (US DOE) via eScholarship",
+    "url": "https://escholarship.org/content/qt1dv7m56d/qt1dv7m56d.pdf?t=p21ml2",
+    "type": "lab report",
+    "quote": "Intercalation is \"the process of inserting a substance between the carbon sheets of the graphite lattice.\" \"The usual limiting composition of Li-intercalated graphite is LiC6.\" reversible capacity of 372 mAh/g",
+    "locator": "Graphite section",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   },
+   {
+    "title": "Exploring Anomalous Charge Storage in Anode Materials for Next-Generation Li Rechargeable Batteries (Kim, Choi, Yoon et al.)",
+    "publisher": "Peer-reviewed (PubMed Central / NSF PAR copy; journal and year not shown in fetched text)",
+    "url": "https://par.nsf.gov/servlets/purl/10184769",
+    "type": "journal article",
+    "quote": "carbonaceous materials \"theoretically deliver a capacity of 372 mAh g-1 based on the reversible Li intercalation to form LiC6.\"",
+    "locator": "Introduction",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   },
+   {
+    "title": "Scientific Background: Lithium-ion batteries (Nobel Prize in Chemistry 2019)",
+    "publisher": "Royal Swedish Academy of Sciences (nobelprize.org)",
+    "url": "https://www.kva.se/app/uploads/2019/10/scibackkeen19.pdf",
+    "type": "Nobel committee report",
+    "quote": "\"resulting in electrons moving from the electrode through the circuit\"; electrodes \"physically separated by a barrier material\"; graphite could \"accommodate up to one lithium ion per six carbon atoms\"; \"ion transfer cell ... (a.k.a. rocking chair cells)\"; \"Separator layers composed of polyethylene or polypropylene were used.\"",
+    "locator": "Sections on cell operation and history",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   }
+  ]
+ },
+ {
+  "id": "5.3",
+  "beat": 5,
+  "claim": "Graphite can hold at most about one lithium per six carbon atoms (LiC6), a reversible capacity near 372 mAh per gram.",
+  "numbers": [
+   "one lithium per six carbons",
+   "372 mAh/g"
+  ],
+  "status": "supported",
+  "sources": [
+   {
+    "title": "Advanced Anode Materials for Li-Ion Batteries, LBNL-40721 (K. Kinoshita, 1997)",
+    "publisher": "Lawrence Berkeley National Laboratory (US DOE) via eScholarship",
+    "url": "https://escholarship.org/content/qt1dv7m56d/qt1dv7m56d.pdf?t=p21ml2",
+    "type": "lab report",
+    "quote": "Intercalation is \"the process of inserting a substance between the carbon sheets of the graphite lattice.\" \"The usual limiting composition of Li-intercalated graphite is LiC6.\" reversible capacity of 372 mAh/g",
+    "locator": "Graphite section",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   },
+   {
+    "title": "Exploring Anomalous Charge Storage in Anode Materials for Next-Generation Li Rechargeable Batteries (Kim, Choi, Yoon et al.)",
+    "publisher": "Peer-reviewed (PubMed Central / NSF PAR copy; journal and year not shown in fetched text)",
+    "url": "https://par.nsf.gov/servlets/purl/10184769",
+    "type": "journal article",
+    "quote": "carbonaceous materials \"theoretically deliver a capacity of 372 mAh g-1 based on the reversible Li intercalation to form LiC6.\"",
+    "locator": "Introduction",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   },
+   {
+    "title": "Scientific Background: Lithium-ion batteries (Nobel Prize in Chemistry 2019)",
+    "publisher": "Royal Swedish Academy of Sciences (nobelprize.org)",
+    "url": "https://www.kva.se/app/uploads/2019/10/scibackkeen19.pdf",
+    "type": "Nobel committee report",
+    "quote": "\"resulting in electrons moving from the electrode through the circuit\"; electrodes \"physically separated by a barrier material\"; graphite could \"accommodate up to one lithium ion per six carbon atoms\"; \"ion transfer cell ... (a.k.a. rocking chair cells)\"; \"Separator layers composed of polyethylene or polypropylene were used.\"",
+    "locator": "Sections on cell operation and history",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   }
+  ]
+ },
+ {
+  "id": "5.4",
+  "beat": 5,
+  "claim": "In a 'rocking-chair' cell both electrodes are intercalation hosts, so the ions simply rock back and forth between them. The idea is credited to Michel Armand's group in the 1970s.",
+  "numbers": [],
+  "status": "partial",
+  "sources": [
+   {
+    "title": "Scientific Background: Lithium-ion batteries (Nobel Prize in Chemistry 2019)",
+    "publisher": "Royal Swedish Academy of Sciences (nobelprize.org)",
+    "url": "https://www.kva.se/app/uploads/2019/10/scibackkeen19.pdf",
+    "type": "Nobel committee report",
+    "quote": "\"resulting in electrons moving from the electrode through the circuit\"; electrodes \"physically separated by a barrier material\"; graphite could \"accommodate up to one lithium ion per six carbon atoms\"; \"ion transfer cell ... (a.k.a. rocking chair cells)\"; \"Separator layers composed of polyethylene or polypropylene were used.\"",
+    "locator": "Sections on cell operation and history",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   },
+   {
+    "title": "Rocking-chair battery history (PMC7215417; title not shown in fetched text)",
+    "publisher": "PubMed Central",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7215417",
+    "type": "journal article",
+    "quote": "\"this battery was named the rocking-chair battery (later the lithium-ion battery)\"; \"In the 1970s, Armand proposed the fabrication of a lithium-ion battery based on two different intercalation materials\"",
+    "locator": "History section",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   }
+  ],
+  "note": "One line on Armand (who he was) is not sourced in what was opened: sources only say 'Armand' and 'group of Armand'. Do not write a bio line until a source is found, or drop the name."
+ },
+ {
+  "id": "5.5",
+  "beat": 5,
+  "claim": "The first rechargeable lithium cells used metallic lithium; repeated charging grew lithium whiskers that could short-circuit the cell. Replacing the metal with a carbon anode that holds lithium ions avoided this.",
+  "numbers": [],
+  "status": "partial",
+  "sources": [
+   {
+    "title": "Popular information: The Nobel Prize in Chemistry 2019",
+    "publisher": "The Royal Swedish Academy of Sciences (nobelprize.org)",
+    "url": "https://www.nobelprize.org/prizes/chemistry/2019/popular-information/",
+    "type": "Nobel committee",
+    "quote": "Lithium ions \"move back and forth between the electrodes\" and are stored within the electrode materials rather than converted into a metal; metallic lithium grew \"whiskers\" that could short-circuit; Yoshino used cobalt oxide cathode and a carbon anode of petroleum coke",
+    "locator": "Body",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   },
+   {
+    "title": "Lithium Battery Cell Separator Dendrite Detection, DOT/FAA/TC-20/31 (J. Kumar, Univ. of Dayton Research Institute, 29 Jun 2020)",
+    "publisher": "US FAA William J. Hughes Technical Center",
+    "url": "https://rosap.ntl.bts.gov/view/dot/57832/dot_57832_DS1.pdf",
+    "type": "government report",
+    "quote": "\"During the shutdown temperature range, the pores of the separator close.\" \"Electrical shorts allow a huge current flow between electrodes that produces heat.\"",
+    "locator": "Introduction",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   }
+  ],
+  "note": "FAA source only mentions dendrite detection as a topic of the report; fetch did not quote the whisker statement. Needs a second independent source (for example Yoshino lecture or Argonne)."
+ },
+ {
+  "id": "5.6",
+  "beat": 5,
+  "claim": "Yoshino's carbon-anode cell survived a test where a steel weight was dropped on it, with no sign of danger an hour later, while a pure lithium cell failed such tests.",
+  "numbers": [],
+  "status": "partial",
+  "sources": [
+   {
+    "title": "Nobel Lecture: Akira Yoshino (2019)",
+    "publisher": "The Nobel Foundation",
+    "url": "https://nobelprize.org/uploads/2019/10/yoshino-lecture.pdf",
+    "type": "Nobel lecture",
+    "quote": "\"the first commercial LIB was manufactured and sold in Japan in 1991\"; carbon/LiCoO2 battery \"showed no sign of danger even one hour after being smashed\" in a steel-weight test",
+    "locator": "Lecture text",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   },
+   {
+    "title": "Popular information: The Nobel Prize in Chemistry 2019",
+    "publisher": "The Royal Swedish Academy of Sciences (nobelprize.org)",
+    "url": "https://www.nobelprize.org/prizes/chemistry/2019/popular-information/",
+    "type": "Nobel committee",
+    "quote": "Lithium ions \"move back and forth between the electrodes\" and are stored within the electrode materials rather than converted into a metal; metallic lithium grew \"whiskers\" that could short-circuit; Yoshino used cobalt oxide cathode and a carbon anode of petroleum coke",
+    "locator": "Body",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   }
+  ],
+  "note": "Two Nobel Foundation documents (one family). Keep as a historical anecdote; no how-to."
+ },
+ {
+  "id": "5.7",
+  "beat": 5,
+  "claim": "Timeline: Whittingham made a working lithium battery with a titanium disulphide cathode in the early 1970s (with a lithium-metal anode, so not yet a lithium-ion cell); Goodenough's cobalt oxide cathode about 1980 roughly doubled the voltage to about 4 volts; Yoshino built the carbon-anode cell in 1985; Sony sold the first commercial cell in 1991.",
+  "numbers": [
+   "early 1970s",
+   "about 4 volts",
+   "1985",
+   "1991"
+  ],
+  "status": "supported",
+  "sources": [
+   {
+    "title": "Popular information: The Nobel Prize in Chemistry 2019",
+    "publisher": "The Royal Swedish Academy of Sciences (nobelprize.org)",
+    "url": "https://www.nobelprize.org/prizes/chemistry/2019/popular-information/",
+    "type": "Nobel committee",
+    "quote": "Lithium ions \"move back and forth between the electrodes\" and are stored within the electrode materials rather than converted into a metal; metallic lithium grew \"whiskers\" that could short-circuit; Yoshino used cobalt oxide cathode and a carbon anode of petroleum coke",
+    "locator": "Body",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   },
+   {
+    "title": "M. Stanley Whittingham - Facts",
+    "publisher": "The Nobel Foundation",
+    "url": "https://www.nobelprize.org/prizes/chemistry/2019/whittingham/facts/",
+    "type": "Nobel committee",
+    "quote": "Born 22 December 1941, Nottingham, England; doctorate Oxford 1968; Exxon then Binghamton University; in the 1970s developed titanium disulphide cathode whose spaces hold lithium ions",
+    "locator": "Facts",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   },
+   {
+    "title": "John B. Goodenough - Facts",
+    "publisher": "The Nobel Foundation",
+    "url": "https://www.nobelprize.org/prizes/chemistry/2019/goodenough/facts/",
+    "type": "Nobel committee",
+    "quote": "Born 25 July 1922, Jena, Germany; died 25 June 2023, Austin, Texas; University of Texas at Austin; \"In 1980, he developed a lithium battery with a cobalt oxide cathode that delivered higher voltage than earlier designs.\"",
+    "locator": "Facts",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   },
+   {
+    "title": "Akira Yoshino (Asahi Kasei)",
+    "publisher": "Asahi Kasei Corporation",
+    "url": "https://www.asahi-kasei.co.jp/asahi/en/yoshino/",
+    "type": "company page",
+    "quote": "\"In 1985 Dr. Yoshino changed the negative electrode material from polyacetylene to carbonaceous material\" \"The LIB was commercialized in 1991 by Sony and in 1992 by a joint venture between Asahi Kasei and Toshiba.\"",
+    "locator": "Body",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   },
+   {
+    "title": "John B. Goodenough",
+    "publisher": "Encyclopaedia Britannica",
+    "url": "https://www.britannica.com/biography/John-B-Goodenough",
+    "type": "encyclopedia",
+    "quote": "Born 25 July 1922, Jena; died 25 June 2023, Austin; \"In 1979 he and his collaborators built a battery with a cobalt oxide cathode that reached about 4 volts.\"",
+    "locator": "Body",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   }
+  ],
+  "note": "Conflict: Britannica says Goodenough's cobalt oxide cell was 1979 and calls Whittingham's metal-anode cell 'the first lithium-ion battery'. Nobel says 1980 and 'first functional lithium battery'. Use Nobel wording. The Nobel popular page does not name Sony; Asahi Kasei does."
+ },
+ {
+  "id": "5.8",
+  "beat": 5,
+  "claim": "Who they were. John B. Goodenough (1922-2023): US physicist at the University of Texas at Austin, oldest Nobel laureate at the time, found the cobalt oxide cathode. M. Stanley Whittingham (born 1941): British-born chemist at Binghamton University, built the first working lithium battery with a titanium disulphide cathode. Akira Yoshino (born 1948): Japanese chemist at Asahi Kasei, built the carbon-anode cell that became the first commercial lithium-ion battery.",
+  "numbers": [
+   "born 1922, died 2023 aged 100",
+   "born 1941",
+   "born 1948"
+  ],
+  "status": "supported",
+  "sources": [
+   {
+    "title": "John B. Goodenough - Facts",
+    "publisher": "The Nobel Foundation",
+    "url": "https://www.nobelprize.org/prizes/chemistry/2019/goodenough/facts/",
+    "type": "Nobel committee",
+    "quote": "Born 25 July 1922, Jena, Germany; died 25 June 2023, Austin, Texas; University of Texas at Austin; \"In 1980, he developed a lithium battery with a cobalt oxide cathode that delivered higher voltage than earlier designs.\"",
+    "locator": "Facts",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   },
+   {
+    "title": "M. Stanley Whittingham - Facts",
+    "publisher": "The Nobel Foundation",
+    "url": "https://www.nobelprize.org/prizes/chemistry/2019/whittingham/facts/",
+    "type": "Nobel committee",
+    "quote": "Born 22 December 1941, Nottingham, England; doctorate Oxford 1968; Exxon then Binghamton University; in the 1970s developed titanium disulphide cathode whose spaces hold lithium ions",
+    "locator": "Facts",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   },
+   {
+    "title": "Akira Yoshino - Facts",
+    "publisher": "The Nobel Foundation",
+    "url": "https://www.nobelprize.org/prizes/chemistry/2019/yoshino/facts/",
+    "type": "Nobel committee",
+    "quote": "Born 30 January 1948, Suita, Japan; joined Asahi Kasei in 1972; in 1985 developed a battery with a petroleum coke anode, \"the first commercially viable lithium-ion battery\"",
+    "locator": "Facts",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   },
+   {
+    "title": "John B. Goodenough obituary",
+    "publisher": "Cockrell School of Engineering, University of Texas at Austin",
+    "url": "https://cockrell.utexas.edu/?p=23892",
+    "type": "university news",
+    "quote": "Died at age 100 (reported 26 June 2023); professor at UT Austin for 37 years; \"At the time, he was the oldest person to receive a Nobel Prize.\"",
+    "locator": "Body",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   },
+   {
+    "title": "John B. Goodenough",
+    "publisher": "Encyclopaedia Britannica",
+    "url": "https://www.britannica.com/biography/John-B-Goodenough",
+    "type": "encyclopedia",
+    "quote": "Born 25 July 1922, Jena; died 25 June 2023, Austin; \"In 1979 he and his collaborators built a battery with a cobalt oxide cathode that reached about 4 volts.\"",
+    "locator": "Body",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   }
+  ]
+ },
+ {
+  "id": "6.1",
+  "beat": 6,
+  "claim": "Fast charging is hard on the cell because lithium can plate as metal on the graphite surface instead of going between its layers; Argonne calls plating the primary culprit behind fast-charge life loss.",
+  "numbers": [],
+  "status": "supported",
+  "sources": [
+   {
+    "title": "Extreme fast charge (Argonne ACCESS)",
+    "publisher": "Argonne National Laboratory (US DOE)",
+    "url": "https://www.anl.gov/access/research/projects/extreme-fast-charge",
+    "type": "lab page",
+    "quote": "\"lithium plating is thought to be the primary culprit\"; \"a rapid temperature rise\"; \"ultra-fast recharging seriously degrades battery life and poses safety hazards\"; goal \"rechargeable within 15 minutes or less\"",
+    "locator": "Project description",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   },
+   {
+    "title": "Sensitivity and Reliability of Key Electrochemical Markers for Detecting Lithium Plating during Extreme Fast Charging (Chinnam, Tanim, Dufek et al., Feb 2022)",
+    "publisher": "Idaho National Laboratory (US DOE), OSTI",
+    "url": "https://www.osti.gov/servlets/purl/1842943",
+    "type": "lab paper",
+    "quote": "\"Lithium plating is one of the key challenges for enabling extreme fast charging.\" \"large negative overpotentials promote less graphite utilization and more Li plating.\" \"most of the plated Li becomes irreversible because of either forming dead Li or reacting with electrolyte.\"",
+    "locator": "Introduction",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   },
+   {
+    "title": "Quantifying Heterogeneities/Degradation During Fast Charge (A. Colclasure, BAT461), DOE VTO Annual Merit Review 2021",
+    "publisher": "National Renewable Energy Laboratory (US DOE)",
+    "url": "https://www.nrel.gov:443/docs/fy22osti/79993.pdf",
+    "type": "lab slides",
+    "quote": "\"Lithium plating is not fully reversible and stripping of large lithium causes graphite exfoliation.\"",
+    "locator": "Slides (not peer reviewed)",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   }
+  ]
+ },
+ {
+  "id": "6.2",
+  "beat": 6,
+  "claim": "Much of the plated lithium cannot be recovered: it becomes dead lithium or reacts with the electrolyte, so the cell permanently loses lithium.",
+  "numbers": [],
+  "status": "supported",
+  "sources": [
+   {
+    "title": "Sensitivity and Reliability of Key Electrochemical Markers for Detecting Lithium Plating during Extreme Fast Charging (Chinnam, Tanim, Dufek et al., Feb 2022)",
+    "publisher": "Idaho National Laboratory (US DOE), OSTI",
+    "url": "https://www.osti.gov/servlets/purl/1842943",
+    "type": "lab paper",
+    "quote": "\"Lithium plating is one of the key challenges for enabling extreme fast charging.\" \"large negative overpotentials promote less graphite utilization and more Li plating.\" \"most of the plated Li becomes irreversible because of either forming dead Li or reacting with electrolyte.\"",
+    "locator": "Introduction",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   },
+   {
+    "title": "Lithium-Ion Battery Life Model with Electrode Cracking and Early-Life Break-in Processes (Smith, Gasper, Colclasure, Shimonishi, Yoshida), J. Electrochem. Soc. 168, 100530 (2021)",
+    "publisher": "National Renewable Energy Laboratory (US DOE) / JES",
+    "url": "https://www.nrel.gov/docs/fy22osti/79499.pdf",
+    "type": "lab paper",
+    "quote": "\"Calendar fade tracks with square-root-of-time, due to diffusion-limited SEI growth\"; \"Temperature-dependence shows typical Arrhenius behavior.\"; \"At 55 C, fade is greater at 100% than 90%.\"; \"Li plating and SEI growth both contribute to loss of Li inventory (LLI) capacity fade.\"",
+    "locator": "Results",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   },
+   {
+    "title": "Quantifying Heterogeneities/Degradation During Fast Charge (A. Colclasure, BAT461), DOE VTO Annual Merit Review 2021",
+    "publisher": "National Renewable Energy Laboratory (US DOE)",
+    "url": "https://www.nrel.gov:443/docs/fy22osti/79993.pdf",
+    "type": "lab slides",
+    "quote": "\"Lithium plating is not fully reversible and stripping of large lithium causes graphite exfoliation.\"",
+    "locator": "Slides (not peer reviewed)",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   }
+  ],
+  "note": "INL: 'most of the plated Li becomes irreversible'; NREL: 'not fully reversible'. Say 'much', not 'all'."
+ },
+ {
+  "id": "6.3",
+  "beat": 6,
+  "claim": "Fast charging also heats the cell (Argonne: rapid temperature rise) and ultra-fast recharging seriously degrades battery life.",
+  "numbers": [],
+  "status": "supported",
+  "sources": [
+   {
+    "title": "Extreme fast charge (Argonne ACCESS)",
+    "publisher": "Argonne National Laboratory (US DOE)",
+    "url": "https://www.anl.gov/access/research/projects/extreme-fast-charge",
+    "type": "lab page",
+    "quote": "\"lithium plating is thought to be the primary culprit\"; \"a rapid temperature rise\"; \"ultra-fast recharging seriously degrades battery life and poses safety hazards\"; goal \"rechargeable within 15 minutes or less\"",
+    "locator": "Project description",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   },
+   {
+    "title": "Tips for extending the lifetime of lithium-ion batteries",
+    "publisher": "University of Michigan College of Engineering",
+    "url": "https://seas.umich.edu/news/tips-extending-lifetime-lithium-ion-batteries",
+    "type": "university news",
+    "quote": "\"Using fast chargers is convenient but will degrade a lithium-ion battery more quickly than standard charging.\" \"Elevated temperatures can accelerate degradation of almost every battery component\" \"Minimize the amount of time the battery spends at either 100% or 0% charge.\"",
+    "locator": "Body",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   }
+  ]
+ },
+ {
+  "id": "6.4",
+  "beat": 6,
+  "claim": "Heat accelerates ageing: high temperatures speed up the growth of the solid electrolyte interphase (SEI), a film on the graphite that consumes lithium; calendar fade follows an Arrhenius (exponential-in-temperature) pattern.",
+  "numbers": [],
+  "status": "supported",
+  "sources": [
+   {
+    "title": "Lithium-Ion Battery Life Model with Electrode Cracking and Early-Life Break-in Processes (Smith, Gasper, Colclasure, Shimonishi, Yoshida), J. Electrochem. Soc. 168, 100530 (2021)",
+    "publisher": "National Renewable Energy Laboratory (US DOE) / JES",
+    "url": "https://www.nrel.gov/docs/fy22osti/79499.pdf",
+    "type": "lab paper",
+    "quote": "\"Calendar fade tracks with square-root-of-time, due to diffusion-limited SEI growth\"; \"Temperature-dependence shows typical Arrhenius behavior.\"; \"At 55 C, fade is greater at 100% than 90%.\"; \"Li plating and SEI growth both contribute to loss of Li inventory (LLI) capacity fade.\"",
+    "locator": "Results",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   },
+   {
+    "title": "Tips for extending the lifetime of lithium-ion batteries",
+    "publisher": "University of Michigan College of Engineering",
+    "url": "https://seas.umich.edu/news/tips-extending-lifetime-lithium-ion-batteries",
+    "type": "university news",
+    "quote": "\"Using fast chargers is convenient but will degrade a lithium-ion battery more quickly than standard charging.\" \"Elevated temperatures can accelerate degradation of almost every battery component\" \"Minimize the amount of time the battery spends at either 100% or 0% charge.\"",
+    "locator": "Body",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   }
+  ],
+  "note": "'SEI is a film on the graphite' is not explicitly defined in fetched text; fact check should source a one-line definition."
+ },
+ {
+  "id": "6.5",
+  "beat": 6,
+  "claim": "Time spent at 100 percent charge also ages a cell faster: NREL finds higher fade at 100 percent than at 90 percent at 55 C, and Michigan advises minimizing time at 100 and 0 percent.",
+  "numbers": [
+   "100 vs 90 percent at 55 C"
+  ],
+  "status": "supported",
+  "sources": [
+   {
+    "title": "Lithium-Ion Battery Life Model with Electrode Cracking and Early-Life Break-in Processes (Smith, Gasper, Colclasure, Shimonishi, Yoshida), J. Electrochem. Soc. 168, 100530 (2021)",
+    "publisher": "National Renewable Energy Laboratory (US DOE) / JES",
+    "url": "https://www.nrel.gov/docs/fy22osti/79499.pdf",
+    "type": "lab paper",
+    "quote": "\"Calendar fade tracks with square-root-of-time, due to diffusion-limited SEI growth\"; \"Temperature-dependence shows typical Arrhenius behavior.\"; \"At 55 C, fade is greater at 100% than 90%.\"; \"Li plating and SEI growth both contribute to loss of Li inventory (LLI) capacity fade.\"",
+    "locator": "Results",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   },
+   {
+    "title": "Tips for extending the lifetime of lithium-ion batteries",
+    "publisher": "University of Michigan College of Engineering",
+    "url": "https://seas.umich.edu/news/tips-extending-lifetime-lithium-ion-batteries",
+    "type": "university news",
+    "quote": "\"Using fast chargers is convenient but will degrade a lithium-ion battery more quickly than standard charging.\" \"Elevated temperatures can accelerate degradation of almost every battery component\" \"Minimize the amount of time the battery spends at either 100% or 0% charge.\"",
+    "locator": "Body",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   }
+  ],
+  "note": "NREL says SOC dependence at 25 C is non-monotonic. Do not generalise to 'always worse at 100'. Prefer Michigan's advice wording."
+ },
+ {
+  "id": "6.6",
+  "beat": 6,
+  "claim": "Battery University (secondary source) tabulates about 96 percent recoverable capacity after a year at 25 C stored at 40 percent charge versus about 80 percent stored full.",
+  "numbers": [
+   "96 percent",
+   "80 percent"
+  ],
+  "status": "single_source",
+  "sources": [
+   {
+    "title": "BU-702: How to Store Batteries",
+    "publisher": "Battery University (Cadex Electronics), secondary source",
+    "url": "https://www.batteryuniversity.com/article/how-to-store-batteries",
+    "type": "industry reference",
+    "quote": "\"Lithium-ion must be stored in a charged state, ideally at 40 percent.\" Table: after one year at 25 C, about 96% recoverable capacity at 40% charge versus 80% at 100% charge.",
+    "locator": "Table 2",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   }
+  ],
+  "note": "Single secondary source. Use only with a second source or drop the numbers."
+ },
+ {
+  "id": "7.1",
+  "beat": 7,
+  "claim": "Lithium-ion cells and batteries shipped on their own by air must be at no more than 30 percent of rated capacity.",
+  "numbers": [
+   "30 percent"
+  ],
+  "status": "supported",
+  "sources": [
+   {
+    "title": "Lithium Battery Guidance Document (2026 regulations)",
+    "publisher": "IATA",
+    "url": "https://www.iata.org/contentassets/05e6d8742b0047259bf3a700bc9d42b9/lithium-battery-guidance-document.pdf",
+    "type": "industry standard body",
+    "quote": "UN 3480 lithium-ion cells and batteries \"not exceeding 30% of their rated capacity\". \"It has been demonstrated that reducing the state of charge in a lithium-ion cell or battery, reduces the potential for a lithium-ion cell to go into thermal runaway.\"",
+    "locator": "PI 965 section",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   },
+   {
+    "title": "DGP/29-WP/6 working paper",
+    "publisher": "ICAO Dangerous Goods Panel",
+    "url": "https://www.icao.int/safety/DangerousGoods/DGP29/DGP.29.WP.006.4.en.pdf",
+    "type": "regulator working paper",
+    "quote": "Batteries on their own had to ship \"at a state of charge not exceeding 30 per cent of their rated capacity\"; limit \"was introduced in the 2015-2016 Edition of the Technical Instructions\"; \"it was never accepted as providing a safe level for all.\"",
+    "locator": "Appendix A",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   },
+   {
+    "title": "Hazardous Materials: Enhanced Safety Provisions for Lithium Batteries Transported by Aircraft (FAA), Federal Register 6 Mar 2019 (2019-03812)",
+    "publisher": "US PHMSA / Federal Register",
+    "url": "https://www.federalregister.gov/documents/2019/03/06/2019-03812/hazardous-materials-enhanced-safety-provisions-for-lithium-batteries-transported-by-aircraft-faa",
+    "type": "federal regulation",
+    "quote": "30 percent limit \"was determined based on FAA Technical Center test results\"; at 30 percent the tested cells vented without thermal runaway while cells at 50 and 100 percent had far more severe outcomes; ICAO measure effective 1 April 2016",
+    "locator": "Preamble",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   }
+  ]
+ },
+ {
+  "id": "7.2",
+  "beat": 7,
+  "claim": "The reason: lower state of charge reduces the chance of thermal runaway and limits its spread. In FAA tests cells at 30 percent vented without thermal runaway while cells at 50 and 100 percent had far more severe outcomes.",
+  "numbers": [],
+  "status": "supported",
+  "sources": [
+   {
+    "title": "Hazardous Materials: Enhanced Safety Provisions for Lithium Batteries Transported by Aircraft (FAA), Federal Register 6 Mar 2019 (2019-03812)",
+    "publisher": "US PHMSA / Federal Register",
+    "url": "https://www.federalregister.gov/documents/2019/03/06/2019-03812/hazardous-materials-enhanced-safety-provisions-for-lithium-batteries-transported-by-aircraft-faa",
+    "type": "federal regulation",
+    "quote": "30 percent limit \"was determined based on FAA Technical Center test results\"; at 30 percent the tested cells vented without thermal runaway while cells at 50 and 100 percent had far more severe outcomes; ICAO measure effective 1 April 2016",
+    "locator": "Preamble",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   },
+   {
+    "title": "Lithium Battery Guidance Document (2026 regulations)",
+    "publisher": "IATA",
+    "url": "https://www.iata.org/contentassets/05e6d8742b0047259bf3a700bc9d42b9/lithium-battery-guidance-document.pdf",
+    "type": "industry standard body",
+    "quote": "UN 3480 lithium-ion cells and batteries \"not exceeding 30% of their rated capacity\". \"It has been demonstrated that reducing the state of charge in a lithium-ion cell or battery, reduces the potential for a lithium-ion cell to go into thermal runaway.\"",
+    "locator": "PI 965 section",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   }
+  ]
+ },
+ {
+  "id": "7.3",
+  "beat": 7,
+  "claim": "The 30 percent limit took effect in the 2015-2016 ICAO edition (1 April 2016); it applies to batteries on their own, not those packed with or inside equipment, and the ICAO panel noted it was never accepted as safe for all cell types.",
+  "numbers": [],
+  "status": "supported",
+  "sources": [
+   {
+    "title": "DGP/29-WP/6 working paper",
+    "publisher": "ICAO Dangerous Goods Panel",
+    "url": "https://www.icao.int/safety/DangerousGoods/DGP29/DGP.29.WP.006.4.en.pdf",
+    "type": "regulator working paper",
+    "quote": "Batteries on their own had to ship \"at a state of charge not exceeding 30 per cent of their rated capacity\"; limit \"was introduced in the 2015-2016 Edition of the Technical Instructions\"; \"it was never accepted as providing a safe level for all.\"",
+    "locator": "Appendix A",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   },
+   {
+    "title": "Hazardous Materials: Enhanced Safety Provisions for Lithium Batteries Transported by Aircraft (FAA), Federal Register 6 Mar 2019 (2019-03812)",
+    "publisher": "US PHMSA / Federal Register",
+    "url": "https://www.federalregister.gov/documents/2019/03/06/2019-03812/hazardous-materials-enhanced-safety-provisions-for-lithium-batteries-transported-by-aircraft-faa",
+    "type": "federal regulation",
+    "quote": "30 percent limit \"was determined based on FAA Technical Center test results\"; at 30 percent the tested cells vented without thermal runaway while cells at 50 and 100 percent had far more severe outcomes; ICAO measure effective 1 April 2016",
+    "locator": "Preamble",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   }
+  ],
+  "note": "IATA 2026 text adds provisions for batteries packed with equipment from 1 Jan 2026; scope has been changing. Script should say 'cells and batteries shipped on their own' and avoid claiming every phone ships at 30 percent."
+ },
+ {
+  "id": "7.4",
+  "beat": 7,
+  "claim": "Storage advice matches: manufacturers and references suggest storing at a middle charge (Apple 50 percent for long storage; Battery University 40 percent) and keeping the battery cool.",
+  "numbers": [
+   "50 percent (Apple)",
+   "40 percent (BU)"
+  ],
+  "status": "supported",
+  "sources": [
+   {
+    "title": "Battery storage guidance",
+    "publisher": "Apple Support",
+    "url": "https://support.apple.com/en-vn/100731",
+    "type": "manufacturer",
+    "quote": "\"you should either charge or drain the battery until 50% of the charge remains.\" \"Cool environments are best\"",
+    "locator": "Long-term storage",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   },
+   {
+    "title": "BU-702: How to Store Batteries",
+    "publisher": "Battery University (Cadex Electronics), secondary source",
+    "url": "https://www.batteryuniversity.com/article/how-to-store-batteries",
+    "type": "industry reference",
+    "quote": "\"Lithium-ion must be stored in a charged state, ideally at 40 percent.\" Table: after one year at 25 C, about 96% recoverable capacity at 40% charge versus 80% at 100% charge.",
+    "locator": "Table 2",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   },
+   {
+    "title": "Tips for extending the lifetime of lithium-ion batteries",
+    "publisher": "University of Michigan College of Engineering",
+    "url": "https://seas.umich.edu/news/tips-extending-lifetime-lithium-ion-batteries",
+    "type": "university news",
+    "quote": "\"Using fast chargers is convenient but will degrade a lithium-ion battery more quickly than standard charging.\" \"Elevated temperatures can accelerate degradation of almost every battery component\" \"Minimize the amount of time the battery spends at either 100% or 0% charge.\"",
+    "locator": "Body",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   }
+  ],
+  "note": "Numbers differ: say 'about half' or 'a middle charge'."
+ }
+]
