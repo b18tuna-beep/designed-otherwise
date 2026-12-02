@@ -1,0 +1,1639 @@
+[
+ {
+  "id": "1.1",
+  "beat": 1,
+  "claim": "The steel box was not new. Before the first container ship (1956) the US Army had tested a reusable steel container (the Transporter, 1948) and fielded the CONEX box (late 1952), and a Polish engineer had patented rail wagons carrying portable bodies in 1919 to 1926 (never in commercial service).",
+  "numbers": [
+   {
+    "value": "9,000",
+    "unit": "lb",
+    "context": "Army Transporter capacity (1948)"
+   }
+  ],
+  "status": "supported (two different pre-1956 examples, one source each; no source states \"the box was not new\" as a general finding)",
+  "sources": [
+   {
+    "title": "Container history (US Army Transportation Corps material)",
+    "publisher": "GlobalSecurity.org",
+    "url": "https://www.globalsecurity.org/military/systems/ground/container-history.htm",
+    "type": "reference page",
+    "quote": "\"a rigid steel reusable container capable of carrying 9,000 pounds\"; Transportation Corps developed the CONEX (Container Express) in late 1952",
+    "locator": "Timeline: 1948 Transporter; late 1952 CONEX",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   },
+   {
+    "title": "Stanislaw Rodowicz Eng, the Forgotten Pioneer of Containerization in Poland (K. Lewandowski)",
+    "publisher": "Logistics and Transport (Poland), 2014",
+    "url": "https://yadda.icm.edu.pl/yadda/element/bwmeta1.element.baztech-7ea4cc13-a643-4157-ad57-de2400f06bba/c/lewandowski_logistics_and_transport_3_2014.pdf",
+    "type": "journal article",
+    "quote": "He developed the first draft of a container system in Poland in 1919 (French patent FR507533A, 18 Dec 1919; US1403568, 17 Jun 1922); the prototype never entered normal commercial service",
+    "locator": "Summary of Rodowicz patents and fate",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   }
+  ],
+  "note": "Two independent examples of boxes before 1956. GlobalSecurity is a reference site reproducing Army history; the Wikipedia Intermodal container article cites the US Army Transportation Museum and Heins (2013) for the same Army facts (not opened). Use \"boxes existed for decades\" with these as examples."
+ },
+ {
+  "id": "1.2",
+  "beat": 1,
+  "claim": "The pioneer container lines each used their own box and their own corner hardware. Sea-Land (Pan-Atlantic) started with 33 ft boxes then 35 ft; Matson used 24 ft; some Latin American competitors used 17 ft. The boxes \"stayed within the confines of the owner's distribution system\".",
+  "numbers": [
+   {
+    "value": "33 then 35",
+    "unit": "ft",
+    "context": "Sea-Land/Pan-Atlantic"
+   },
+   {
+    "value": "24",
+    "unit": "ft",
+    "context": "Matson"
+   },
+   {
+    "value": "17",
+    "unit": "ft",
+    "context": "Latin American competitor (ISO article)"
+   }
+  ],
+  "status": "supported",
+  "sources": [
+   {
+    "title": "The Standardized Container: Gateway Technologies in Cargo Transportation (T. M. Egyedi), Homo Oeconomicus 17, 2000, pp. 231-262 (author copy)",
+    "publisher": "Delft University of Technology (journal record: RePEc ideas.repec.org/a/hom/homoec/v17y2000p231-262.html)",
+    "url": "https://courses.edx.org/c4x/DelftX/NGI102x/asset/The_standarized_container.pdf",
+    "type": "peer-reviewed paper",
+    "quote": "\"Both companies used detachable cargo boxes with special corner fittings\"; \"The containers stayed within the confines of the owner's distribution system and his personal control.\" (Grey 1992)",
+    "locator": "Sec. 3.1",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   },
+   {
+    "title": "Boxing clever: How standardization built a global economy (ISOfocus)",
+    "publisher": "ISO",
+    "url": "https://www.iso.org/news/ref2215.html",
+    "type": "standards body article",
+    "quote": "His first containers were 33 ft, second generation 35 ft; Matson 24 ft; Latin American competitors a 17 ft model",
+    "locator": "Competing sizes section",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   },
+   {
+    "title": "Setting the standard (Australian National Maritime Museum, 18 Apr 2018)",
+    "publisher": "Australian National Maritime Museum",
+    "url": "https://sea.museum/2018/04/18/setting-the-standard",
+    "type": "museum article",
+    "quote": "Pan-Atlantic \"33 feet long\"; Matson \"24-foot boxes\"; Kooringa 1964 containers 16 feet 8 inches",
+    "locator": "Pre-standard sizes",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   }
+  ]
+ },
+ {
+  "id": "1.3",
+  "beat": 1,
+  "claim": "The first container voyage of the modern era: the Ideal-X sailed from Port Newark on 26 April 1956 bound for Houston, a converted World War II T-2 tanker with a reinforced deck carrying about 58 container bodies (trailer bodies detached from their wheels).",
+  "numbers": [
+   {
+    "value": "58",
+    "unit": "containers",
+    "context": "Ideal-X load (Cudahy also says 56 once)"
+   }
+  ],
+  "status": "supported",
+  "sources": [
+   {
+    "title": "The Containership Revolution: Malcom McLean's 1956 Innovation Goes Global (B. J. Cudahy), TR News 246, 2006",
+    "publisher": "Transportation Research Board (US National Academies)",
+    "url": "https://onlinepubs.trb.org/onlinepubs/trnews/trnews246containerrevolution.pdf",
+    "type": "journal article",
+    "quote": "Sailed from Berth 24, Port Newark, on April 26, 1956; converted T-2 tanker, 524 ft; deck held \"the bodies of 58 trailer trucks\"",
+    "locator": "Ideal X section",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   },
+   {
+    "title": "Estimating the effects of the container revolution on world trade (Bernhofen, El-Sahli, Kneller), GEP Research Paper 2013/02; published J. Intl Economics 98 (2016) 36-50",
+    "publisher": "University of Nottingham GEP / Journal of International Economics",
+    "url": "https://www.nottingham.ac.uk/gep/documents/papers/2013/2013-02.pdf",
+    "type": "peer-reviewed paper",
+    "quote": "Ideal-X \"made its maiden voyage from Port Newark to Houston, Texas\"; \"converted World War II tanker ... reinforced deck to sustain the load of 58 containers\"",
+    "locator": "Sec. 2 (history), p. 5",
+    "quote_kind": "pdf_text",
+    "opened": true
+   }
+  ],
+  "note": "Cudahy gives 58 and later \"a capacity load of 56\". Use \"dozens\" or \"about 58\"."
+ },
+ {
+  "id": "1.4",
+  "beat": 1,
+  "claim": "McLean's insight was not the box. Containerization needed complementary changes in cranes, ships, ports, trucks, trains and storage; the box alone was not the breakthrough.",
+  "numbers": [],
+  "status": "supported",
+  "sources": [
+   {
+    "title": "Estimating the effects of the container revolution on world trade (Bernhofen, El-Sahli, Kneller), GEP Research Paper 2013/02; published J. Intl Economics 98 (2016) 36-50",
+    "publisher": "University of Nottingham GEP / Journal of International Economics",
+    "url": "https://www.nottingham.ac.uk/gep/documents/papers/2013/2013-02.pdf",
+    "type": "peer-reviewed paper",
+    "quote": "\"the success of the container did not rest simply in the idea of putting cargo into a metal box. Instead, it required complementary changes in cranes, ships, ports, trucks, trains and storage facilities.\"",
+    "locator": "Sec. 2 history",
+    "quote_kind": "pdf_text",
+    "opened": true
+   },
+   {
+    "title": "The Standardized Container: Gateway Technologies in Cargo Transportation (T. M. Egyedi), Homo Oeconomicus 17, 2000, pp. 231-262 (author copy)",
+    "publisher": "Delft University of Technology (journal record: RePEc ideas.repec.org/a/hom/homoec/v17y2000p231-262.html)",
+    "url": "https://courses.edx.org/c4x/DelftX/NGI102x/asset/The_standarized_container.pdf",
+    "type": "peer-reviewed paper",
+    "quote": "\"Matson and Sea-Land account for the evolution of the container concept. However, standardising its dimensions brought about the revolution.\" (Grey 1992)",
+    "locator": "Sec. 3.1",
+    "quote_kind": "pdf_text",
+    "opened": true
+   }
+  ],
+  "note": "Twist support. Grey says dimensions, Bernhofen says complements; neither names corners explicitly, but Egyedi 3.3 and 3.5 make corner fittings the \"hard\" requirement."
+ },
+ {
+  "id": "2.1",
+  "beat": 2,
+  "claim": "Every standard container has eight corner fittings (castings), four on top and four on the bottom. They are small cast steel blocks, roughly 178 by 162 by 118 mm and about 10 to 11 kg each.",
+  "numbers": [
+   {
+    "value": "178 x 162 x 118",
+    "unit": "mm",
+    "context": "casting external size"
+   },
+   {
+    "value": "10.5",
+    "unit": "kg",
+    "context": "one ISO casting (William Cook)"
+   }
+  ],
+  "status": "supported",
+  "sources": [
+   {
+    "title": "Corner Castings: Technical Documentation (HZ Containers)",
+    "publisher": "HZ Containers (container dealer/manufacturer)",
+    "url": "https://hz-containers.com/en/technical-information/corner-castings-technical-documentation/",
+    "type": "manufacturer page",
+    "quote": "External size 178 mm long, 162 mm wide, 118 mm high (ISO 1161 values); eight castings per container; about 10-11 kg each; low-alloy cast steel",
+    "locator": "Spec list",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   },
+   {
+    "title": "Intermodal brochure (William Cook Cast Products)",
+    "publisher": "William Cook (UK steel foundry)",
+    "url": "https://www.william-cook.co.uk/_media/images/client-uploads/Intermodal-Brochure.pdf",
+    "type": "manufacturer brochure",
+    "quote": "\"Size 178 x 162 x 118\"; ISO castings \"Made in accordance with ISO 1161/BS 3951\"; WCI 20000 weighs \"10.5kg (23.0lbs)\"",
+    "locator": "Product table",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   },
+   {
+    "title": "The Standardized Container: Gateway Technologies in Cargo Transportation (T. M. Egyedi), Homo Oeconomicus 17, 2000, pp. 231-262 (author copy)",
+    "publisher": "Delft University of Technology (journal record: RePEc ideas.repec.org/a/hom/homoec/v17y2000p231-262.html)",
+    "url": "https://courses.edx.org/c4x/DelftX/NGI102x/asset/The_standarized_container.pdf",
+    "type": "peer-reviewed paper",
+    "quote": "\"TC104 decided on eight corner fittings.\"",
+    "locator": "Note 12",
+    "quote_kind": "pdf_text",
+    "opened": true
+   },
+   {
+    "title": "ISO 1496-1:1990 Series 1 freight containers: Specification and testing, Part 1 (copy posted by Public.Resource.Org as incorporated by reference)",
+    "publisher": "ISO via Public.Resource.Org (law.resource.org)",
+    "url": "https://law.resource.org/pub/us/cfr/ibr/004/iso.1496-1.1990.pdf",
+    "type": "standard",
+    "quote": "\"All containers shall be equipped with top and bottom corner fittings. The requirements and positioning of the corner fittings are given in ISO 1161.\"",
+    "locator": "5.2",
+    "quote_kind": "pdf_text",
+    "opened": true
+   }
+  ]
+ },
+ {
+  "id": "2.2",
+  "beat": 2,
+  "claim": "The top corner fittings must stand proud of the roof (a minimum of 6 mm in ISO 1496-1:1990), and the base structure is held clear of the bottom fittings' lower faces (load transfer areas 12.5 mm above the fittings' plane in the 1990 text). A stack therefore touches only at its corners.",
+  "numbers": [
+   {
+    "value": "6",
+    "unit": "mm",
+    "context": "minimum protrusion of top fitting above roof"
+   },
+   {
+    "value": "12.5",
+    "unit": "mm",
+    "context": "load transfer areas above bottom fitting plane (1990 edition)"
+   }
+  ],
+  "status": "supported (edition-specific numbers)",
+  "sources": [
+   {
+    "title": "ISO 1496-1:1990 Series 1 freight containers: Specification and testing, Part 1 (copy posted by Public.Resource.Org as incorporated by reference)",
+    "publisher": "ISO via Public.Resource.Org (law.resource.org)",
+    "url": "https://law.resource.org/pub/us/cfr/ibr/004/iso.1496-1.1990.pdf",
+    "type": "standard",
+    "quote": "\"The upper faces of the top corner fittings shall protrude above the top of the container by a minimum of 6 mm\"; \"no part of the container shall project below this plane\" apart from bottom fittings and bottom side rails; load transfer area plane 12,5 mm above the fittings' bottom faces",
+    "locator": "5.2 and 5.3.2.2",
+    "quote_kind": "pdf_text",
+    "opened": true
+   },
+   {
+    "title": "A Master's Guide to Container Securing, 3rd ed., Dec 2020 (The Standard P&I Club Loss Prevention, with Lloyd's Register)",
+    "publisher": "The Standard P&I Club via IIMS",
+    "url": "https://iims.org.uk/download/240",
+    "type": "industry guide",
+    "quote": "\"The castings are the only points at which a container should be supported\"",
+    "locator": "p. 16",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   }
+  ],
+  "note": "Numbers are from the 1990 edition; later editions may differ. Say \"a few millimetres\"."
+ },
+ {
+  "id": "2.3",
+  "beat": 2,
+  "claim": "Each container is designed to be supported by its bottom corner fittings alone, and the ISO test puts the container on four pads, one under each bottom corner fitting.",
+  "numbers": [],
+  "status": "supported",
+  "sources": [
+   {
+    "title": "ISO 1496-1:1990 Series 1 freight containers: Specification and testing, Part 1 (copy posted by Public.Resource.Org as incorporated by reference)",
+    "publisher": "ISO via Public.Resource.Org (law.resource.org)",
+    "url": "https://law.resource.org/pub/us/cfr/ibr/004/iso.1496-1.1990.pdf",
+    "type": "standard",
+    "quote": "\"All containers shall be capable of being supported by their bottom corner fittings only.\" Stacking test: \"placed on four level pads, one under each bottom corner fitting\"",
+    "locator": "5.3.1; 6.2.2",
+    "quote_kind": "pdf_text",
+    "opened": true
+   },
+   {
+    "title": "A Master's Guide to Container Securing, 3rd ed., Dec 2020 (The Standard P&I Club Loss Prevention, with Lloyd's Register)",
+    "publisher": "The Standard P&I Club via IIMS",
+    "url": "https://iims.org.uk/download/240",
+    "type": "industry guide",
+    "quote": "\"The castings are the only points at which a container should be supported\"",
+    "locator": "p. 16",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   }
+  ]
+ },
+ {
+  "id": "2.4",
+  "beat": 2,
+  "claim": "A corner casting has openings (apertures) in its top, side and end faces: the top aperture takes the twistlock for stacking, the side and end apertures take lashings, spreader hooks and securing. The 1962 Sea-Land patent already describes keyhole slots in the top and bottom walls of the castings.",
+  "numbers": [],
+  "status": "supported",
+  "sources": [
+   {
+    "title": "US 3,027,025 Apparatus for handling freight in transit (K. W. Tantlinger; Sea-Land Service, Inc.)",
+    "publisher": "USPTO via Google Patents (expired)",
+    "url": "https://patents.google.com/patent/US3027025A/en",
+    "type": "patent",
+    "quote": "Corner castings \"have top and bottom walls, each with a keyhole slot\" with a circular enlarged centre and narrower straight extensions; filed April 8, 1958, granted March 27, 1962",
+    "locator": "Description",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   },
+   {
+    "title": "Corner Castings: Technical Documentation (HZ Containers)",
+    "publisher": "HZ Containers (container dealer/manufacturer)",
+    "url": "https://hz-containers.com/en/technical-information/corner-castings-technical-documentation/",
+    "type": "manufacturer page",
+    "quote": "Three hole types (side, end and stacking) described by shape and function",
+    "locator": "Spec list",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   },
+   {
+    "title": "ISO 1496-1:1990 Series 1 freight containers: Specification and testing, Part 1 (copy posted by Public.Resource.Org as incorporated by reference)",
+    "publisher": "ISO via Public.Resource.Org (law.resource.org)",
+    "url": "https://law.resource.org/pub/us/cfr/ibr/004/iso.1496-1.1990.pdf",
+    "type": "standard",
+    "quote": "Lifting, anchoring and restraint tests apply forces \"through the bottom apertures of the bottom corner fittings\"",
+    "locator": "6.3, 6.5",
+    "quote_kind": "pdf_text",
+    "opened": true
+   }
+  ],
+  "note": "Aperture dimensions not obtained (HZ says only \"orders of millimetres\" tolerance). Do not state aperture sizes."
+ },
+ {
+  "id": "2.5",
+  "beat": 2,
+  "claim": "The twistlock is a two-part connector: a female opening in the casting and a male head that goes in and is rotated a quarter turn (90 degrees) to lock. Tantlinger's 1967 coupler patent describes heads on a rotatable element that fit the castings' apertures.",
+  "numbers": [
+   {
+    "value": "90",
+    "unit": "degrees",
+    "context": "twistlock rotation (Gizmodo)"
+   }
+  ],
+  "status": "supported (90 degrees from Gizmodo only; patent shows rotation but number not extracted)",
+  "sources": [
+   {
+    "title": "The simple metal mechanism that changed the global economy (Gizmodo, 2014)",
+    "publisher": "Gizmodo",
+    "url": "https://gizmodo.com/the-simple-metal-mechanism-that-changed-the-global-econ-1530878459",
+    "type": "article",
+    "quote": "Male end \"rotated by 90 degrees, locking it into place\"",
+    "locator": "Mechanism section",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   },
+   {
+    "title": "US 3,456,967 Container coupler (K. W. Tantlinger, A. F. Hulverson; Fruehauf Corp.)",
+    "publisher": "USPTO via Google Patents (expired)",
+    "url": "https://patents.google.com/patent/US3456967",
+    "type": "patent",
+    "quote": "A housing with a rotatable element whose \"locking head\" ends fit apertures of adjacent castings; filed Aug 17, 1967, granted July 22, 1969",
+    "locator": "Summary/description",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   }
+  ]
+ },
+ {
+  "id": "2.6",
+  "beat": 2,
+  "claim": "Twistlocks hold boxes together against sideways movement and lifting; they are not what carries the stack's weight. Compression passes from casting to casting and down the corner posts, while tension and shear are resisted by the loose fittings.",
+  "numbers": [],
+  "status": "supported (P&I guide is the only source for the twistlock role; patent supports the posts-carry-load half)",
+  "sources": [
+   {
+    "title": "A Master's Guide to Container Securing, 3rd ed., Dec 2020 (The Standard P&I Club Loss Prevention, with Lloyd's Register)",
+    "publisher": "The Standard P&I Club via IIMS",
+    "url": "https://iims.org.uk/download/240",
+    "type": "industry guide",
+    "quote": "\"compressive loads can be carried by the direct contact between the containers\" (tensile and shear loads resisted by loose fittings); \"The horizontal movement of a deck stow is resisted by the twistlocks\"; \"Lifting of containers in extreme seas is prevented by the pull-out strength of the twistlocks\"",
+    "locator": "pp. 20, 30",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   },
+   {
+    "title": "US 3,027,025 Apparatus for handling freight in transit (K. W. Tantlinger; Sea-Land Service, Inc.)",
+    "publisher": "USPTO via Google Patents (expired)",
+    "url": "https://patents.google.com/patent/US3027025A/en",
+    "type": "patent",
+    "quote": "Corner posts \"bear all the load of a superposed similar body\"",
+    "locator": "Description",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   }
+  ],
+  "note": "Counterintuitive: the famous part (the lock) is not the load path."
+ },
+ {
+  "id": "3.1",
+  "beat": 3,
+  "claim": "The 1962 patent for the container box already says the corner posts, not the walls, carry the load of the boxes above: the posts project beyond the roof and floor and \"bear all the load of a superposed similar body\"; the bodies can be stacked \"in considerable number\".",
+  "numbers": [],
+  "status": "supported",
+  "sources": [
+   {
+    "title": "US 3,027,025 Apparatus for handling freight in transit (K. W. Tantlinger; Sea-Land Service, Inc.)",
+    "publisher": "USPTO via Google Patents (expired)",
+    "url": "https://patents.google.com/patent/US3027025A/en",
+    "type": "patent",
+    "quote": "Corner posts \"bear all the load of a superposed similar body\"; boxes \"capable of being stacked in superposed relation directly upon each other in considerable number\"; posts \"project beyond the roofs and floors\"",
+    "locator": "Description (filed 1958, granted 27 Mar 1962)",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   },
+   {
+    "title": "A Master's Guide to Container Securing, 3rd ed., Dec 2020 (The Standard P&I Club Loss Prevention, with Lloyd's Register)",
+    "publisher": "The Standard P&I Club via IIMS",
+    "url": "https://iims.org.uk/download/240",
+    "type": "industry guide",
+    "quote": "\"Effective stacking of containers relies on the strength of the corner posts to support the weight of the containers above.\"",
+    "locator": "p. 20",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   }
+  ]
+ },
+ {
+  "id": "3.2",
+  "beat": 3,
+  "claim": "The ISO stacking test (ISO 1496-1:1990): a fully loaded container sits on four pads under its bottom corner fittings while a vertical force of 3,392 kN (1,696 kN per pair of end fittings) is applied through the fittings. That force represents 192,000 kg of superimposed containers, derived from nine-high stacking (eight boxes on one, each rated 24,000 kg) with a 1.8 g allowance for ship motion.",
+  "numbers": [
+   {
+    "value": "3,392",
+    "unit": "kN",
+    "context": "test force per container, all four corners"
+   },
+   {
+    "value": "192,000",
+    "unit": "kg",
+    "context": "superimposed mass represented"
+   },
+   {
+    "value": "9",
+    "unit": "containers high",
+    "context": "design basis"
+   }
+  ],
+  "status": "supported",
+  "sources": [
+   {
+    "title": "ISO 1496-1:1990 Series 1 freight containers: Specification and testing, Part 1 (copy posted by Public.Resource.Org as incorporated by reference)",
+    "publisher": "ISO via Public.Resource.Org (law.resource.org)",
+    "url": "https://law.resource.org/pub/us/cfr/ibr/004/iso.1496-1.1990.pdf",
+    "type": "standard",
+    "quote": "Table 3: 3 392 kN per container, 1 696 kN per pair, superimposed mass 192 000 kg; NOTE: derived from \"nine-high stacking, i.e. eight containers stacked on top of one container, all being rated to 24000 kg, and an acceleration force of 1,8 g\"",
+    "locator": "6.2 and Table 3",
+    "quote_kind": "pdf_text",
+    "opened": true
+   },
+   {
+    "title": "A Master's Guide to Container Securing, 3rd ed., Dec 2020 (The Standard P&I Club Loss Prevention, with Lloyd's Register)",
+    "publisher": "The Standard P&I Club via IIMS",
+    "url": "https://iims.org.uk/download/240",
+    "type": "industry guide",
+    "quote": "\"The usual value for allowable stacking is 192,000kg\" (based on 1.8g vertical acceleration)",
+    "locator": "p. 16",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   },
+   {
+    "title": "Statics of Shipping Container (HZ Containers)",
+    "publisher": "HZ Containers (container dealer/manufacturer)",
+    "url": "https://hz-containers.com/en/technical-information/statics-of-shipping-container",
+    "type": "manufacturer page",
+    "quote": "\"192,000 (8x fully loaded)\" maximum stacking load; bottom container must withstand pressure",
+    "locator": "Typical values table",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   }
+  ],
+  "note": "ISO 668 Amendment 3 (2005) later raised required stacking strength to 213,360 kg (W668, secondary) and CSC/ISO stacking values have been discussed at IMO. Say \"about 190 tonnes\" for the classic figure."
+ },
+ {
+  "id": "3.3",
+  "beat": 3,
+  "claim": "In the 1990 standard, each corner post is stated to have been tested to 86,400 kg. That equals 192,000 kg times 1.8, divided by four posts (arithmetic: 86,400). Manufacturer specs use the same 86,400 kg per post figure for a 20 ft box; another manufacturer spec uses 97,200 kg per post for a 40 ft box.",
+  "numbers": [
+   {
+    "value": "86,400",
+    "unit": "kg",
+    "context": "per-post test load (about 190,000 lb)"
+   }
+  ],
+  "status": "supported (ISO text OCR-garbled for \"corner posts\"; arithmetic mine)",
+  "sources": [
+   {
+    "title": "ISO 1496-1:1990 Series 1 freight containers: Specification and testing, Part 1 (copy posted by Public.Resource.Org as incorporated by reference)",
+    "publisher": "ISO via Public.Resource.Org (law.resource.org)",
+    "url": "https://law.resource.org/pub/us/cfr/ibr/004/iso.1496-1.1990.pdf",
+    "type": "standard",
+    "quote": "NOTE under Table 3: corner posts \"of such containers are known to have been tested to 86400 kg (190 480 lb)\" (OCR of \"corner posts\" garbled in the PDF text)",
+    "locator": "Table 3 note",
+    "quote_kind": "pdf_text",
+    "opened": true
+   },
+   {
+    "title": "20 ft container ISO 22G1 technical specification (Bullbox)",
+    "publisher": "Bullbox via DirectIndustry",
+    "url": "https://pdf.directindustry.com/pdf/bullbox/20-container-iso-22g1-technical-spec-bullbox/234963-974845.html",
+    "type": "manufacturer spec",
+    "quote": "Stacking test uses \"a test load of 86,400 kg per post\", internal load 1.8R-T, duration 5 minutes",
+    "locator": "Stacking test",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   },
+   {
+    "title": "40 ft Container Specs (Sea Box, Inc. standard specification, posted by Carnegie Mellon course archive)",
+    "publisher": "Sea Box, Inc.",
+    "url": "https://www.andrew.cmu.edu/course/48-205-gutschow/archive06/documents/projects/phase1/40%20ft%20Container%20Specs.pdf",
+    "type": "manufacturer spec",
+    "quote": "Stacking load \"97,200 kg (214,290 lb) per corner post\"",
+    "locator": "Sec. 2.2",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   }
+  ],
+  "note": "Per-post figures differ by spec edition: 86,400 vs 97,200 kg. Safe wording: \"tens of tonnes on each corner\", or cite 86,400 kg to ISO 1496-1:1990 only. The 4-post division is my arithmetic."
+ },
+ {
+  "id": "3.4",
+  "beat": 3,
+  "claim": "The walls and roof are tested for something else. ISO 1496-1:1990 tests side walls with an internal load of 0.6 times the payload weight and end walls 0.4 times (cargo pressure from inside), and a rigid roof with 300 kg spread over 600 by 300 mm (a person working on it). The corner test is 192,000 kg.",
+  "numbers": [
+   {
+    "value": "300",
+    "unit": "kg",
+    "context": "roof test load"
+   },
+   {
+    "value": "0.6 / 0.4",
+    "unit": "x payload weight",
+    "context": "side / end wall internal pressure tests"
+   },
+   {
+    "value": "192,000",
+    "unit": "kg",
+    "context": "corner stacking test"
+   }
+  ],
+  "status": "supported",
+  "sources": [
+   {
+    "title": "ISO 1496-1:1990 Series 1 freight containers: Specification and testing, Part 1 (copy posted by Public.Resource.Org as incorporated by reference)",
+    "publisher": "ISO via Public.Resource.Org (law.resource.org)",
+    "url": "https://law.resource.org/pub/us/cfr/ibr/004/iso.1496-1.1990.pdf",
+    "type": "standard",
+    "quote": "Side wall tested \"to an internal loading of 0,6 Pg\"; end wall 0,4 Pg; roof test \"A load of 300 kg ... uniformly distributed over an area of 600 mm x 300 mm\"",
+    "locator": "6.6.2, 6.7.2, 6.8.2",
+    "quote_kind": "pdf_text",
+    "opened": true
+   },
+   {
+    "title": "Statics of Shipping Container (HZ Containers)",
+    "publisher": "HZ Containers (container dealer/manufacturer)",
+    "url": "https://hz-containers.com/en/technical-information/statics-of-shipping-container",
+    "type": "manufacturer page",
+    "quote": "Walls \"function as shear fields (diaphragms), transfer horizontal forces\"; the frame handles \"Transfer of all vertical loading (cargo, stacking)\"; roof designed for point loading of about 200 to 300 kg/m2",
+    "locator": "Load path table",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   }
+  ],
+  "note": "Ratio (about 640 to 1) is my arithmetic; do not quote unless checked."
+ },
+ {
+  "id": "3.5",
+  "beat": 3,
+  "claim": "The walls of a 40 ft container are thin corrugated steel, 1.6 mm, while the corner posts are 6 mm and thicker steel with 12 mm channel in the rear posts (Sea Box specification); an ISO 22G1 20 ft spec also gives 1.6 mm side panels.",
+  "numbers": [
+   {
+    "value": "1.6",
+    "unit": "mm",
+    "context": "side wall steel"
+   },
+   {
+    "value": "6.0",
+    "unit": "mm",
+    "context": "front corner post steel (Sea Box)"
+   }
+  ],
+  "status": "supported (corner post thickness one spec)",
+  "sources": [
+   {
+    "title": "40 ft Container Specs (Sea Box, Inc. standard specification, posted by Carnegie Mellon course archive)",
+    "publisher": "Sea Box, Inc.",
+    "url": "https://www.andrew.cmu.edu/course/48-205-gutschow/archive06/documents/projects/phase1/40%20ft%20Container%20Specs.pdf",
+    "type": "manufacturer spec",
+    "quote": "Side panels 1.6 mm (Sec. 5.5); front corner posts 6.0 mm (5.2); rear corner posts 6.0 mm outer with 12.0 mm hot-rolled channel inner (5.3)",
+    "locator": "Secs. 5.2, 5.3, 5.5",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   },
+   {
+    "title": "20 ft container ISO 22G1 technical specification (Bullbox)",
+    "publisher": "Bullbox via DirectIndustry",
+    "url": "https://pdf.directindustry.com/pdf/bullbox/20-container-iso-22g1-technical-spec-bullbox/234963-974845.html",
+    "type": "manufacturer spec",
+    "quote": "\"1.6 mm thick fully vertically continuous-corrugated steel outer panels\"",
+    "locator": "Side wall section",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   }
+  ],
+  "note": "Spec sheets, not ISO. Thickness varies by maker and edition; \"about a millimetre and a half\" for walls is safer."
+ },
+ {
+  "id": "3.6",
+  "beat": 3,
+  "claim": "Damaged corner posts matter: \"Damage to a corner post, in particular buckling, can seriously degrade its compressive strength\". A manufacturer states damage to a casting reduces the safety and service life of the whole container.",
+  "numbers": [],
+  "status": "supported",
+  "sources": [
+   {
+    "title": "A Master's Guide to Container Securing, 3rd ed., Dec 2020 (The Standard P&I Club Loss Prevention, with Lloyd's Register)",
+    "publisher": "The Standard P&I Club via IIMS",
+    "url": "https://iims.org.uk/download/240",
+    "type": "industry guide",
+    "quote": "\"Damage to a corner post, in particular buckling, can seriously degrade its compressive strength\"",
+    "locator": "p. 20",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   },
+   {
+    "title": "Statics of Shipping Container (HZ Containers)",
+    "publisher": "HZ Containers (container dealer/manufacturer)",
+    "url": "https://hz-containers.com/en/technical-information/statics-of-shipping-container",
+    "type": "manufacturer page",
+    "quote": "Corner castings must \"safely transfer loads up to 86,400 kg during stacking\"; their deformation or damage \"significantly reduces the safety and service life of the entire container\"",
+    "locator": "Corner post and casting section",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   }
+  ]
+ },
+ {
+  "id": "3.7",
+  "beat": 3,
+  "claim": "A single casting must withstand forces above 500 kN (about 50 tonne-force) according to one manufacturer; ISO 1161 requires stacking \"up to nine containers high on a ship\" per the same page.",
+  "numbers": [
+   {
+    "value": "500",
+    "unit": "kN",
+    "context": "casting strength (HZ)"
+   }
+  ],
+  "status": "single source for 500 kN",
+  "sources": [
+   {
+    "title": "Corner Castings: Technical Documentation (HZ Containers)",
+    "publisher": "HZ Containers (container dealer/manufacturer)",
+    "url": "https://hz-containers.com/en/technical-information/corner-castings-technical-documentation/",
+    "type": "manufacturer page",
+    "quote": "\"Each casting must withstand forces exceeding 500 kN (approx. 50 tons)\"; ISO 1161 requires stacking \"up to nine containers high on a ship\"",
+    "locator": "Strength section",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   },
+   {
+    "title": "Intermodal brochure (William Cook Cast Products)",
+    "publisher": "William Cook (UK steel foundry)",
+    "url": "https://www.william-cook.co.uk/_media/images/client-uploads/Intermodal-Brochure.pdf",
+    "type": "manufacturer brochure",
+    "quote": "WCI 522 casting offers \"Nine high stacking capability\"",
+    "locator": "Product table",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   }
+  ],
+  "note": "HZ is a dealer page; the ISO 1161 text with strength tables was not obtained (paywalled). Do not use 500 kN until verified."
+ },
+ {
+  "id": "3.8",
+  "beat": 3,
+  "claim": "In the ISO test regime the corner apertures are also the anchor points: for the railway shunting test, containers are secured through the bottom apertures of the bottom fittings and a force of 2 R g (two times the rated gross mass times gravity) is applied horizontally.",
+  "numbers": [],
+  "status": "supported (inference: P&I does not cover the rail test)",
+  "sources": [
+   {
+    "title": "ISO 1496-1:1990 Series 1 freight containers: Specification and testing, Part 1 (copy posted by Public.Resource.Org as incorporated by reference)",
+    "publisher": "ISO via Public.Resource.Org (law.resource.org)",
+    "url": "https://law.resource.org/pub/us/cfr/ibr/004/iso.1496-1.1990.pdf",
+    "type": "standard",
+    "quote": "\"A force of 2 Rg shall be applied horizontally to the container through the bottom apertures of the other bottom corner fittings\"",
+    "locator": "6.5.2",
+    "quote_kind": "pdf_text",
+    "opened": true
+   },
+   {
+    "title": "A Master's Guide to Container Securing, 3rd ed., Dec 2020 (The Standard P&I Club Loss Prevention, with Lloyd's Register)",
+    "publisher": "The Standard P&I Club via IIMS",
+    "url": "https://iims.org.uk/download/240",
+    "type": "industry guide",
+    "quote": "\"Twistlocks limit vertical and transverse movement\"; castings are \"the only points\" of support",
+    "locator": "pp. 16, 37",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   }
+  ]
+ },
+ {
+  "id": "4.1",
+  "beat": 4,
+  "claim": "Keith W. Tantlinger (born 22 March 1919, died 27 August 2011, age 92) was a mechanical engineer with a UC Berkeley degree who designed tooling for B-17 bombers at Douglas Aircraft in World War II, later worked for Brown Trailers, Sea-Land and Fruehauf, and held 79 US patents.",
+  "numbers": [
+   {
+    "value": "79",
+    "unit": "US patents",
+    "context": "Tantlinger, ANSI"
+   }
+  ],
+  "status": "supported",
+  "sources": [
+   {
+    "title": "ANSI mourns the loss of Keith W. Tantlinger, father of modern containerization (Sep 2011)",
+    "publisher": "ANSI",
+    "url": "https://ansi.org/standards-news/all-news/2011/09/ansi-mourns-the-loss-of-keith-w-tantlinger-father-of-modern-containerization-16",
+    "type": "standards body news",
+    "quote": "Born March 22, 1919; BS mechanical engineering, UC Berkeley; designed tools for the B-17 at Douglas Aircraft; held 79 US patents all related to transportation equipment",
+    "locator": "Obituary",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   },
+   {
+    "title": "Keith Tantlinger obituary segment with Marc Levinson (NPR transcript 140256967, 2011; host Neal Conan)",
+    "publisher": "NPR",
+    "url": "https://www.npr.org/transcripts/140256967",
+    "type": "radio transcript",
+    "quote": "Died August 27, 2011, at age 92; worked as an engineer and consultant for Sea-Land; Levinson says McLean hired him",
+    "locator": "Transcript",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   },
+   {
+    "title": "Keith Tantlinger (biography page citing NYT obituaries)",
+    "publisher": "Wikipedia (secondary; lead only)",
+    "url": "https://en.wikipedia.org/wiki/Keith_Tantlinger",
+    "type": "encyclopedia (lead only)",
+    "quote": "Orange, California; UC Berkeley 1941; Brown Trailers, Spokane (chief engineer), Fruehauf from 1958; Rohr Industries",
+    "locator": "Biography page (secondary)",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   }
+  ]
+ },
+ {
+  "id": "4.2",
+  "beat": 4,
+  "claim": "Tantlinger designed the corner fitting and the twistlock together (Egyedi dates the design to 1955), and Sea-Land patented it. The patent (US 3,027,025) was filed 8 April 1958 and granted 27 March 1962, assigned to Sea-Land Service, Inc.",
+  "numbers": [
+   {
+    "value": "1955 / 1958 / 1962",
+    "unit": "year",
+    "context": "design / patent filed / patent granted"
+   }
+  ],
+  "status": "supported (date conflict: 1955 design vs 1958 filing)",
+  "sources": [
+   {
+    "title": "The Standardized Container: Gateway Technologies in Cargo Transportation (T. M. Egyedi), Homo Oeconomicus 17, 2000, pp. 231-262 (author copy)",
+    "publisher": "Delft University of Technology (journal record: RePEc ideas.repec.org/a/hom/homoec/v17y2000p231-262.html)",
+    "url": "https://courses.edx.org/c4x/DelftX/NGI102x/asset/The_standarized_container.pdf",
+    "type": "peer-reviewed paper",
+    "quote": "\"a corner fitting, which K.W. Tantlinger designed in 1955 together with the twistlock. It was patented by Sea-Land.\"",
+    "locator": "Sec. 3.3",
+    "quote_kind": "pdf_text",
+    "opened": true
+   },
+   {
+    "title": "US 3,027,025 Apparatus for handling freight in transit (K. W. Tantlinger; Sea-Land Service, Inc.)",
+    "publisher": "USPTO via Google Patents (expired)",
+    "url": "https://patents.google.com/patent/US3027025A/en",
+    "type": "patent",
+    "quote": "Inventor Keith W. Tantlinger, Mobile, Ala.; assignee Sea-Land Service, Inc., Newark, N.J.; filed April 8, 1958; granted March 27, 1962",
+    "locator": "Header",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   },
+   {
+    "title": "Keith Tantlinger obituary segment with Marc Levinson (NPR transcript 140256967, 2011; host Neal Conan)",
+    "publisher": "NPR",
+    "url": "https://www.npr.org/transcripts/140256967",
+    "type": "radio transcript",
+    "quote": "Levinson: Tantlinger \"invented a version of that fitting\" and devised a twistlock that \"locks into the fitting and releases quickly\"",
+    "locator": "Transcript",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   }
+  ],
+  "note": "The 1955 date is Egyedi quoting Tantlinger; Wikipedia says he left Sea-Land in 1958 (filing year). Script: \"designed in the mid-1950s, patented by Sea-Land\"."
+ },
+ {
+  "id": "4.3",
+  "beat": 4,
+  "claim": "McLean released Sea-Land's corner fitting and twistlock patent so they could be used on all containers free. Tantlinger, by then at Fruehauf and chairing the MH-5 handling task force, had asked his former employer to release it; the letter is dated 29 January 1963.",
+  "numbers": [],
+  "status": "supported",
+  "sources": [
+   {
+    "title": "The Standardized Container: Gateway Technologies in Cargo Transportation (T. M. Egyedi), Homo Oeconomicus 17, 2000, pp. 231-262 (author copy)",
+    "publisher": "Delft University of Technology (journal record: RePEc ideas.repec.org/a/hom/homoec/v17y2000p231-262.html)",
+    "url": "https://courses.edx.org/c4x/DelftX/NGI102x/asset/The_standarized_container.pdf",
+    "type": "peer-reviewed paper",
+    "quote": "\"To break the deadlock, Tantlinger approached his former employer to release the patent... The letter dated January 29 1963 permitted dimensional changes to the fitting and to the twistlock.\"",
+    "locator": "Sec. 3.3",
+    "quote_kind": "pdf_text",
+    "opened": true
+   },
+   {
+    "title": "Setting the standard (Australian National Maritime Museum, 18 Apr 2018)",
+    "publisher": "Australian National Maritime Museum",
+    "url": "https://sea.museum/2018/04/18/setting-the-standard",
+    "type": "museum article",
+    "quote": "McLean \"released his company's patent on corner fittings and locking devices so they could be used on all containers without charge\"",
+    "locator": "Corner fittings and McLean",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   },
+   {
+    "title": "Boxing clever: How standardization built a global economy (ISOfocus)",
+    "publisher": "ISO",
+    "url": "https://www.iso.org/news/ref2215.html",
+    "type": "standards body article",
+    "quote": "\"The patents developed by McLean were made available to ISO free of charge.\"",
+    "locator": "Patent release",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   },
+   {
+    "title": "Keith Tantlinger obituary segment with Marc Levinson (NPR transcript 140256967, 2011; host Neal Conan)",
+    "publisher": "NPR",
+    "url": "https://www.npr.org/transcripts/140256967",
+    "type": "radio transcript",
+    "quote": "Conan: Tantlinger pressed Sea-Land to \"let go its patents so this could become a universal system\"; Levinson: \"It had been patented by Sea-Land, and it became the standard for use for any ship line\"",
+    "locator": "Transcript",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   }
+  ],
+  "note": "Date of release: letter 29 Jan 1963 (Egyedi only); the other sources give no date. The ISO article says \"McLean's patents\" generally."
+ },
+ {
+  "id": "4.4",
+  "beat": 4,
+  "claim": "The Sea-Land patent release was not the only one. In a letter dated 7 March 1966 Strick released a patent covering the twistlock lifting mechanism with the non-rotating collar to ISO TC104.",
+  "numbers": [],
+  "status": "single source (Egyedi, citing ISO/TC104 archive)",
+  "sources": [
+   {
+    "title": "The Standardized Container: Gateway Technologies in Cargo Transportation (T. M. Egyedi), Homo Oeconomicus 17, 2000, pp. 231-262 (author copy)",
+    "publisher": "Delft University of Technology (journal record: RePEc ideas.repec.org/a/hom/homoec/v17y2000p231-262.html)",
+    "url": "https://courses.edx.org/c4x/DelftX/NGI102x/asset/The_standarized_container.pdf",
+    "type": "peer-reviewed paper",
+    "quote": "\"In a letter dated March 7 1966, Strick released a patent covering 'the twist lock lifting mechanism with the non-rotating collar' (ISO/TC104 129E, annex Y).\"",
+    "locator": "Sec. 3.3",
+    "quote_kind": "pdf_text",
+    "opened": true
+   }
+  ],
+  "note": "Optional beat; drop unless a second source appears. \"Strick\" = Strick Trailers (company, not a person)."
+ },
+ {
+  "id": "4.5",
+  "beat": 4,
+  "claim": "Tantlinger is credited by the chair of ISO TC 104: \"The basic concepts that made containerization possible and which are embodied in today's standards came from Keith.\" In June 1967 ISO approved a version of his design (ANSI).",
+  "numbers": [],
+  "status": "supported with date conflict (June 1967 ANSI vs 1965 Egyedi)",
+  "sources": [
+   {
+    "title": "ANSI mourns the loss of Keith W. Tantlinger, father of modern containerization (Sep 2011)",
+    "publisher": "ANSI",
+    "url": "https://ansi.org/standards-news/all-news/2011/09/ansi-mourns-the-loss-of-keith-w-tantlinger-father-of-modern-containerization-16",
+    "type": "standards body news",
+    "quote": "Mike Bohlman, chair of ISO TC 104: \"The basic concepts that made containerization possible and which are embodied in today's standards came from Keith\"; \"In June 1967, ISO approved a version of his design\"",
+    "locator": "Obituary",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   },
+   {
+    "title": "The Standardized Container: Gateway Technologies in Cargo Transportation (T. M. Egyedi), Homo Oeconomicus 17, 2000, pp. 231-262 (author copy)",
+    "publisher": "Delft University of Technology (journal record: RePEc ideas.repec.org/a/hom/homoec/v17y2000p231-262.html)",
+    "url": "https://courses.edx.org/c4x/DelftX/NGI102x/asset/The_standarized_container.pdf",
+    "type": "peer-reviewed paper",
+    "quote": "In The Hague meeting 1965 \"the design was evaluated and accepted unanimously\" (TTMA proposal)",
+    "locator": "Sec. 3.3",
+    "quote_kind": "pdf_text",
+    "opened": true
+   }
+  ],
+  "note": "Use \"in the mid-1960s\". Do not state 1965 or 1967 as the date of ISO adoption."
+ },
+ {
+  "id": "4.6",
+  "beat": 4,
+  "claim": "Tantlinger also gave the industry other tools of the corner system: a spreader for lifting containers and a device that helps crane operators place a container on a chassis correctly the first time.",
+  "numbers": [],
+  "status": "supported (second source secondary)",
+  "sources": [
+   {
+    "title": "Keith Tantlinger obituary segment with Marc Levinson (NPR transcript 140256967, 2011; host Neal Conan)",
+    "publisher": "NPR",
+    "url": "https://www.npr.org/transcripts/140256967",
+    "type": "radio transcript",
+    "quote": "Levinson: Tantlinger \"created a device that helps crane operators position a container on a truck chassis correctly on the first try\"",
+    "locator": "Transcript",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   },
+   {
+    "title": "Keith Tantlinger (biography page citing NYT obituaries)",
+    "publisher": "Wikipedia (secondary; lead only)",
+    "url": "https://en.wikipedia.org/wiki/Keith_Tantlinger",
+    "type": "encyclopedia (lead only)",
+    "quote": "\"A spreader bar for securing containers lifted on and off ships\"; US 3,042,227 Container Crane Apparatus",
+    "locator": "Key contributions (secondary)",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   }
+  ],
+  "note": "Optional."
+ },
+ {
+  "id": "4.7",
+  "beat": 4,
+  "claim": "Malcom McLean was a trucking entrepreneur from North Carolina whose company, Pan-Atlantic then Sea-Land, ran the first container voyage in 1956. Levinson: McLean was the visionary who set goals and left the engineering to others.",
+  "numbers": [],
+  "status": "supported",
+  "sources": [
+   {
+    "title": "Estimating the effects of the container revolution on world trade (Bernhofen, El-Sahli, Kneller), GEP Research Paper 2013/02; published J. Intl Economics 98 (2016) 36-50",
+    "publisher": "University of Nottingham GEP / Journal of International Economics",
+    "url": "https://www.nottingham.ac.uk/gep/documents/papers/2013/2013-02.pdf",
+    "type": "peer-reviewed paper",
+    "quote": "\"Malcolm McLean, a trucking entrepreneur from North Carolina\"; \"McLean's enterprise, which later became known as Sea-Land Service\"",
+    "locator": "Sec. 2",
+    "quote_kind": "pdf_text",
+    "opened": true
+   },
+   {
+    "title": "Keith Tantlinger obituary segment with Marc Levinson (NPR transcript 140256967, 2011; host Neal Conan)",
+    "publisher": "NPR",
+    "url": "https://www.npr.org/transcripts/140256967",
+    "type": "radio transcript",
+    "quote": "Levinson: McLean hired Tantlinger; \"the visionary who set goals and left the engineering to others\"",
+    "locator": "Transcript",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   }
+  ],
+  "note": "Spelling: \"Malcom\" in Levinson/ISO/Cudahy titles, \"Malcolm\" in Bernhofen. Pick one; the fact check should settle it."
+ },
+ {
+  "id": "5.1",
+  "beat": 5,
+  "claim": "In 1958 the American Standards Association's MH-5 committee began setting standard container dimensions. Width came from road rules, height was set at 8 ft in 1959, and length was argued: 20/40, 12/24 and 17/35 ft pairs were proposed. In 1961 it settled on 8 ft wide, 8 ft high and lengths of 10, 20, 30 and 40 ft.",
+  "numbers": [
+   {
+    "value": "8 x 8 x 10/20/30/40",
+    "unit": "ft",
+    "context": "US 1961 standard"
+   }
+  ],
+  "status": "supported",
+  "sources": [
+   {
+    "title": "The Standardized Container: Gateway Technologies in Cargo Transportation (T. M. Egyedi), Homo Oeconomicus 17, 2000, pp. 231-262 (author copy)",
+    "publisher": "Delft University of Technology (journal record: RePEc ideas.repec.org/a/hom/homoec/v17y2000p231-262.html)",
+    "url": "https://courses.edx.org/c4x/DelftX/NGI102x/asset/The_standarized_container.pdf",
+    "type": "peer-reviewed paper",
+    "quote": "\"In 1958, the Materials Handling 5 (MH-5) Sectional Committee ... The height of 8 ft was settled on in 1959. The lengths of 20/40 ft, 12/24 ft and 17/35 ft were proposed ... In 1961, the MH-5 committee settled on a width and height of 8 ft and on the lengths of 10, 20, 30 and 40 ft\"",
+    "locator": "Sec. 3.1",
+    "quote_kind": "pdf_text",
+    "opened": true
+   },
+   {
+    "title": "Estimating the effects of the container revolution on world trade (Bernhofen, El-Sahli, Kneller), GEP Research Paper 2013/02; published J. Intl Economics 98 (2016) 36-50",
+    "publisher": "University of Nottingham GEP / Journal of International Economics",
+    "url": "https://www.nottingham.ac.uk/gep/documents/papers/2013/2013-02.pdf",
+    "type": "peer-reviewed paper",
+    "quote": "\"In 1961, the Federal Maritime Board established the standard nominal dimension of containers - 8 feet wide, 8 feet high and 10, 20, 30 and 40 feet long\"",
+    "locator": "Sec. 2 history",
+    "quote_kind": "pdf_text",
+    "opened": true
+   }
+  ]
+ },
+ {
+  "id": "5.2",
+  "beat": 5,
+  "claim": "The 40 ft length came from railway regulation (boxcars up to 40 ft), the 12/24 ft pair suited West Coast operators like Matson, and the 17/35 ft pair matched the trailer length then legal in all states (Sea-Land); when several states raised the road limit to 40 ft in 1959, 17/35 was dropped.",
+  "numbers": [],
+  "status": "supported",
+  "sources": [
+   {
+    "title": "The Standardized Container: Gateway Technologies in Cargo Transportation (T. M. Egyedi), Homo Oeconomicus 17, 2000, pp. 231-262 (author copy)",
+    "publisher": "Delft University of Technology (journal record: RePEc ideas.repec.org/a/hom/homoec/v17y2000p231-262.html)",
+    "url": "https://courses.edx.org/c4x/DelftX/NGI102x/asset/The_standarized_container.pdf",
+    "type": "peer-reviewed paper",
+    "quote": "\"The 40 ft length derived from railway regulation ... The lengths of 12/24 ft answered to the needs of West Coast operators (e.g. Matson). The lengths of 17/35 ft were based on the overall trailer length then permissible in all states (e.g. Sea-Land). When in 1959 several states changed their regulation for road vehicles to 40 ft, the 17/35 ft combination was dropped.\"",
+    "locator": "Sec. 3.1",
+    "quote_kind": "pdf_text",
+    "opened": true
+   },
+   {
+    "title": "Commentary: McLean's most important decision (R. Katims)",
+    "publisher": "FreightWaves",
+    "url": "https://www.freightwaves.com/news/commentary-mcleans-most-important-decision",
+    "type": "trade commentary",
+    "quote": "Katims: Sea-Land originally used a 35-foot box and Matson a 24-foot container; the 20- and 40-foot lengths had little logic beyond \"two times 20 equals 40\"",
+    "locator": "Body",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   }
+  ],
+  "note": "Katims is an executive's opinion (commentary 2012), not a historian; use Egyedi for facts."
+ },
+ {
+  "id": "5.3",
+  "beat": 5,
+  "claim": "Sea-Land and Matson together handled 70 percent of US container transport in 1965 and refused to accept MH-5: they lobbied the Department of Commerce to accept 35 ft and 24 ft too, and Congress changed the Merchant Marine Act so no preference was given to MH-5 dimensions.",
+  "numbers": [
+   {
+    "value": "70",
+    "unit": "percent",
+    "context": "Sea-Land + Matson share of US container transport, 1965"
+   }
+  ],
+  "status": "supported (70% single source)",
+  "sources": [
+   {
+    "title": "The Standardized Container: Gateway Technologies in Cargo Transportation (T. M. Egyedi), Homo Oeconomicus 17, 2000, pp. 231-262 (author copy)",
+    "publisher": "Delft University of Technology (journal record: RePEc ideas.repec.org/a/hom/homoec/v17y2000p231-262.html)",
+    "url": "https://courses.edx.org/c4x/DelftX/NGI102x/asset/The_standarized_container.pdf",
+    "type": "peer-reviewed paper",
+    "quote": "\"Sea-Land and Matson together handled 70% of the US container transport in 1965. Neither company acquiesced in the MH-5's results... the US Congress changed the Merchant Marine Act in a way that no preference was given to MH-5 dimensions.\"",
+    "locator": "Sec. 3.1",
+    "quote_kind": "pdf_text",
+    "opened": true
+   },
+   {
+    "title": "Estimating the effects of the container revolution on world trade (Bernhofen, El-Sahli, Kneller), GEP Research Paper 2013/02; published J. Intl Economics 98 (2016) 36-50",
+    "publisher": "University of Nottingham GEP / Journal of International Economics",
+    "url": "https://www.nottingham.ac.uk/gep/documents/papers/2013/2013-02.pdf",
+    "type": "peer-reviewed paper",
+    "quote": "The 1961 Federal Maritime Board standard \"announced that only containerships designed for these sizes were able to receive construction subsidies from the US government\"",
+    "locator": "Sec. 2",
+    "quote_kind": "pdf_text",
+    "opened": true
+   }
+  ]
+ },
+ {
+  "id": "5.4",
+  "beat": 5,
+  "claim": "The international standard that emerged matched neither Sea-Land's nor Matson's boxes. Vincent Grey, then chairman of ISO TC104: \"What emerged from the ISO Committee were Standard Container sizes that did not match either Sea-Land's or Matson's boxes. The corner fittings were different from theirs and so were the container ratings, the test methods, the marking system, the chassis securing method, and so forth.\"",
+  "numbers": [],
+  "status": "supported",
+  "sources": [
+   {
+    "title": "The Standardized Container: Gateway Technologies in Cargo Transportation (T. M. Egyedi), Homo Oeconomicus 17, 2000, pp. 231-262 (author copy)",
+    "publisher": "Delft University of Technology (journal record: RePEc ideas.repec.org/a/hom/homoec/v17y2000p231-262.html)",
+    "url": "https://courses.edx.org/c4x/DelftX/NGI102x/asset/The_standarized_container.pdf",
+    "type": "peer-reviewed paper",
+    "quote": "Quote of Vincent Grey (1992, p. 82), chairman of ISO TC104 \"during these years\"",
+    "locator": "Sec. 3.5",
+    "quote_kind": "pdf_text",
+    "opened": true
+   },
+   {
+    "title": "Boxing clever: How standardization built a global economy (ISOfocus)",
+    "publisher": "ISO",
+    "url": "https://www.iso.org/news/ref2215.html",
+    "type": "standards body article",
+    "quote": "McLean's first containers were 33 ft and 35 ft; \"Today the standard container is 40 ft long (12.192 m)\"",
+    "locator": "Competing sizes",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   }
+  ],
+  "note": "Grey is quoted via Egyedi (ICHCA 40th anniversary review, 1992). The fact check should treat the quote as secondhand."
+ },
+ {
+  "id": "5.5",
+  "beat": 5,
+  "claim": "ISO TC104 was created in 1961 as the committee on freight containers; its first meeting was in New York. It decided the standard would be a performance standard that named no material, which ended early debate on aluminium (US) versus steel (Europe), and it avoided proprietary and patented solutions.",
+  "numbers": [],
+  "status": "supported",
+  "sources": [
+   {
+    "title": "Boxing clever: How standardization built a global economy (ISOfocus)",
+    "publisher": "ISO",
+    "url": "https://www.iso.org/news/ref2215.html",
+    "type": "standards body article",
+    "quote": "\"1961: ISO technical committee ISO/TC 104, Freight containers, was created.\"",
+    "locator": "Timeline",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   },
+   {
+    "title": "The Standardized Container: Gateway Technologies in Cargo Transportation (T. M. Egyedi), Homo Oeconomicus 17, 2000, pp. 231-262 (author copy)",
+    "publisher": "Delft University of Technology (journal record: RePEc ideas.repec.org/a/hom/homoec/v17y2000p231-262.html)",
+    "url": "https://courses.edx.org/c4x/DelftX/NGI102x/asset/The_standarized_container.pdf",
+    "type": "peer-reviewed paper",
+    "quote": "\"In 1961, an ISO committee on container dimensions was installed: the ISO Technical Committee 104 ... first meeting held in New York\"; TC104 \"adhered to the basic rule of avoiding proprietary and patented solutions\"",
+    "locator": "Secs. 3.2, 3.5",
+    "quote_kind": "pdf_text",
+    "opened": true
+   }
+  ]
+ },
+ {
+  "id": "5.6",
+  "beat": 5,
+  "claim": "The ISO committee accepted the American 8 ft x 8 ft x 10/20/40 ft dimensions in 1962 (30 ft, 6 ft 8 in and 5 ft lengths were added in 1963); the Series 1 standard was published in February 1968 as ISO/R 668.",
+  "numbers": [
+   {
+    "value": "1962 / 1963 / Feb 1968",
+    "unit": "year",
+    "context": "accepted / sizes added / published"
+   }
+  ],
+  "status": "supported (conflict: Bernhofen says ISO adopted sizes in 1964 and strength and lifting standards in 1965)",
+  "sources": [
+   {
+    "title": "The Standardized Container: Gateway Technologies in Cargo Transportation (T. M. Egyedi), Homo Oeconomicus 17, 2000, pp. 231-262 (author copy)",
+    "publisher": "Delft University of Technology (journal record: RePEc ideas.repec.org/a/hom/homoec/v17y2000p231-262.html)",
+    "url": "https://courses.edx.org/c4x/DelftX/NGI102x/asset/The_standarized_container.pdf",
+    "type": "peer-reviewed paper",
+    "quote": "\"in 1962, TC104 accepted the proposal of the Americans (then 8 x 8 x 10/20/40 ft)\"; added 30 ft, 6'8\" and 5 ft in 1963; \"The Series 1 standard was published in February 1968 as ISO/R 668.\"",
+    "locator": "Sec. 3.2",
+    "quote_kind": "pdf_text",
+    "opened": true
+   },
+   {
+    "title": "ISO 668 (article that tabulates ISO 668 editions, amendments and sizes)",
+    "publisher": "Wikipedia (secondary; cites ISO pages)",
+    "url": "https://en.wikipedia.org/wiki/ISO_668",
+    "type": "encyclopedia (lead only)",
+    "quote": "\"1968: ISO 668 was introduced.\"",
+    "locator": "History (secondary)",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   }
+  ],
+  "note": "Say \"in the 1960s\"; use 1968 only for the published ISO/R 668."
+ },
+ {
+  "id": "5.7",
+  "beat": 5,
+  "claim": "The width fight: in 1963 the Dutch delegation proposed 2,500 mm instead of 8 ft (2,438 mm) to avoid losing 62 mm, backed by Scandinavia, Belgium, Germany, France, Italy and Spain; the US, UK (and Commonwealth) and Japan opposed. 8 ft width stayed in exchange for keeping the 40 ft length.",
+  "numbers": [
+   {
+    "value": "2,500 vs 2,438",
+    "unit": "mm",
+    "context": "proposed vs standard width; 62 mm difference"
+   }
+  ],
+  "status": "supported (width fight single source; standard width confirmed)",
+  "sources": [
+   {
+    "title": "The Standardized Container: Gateway Technologies in Cargo Transportation (T. M. Egyedi), Homo Oeconomicus 17, 2000, pp. 231-262 (author copy)",
+    "publisher": "Delft University of Technology (journal record: RePEc ideas.repec.org/a/hom/homoec/v17y2000p231-262.html)",
+    "url": "https://courses.edx.org/c4x/DelftX/NGI102x/asset/The_standarized_container.pdf",
+    "type": "peer-reviewed paper",
+    "quote": "\"In 1963, the Dutch delegation proposed a width of 2500 mm... in order not to lose 62 mm of space... They would only accept a 2500 mm width in combination with a maximum length of 30 ft. To maintain the 40 ft length, the proponents of a wider container gave in.\"",
+    "locator": "Sec. 3.2",
+    "quote_kind": "pdf_text",
+    "opened": true
+   },
+   {
+    "title": "ISO 668 (article that tabulates ISO 668 editions, amendments and sizes)",
+    "publisher": "Wikipedia (secondary; cites ISO pages)",
+    "url": "https://en.wikipedia.org/wiki/ISO_668",
+    "type": "encyclopedia (lead only)",
+    "quote": "All sizes at 2,438 mm width (8 ft) in the ISO 668 table",
+    "locator": "Table (secondary)",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   }
+  ]
+ },
+ {
+  "id": "5.8",
+  "beat": 5,
+  "claim": "The corner fittings were the fiercest fight. First raised at TC104 working group C in London in 1962, there were two US options: Tantlinger's Sea-Land fitting (patented) and a National Castings Company design that skirted the patent. Tantlinger called the standards process \"a dog fight\". National Castings' design was turned down as unproven and not cost-competitive; Sea-Land's was unsuitable while patented.",
+  "numbers": [],
+  "status": "supported",
+  "sources": [
+   {
+    "title": "The Standardized Container: Gateway Technologies in Cargo Transportation (T. M. Egyedi), Homo Oeconomicus 17, 2000, pp. 231-262 (author copy)",
+    "publisher": "Delft University of Technology (journal record: RePEc ideas.repec.org/a/hom/homoec/v17y2000p231-262.html)",
+    "url": "https://courses.edx.org/c4x/DelftX/NGI102x/asset/The_standarized_container.pdf",
+    "type": "peer-reviewed paper",
+    "quote": "\"The subject was first raised in the ISO TC104 working group C meeting in London, 1962. There were two options, both of US origin... He describes the standards process as a dog fight, brought about by a mix of proprietary interests and business relationships (Tantlinger, circa 1982, p.9).\"",
+    "locator": "Sec. 3.3",
+    "quote_kind": "pdf_text",
+    "opened": true
+   },
+   {
+    "title": "Setting the standard (Australian National Maritime Museum, 18 Apr 2018)",
+    "publisher": "Australian National Maritime Museum",
+    "url": "https://sea.museum/2018/04/18/setting-the-standard",
+    "type": "museum article",
+    "quote": "Debates covered \"the thickness of container end walls and the placement of holes in corner fittings. Several ship lines proposed that their own fittings become the standard.\"",
+    "locator": "Committees section",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   }
+  ],
+  "note": "\"dog fight\" is Egyedi's paraphrase of Tantlinger (c. 1982 memoir), not a verbatim quote of his words."
+ },
+ {
+  "id": "5.9",
+  "beat": 5,
+  "claim": "The deadlock broke over several years: a TTMA proposal for a modified Sea-Land box-type fitting and twistlock was turned down, so no American standard went to the ISO meeting in Hamburg (1964); Tantlinger showed half-scale models of the TTMA design to the participants, and at The Hague in 1965 the design was evaluated and accepted unanimously.",
+  "numbers": [],
+  "status": "single source (Egyedi, from Tantlinger memoir and ISO archive)",
+  "sources": [
+   {
+    "title": "The Standardized Container: Gateway Technologies in Cargo Transportation (T. M. Egyedi), Homo Oeconomicus 17, 2000, pp. 231-262 (author copy)",
+    "publisher": "Delft University of Technology (journal record: RePEc ideas.repec.org/a/hom/homoec/v17y2000p231-262.html)",
+    "url": "https://courses.edx.org/c4x/DelftX/NGI102x/asset/The_standarized_container.pdf",
+    "type": "peer-reviewed paper",
+    "quote": "\"no American Standard could be presented at the ISO meeting in Hamburg (1964). However, Tantlinger did describe the TTMA proposal... and distributed half-scale models... In the The Hague meeting in 1965, the design was evaluated and accepted unanimously.\"",
+    "locator": "Sec. 3.3",
+    "quote_kind": "pdf_text",
+    "opened": true
+   }
+  ],
+  "note": "Strong visual (half-scale models). Needs a second source or hedge."
+ },
+ {
+  "id": "5.10",
+  "beat": 5,
+  "claim": "Corner-fitting compatibility was the one non-negotiable requirement. In ISO discussions road regulation limits were \"soft\" restrictions, while \"technical and operational compatibility between container handling equipment and the container corner fittings was a 'hard' requirement\".",
+  "numbers": [],
+  "status": "supported",
+  "sources": [
+   {
+    "title": "The Standardized Container: Gateway Technologies in Cargo Transportation (T. M. Egyedi), Homo Oeconomicus 17, 2000, pp. 231-262 (author copy)",
+    "publisher": "Delft University of Technology (journal record: RePEc ideas.repec.org/a/hom/homoec/v17y2000p231-262.html)",
+    "url": "https://courses.edx.org/c4x/DelftX/NGI102x/asset/The_standarized_container.pdf",
+    "type": "peer-reviewed paper",
+    "quote": "\"Interesting is that in these ISO committee discussions the regulatory constraints on road transport were treated as 'soft' restrictions. Technical and operational compatibility between container handling equipment and the container corner fittings was a 'hard' requirement.\"",
+    "locator": "Sec. 3.5",
+    "quote_kind": "pdf_text",
+    "opened": true
+   },
+   {
+    "title": "Boxing clever: How standardization built a global economy (ISOfocus)",
+    "publisher": "ISO",
+    "url": "https://www.iso.org/news/ref2215.html",
+    "type": "standards body article",
+    "quote": "ISO/TC 104 \"has standardized overall dimensions, stacking, and twistlocks, which fasten containers to ship decks and truck trailers\"",
+    "locator": "Standardized features",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   }
+  ],
+  "note": "Direct support for the twist."
+ },
+ {
+  "id": "5.11",
+  "beat": 5,
+  "claim": "ISO published the first edition of the corner fitting specification as ISO/R 1161 in January 1970 (drawn up by ISO/TC 104); the standard has since been revised (1980, 1984, 2016), and the 1970 text refers strength and testing requirements to ISO R 1496.",
+  "numbers": [
+   {
+    "value": "Jan 1970",
+    "unit": "date",
+    "context": "ISO/R 1161 first edition"
+   }
+  ],
+  "status": "supported",
+  "sources": [
+   {
+    "title": "ISO/R 1161:1970 Specification of corner fittings for series 1 freight containers (sample pages)",
+    "publisher": "ISO via iTeh Standards",
+    "url": "https://cdn.standards.iteh.ai/samples/442/64aec92364de49e9b314706cbe907445/ISO-R-1161-1970.pdf",
+    "type": "standard",
+    "quote": "ISO/R 1161:1970, 1st edition, January 1970, \"Specification of corner fittings for series 1 freight containers\"; strength and testing deferred to ISO Recommendation R 1496",
+    "locator": "Title page and scope",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   },
+   {
+    "title": "ISO 1161:1984 Corner fittings for series 1 freight containers (catalogue record)",
+    "publisher": "ISO",
+    "url": "https://www.iso.org/standard/5732.html",
+    "type": "standards body catalogue",
+    "quote": "ISO 1161:1984 (Edition 4, Dec 1984) superseded the 1980 edition; replaced by ISO 1161:2016",
+    "locator": "Edition list",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   }
+  ]
+ },
+ {
+  "id": "5.12",
+  "beat": 5,
+  "claim": "Alternative European containers did not win: the smaller UIC-sized container was drafted as ISO Series 2 (1968) and a Soviet-oriented Series 3 later, but both ended as technical reports because they were for \"internal continental\" use.",
+  "numbers": [],
+  "status": "single source",
+  "sources": [
+   {
+    "title": "The Standardized Container: Gateway Technologies in Cargo Transportation (T. M. Egyedi), Homo Oeconomicus 17, 2000, pp. 231-262 (author copy)",
+    "publisher": "Delft University of Technology (journal record: RePEc ideas.repec.org/a/hom/homoec/v17y2000p231-262.html)",
+    "url": "https://courses.edx.org/c4x/DelftX/NGI102x/asset/The_standarized_container.pdf",
+    "type": "peer-reviewed paper",
+    "quote": "\"Series 2 ended up as a technical report and not as a standard... Series 3 ... Series 3 containers would demand other handling techniques than Series 1.\"",
+    "locator": "Sec. 3.2",
+    "quote_kind": "pdf_text",
+    "opened": true
+   }
+  ],
+  "note": "Optional."
+ },
+ {
+  "id": "6.1",
+  "beat": 6,
+  "claim": "The two main lengths are built to fit together at the corners: a 20 ft container is 6,058 mm long and a 40 ft is 12,192 mm, so two 20s end to end with a 76 mm gap equal one 40 (12,192 - 2 x 6,058 = 76 mm; arithmetic). The 30 ft and shorter units are slightly shorter than nominal to leave room for twistlock couplers.",
+  "numbers": [
+   {
+    "value": "6,058 / 12,192",
+    "unit": "mm",
+    "context": "20 ft / 40 ft external length"
+   },
+   {
+    "value": "76",
+    "unit": "mm",
+    "context": "gap (arithmetic, mine)"
+   }
+  ],
+  "status": "supported (gap arithmetic mine)",
+  "sources": [
+   {
+    "title": "Typical technical specifications for purpose-built containers (Giants)",
+    "publisher": "Manufacturer spec filed with City of Mercer Island",
+    "url": "https://permitbulletin.mercerisland.gov/public/2307-086/SUB2/giants typical technical specifications for purpose-built containers.pdf",
+    "type": "manufacturer spec",
+    "quote": "20 ft HC external 6,058 x 2,438 x 2,896 mm; 40 ft HC external 12,192 x 2,438 x 2,896 mm",
+    "locator": "Specification table",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   },
+   {
+    "title": "ISO 668 (article that tabulates ISO 668 editions, amendments and sizes)",
+    "publisher": "Wikipedia (secondary; cites ISO pages)",
+    "url": "https://en.wikipedia.org/wiki/ISO_668",
+    "type": "encyclopedia (lead only)",
+    "quote": "\"the actual lengths of 30 ft and shorter units are slightly less than nominal, to make room for twist-lock couplers\"; 1D 2.991 m, 1CCC 6.058 m, 1AAA 12.192 m",
+    "locator": "Notes under size table (secondary)",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   },
+   {
+    "title": "The Standardized Container: Gateway Technologies in Cargo Transportation (T. M. Egyedi), Homo Oeconomicus 17, 2000, pp. 231-262 (author copy)",
+    "publisher": "Delft University of Technology (journal record: RePEc ideas.repec.org/a/hom/homoec/v17y2000p231-262.html)",
+    "url": "https://courses.edx.org/c4x/DelftX/NGI102x/asset/The_standarized_container.pdf",
+    "type": "peer-reviewed paper",
+    "quote": "The 30 ft, 6'8\" and 5 ft sizes \"were chosen to allow containers to be coupled together to form a unit with the overall length of a larger single unit\"",
+    "locator": "Sec. 3.2",
+    "quote_kind": "pdf_text",
+    "opened": true
+   }
+  ],
+  "note": "Why this matters: a 40 ft box sits on 20 ft boxes because corner positions line up. Verify with ISO 668 itself before quoting the 76 mm."
+ },
+ {
+  "id": "6.2",
+  "beat": 6,
+  "claim": "On a ship, containers below deck slide into cell guides and, in the P&I guide's words, \"no further external support is generally required\"; the lowest container in each stack sits on a pad. Second-generation purpose-built container ships (about 1,500 TEU) had cell guides in which containers could be stacked six high.",
+  "numbers": [
+   {
+    "value": "500 / 1,500 / 3,000 / 4,000+",
+    "unit": "TEU",
+    "context": "ship generations (Egyedi)"
+   }
+  ],
+  "status": "supported",
+  "sources": [
+   {
+    "title": "A Master's Guide to Container Securing, 3rd ed., Dec 2020 (The Standard P&I Club Loss Prevention, with Lloyd's Register)",
+    "publisher": "The Standard P&I Club via IIMS",
+    "url": "https://iims.org.uk/download/240",
+    "type": "industry guide",
+    "quote": "\"When carried within a cell guide framework, no further external support is generally required.\"; \"The cell guides provide adequate longitudinal and transverse support to the 40ft containers\"",
+    "locator": "pp. 30, 32",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   },
+   {
+    "title": "The Standardized Container: Gateway Technologies in Cargo Transportation (T. M. Egyedi), Homo Oeconomicus 17, 2000, pp. 231-262 (author copy)",
+    "publisher": "Delft University of Technology (journal record: RePEc ideas.repec.org/a/hom/homoec/v17y2000p231-262.html)",
+    "url": "https://courses.edx.org/c4x/DelftX/NGI102x/asset/The_standarized_container.pdf",
+    "type": "peer-reviewed paper",
+    "quote": "Second generation ships \"had cellguides in which containers could be stacked six high\"; capacity about 1,500 TEU; third generation from 1972 about 3,000 TEU; fourth over 4,000 TEU (Klein Woud 1987)",
+    "locator": "Sec. 4.1",
+    "quote_kind": "pdf_text",
+    "opened": true
+   }
+  ]
+ },
+ {
+  "id": "6.3",
+  "beat": 6,
+  "claim": "On deck, where there are no guides, stacks over three high get lashing rods for extra racking strength, and the lashing rods take the force before the twistlocks do; containers in each stack are fastened with twistlocks and each stack is lashed independently.",
+  "numbers": [],
+  "status": "single source (P&I guide)",
+  "sources": [
+   {
+    "title": "A Master's Guide to Container Securing, 3rd ed., Dec 2020 (The Standard P&I Club Loss Prevention, with Lloyd's Register)",
+    "publisher": "The Standard P&I Club via IIMS",
+    "url": "https://iims.org.uk/download/240",
+    "type": "industry guide",
+    "quote": "\"For stows of more than three containers high, lashing rods are fitted to provide additional racking strength.\"; \"When force is transmitted to securing equipment during ship rolling, it is the lashing rods that bear the force first.\"; \"Lashings are applied so that each container stack is secured independently.\"",
+    "locator": "pp. 30, 34",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   }
+  ],
+  "note": "Optional."
+ },
+ {
+  "id": "6.4",
+  "beat": 6,
+  "claim": "Standardising corners and handling is what let land and sea carriers handle each other's boxes anywhere, and it created container leasing companies that cut shippers' fixed costs; the ISO Series 1 standard \"caused a revolution in international intermodal transportation during the 1970s\".",
+  "numbers": [],
+  "status": "supported",
+  "sources": [
+   {
+    "title": "Estimating the effects of the container revolution on world trade (Bernhofen, El-Sahli, Kneller), GEP Research Paper 2013/02; published J. Intl Economics 98 (2016) 36-50",
+    "publisher": "University of Nottingham GEP / Journal of International Economics",
+    "url": "https://www.nottingham.ac.uk/gep/documents/papers/2013/2013-02.pdf",
+    "type": "peer-reviewed paper",
+    "quote": "\"The ability for land and sea carriers to handle each other's containers in different locations set the foundation of global container adoption around the globe.\" Leasing companies followed standardisation.",
+    "locator": "Sec. 2 history",
+    "quote_kind": "pdf_text",
+    "opened": true
+   },
+   {
+    "title": "The Standardized Container: Gateway Technologies in Cargo Transportation (T. M. Egyedi), Homo Oeconomicus 17, 2000, pp. 231-262 (author copy)",
+    "publisher": "Delft University of Technology (journal record: RePEc ideas.repec.org/a/hom/homoec/v17y2000p231-262.html)",
+    "url": "https://courses.edx.org/c4x/DelftX/NGI102x/asset/The_standarized_container.pdf",
+    "type": "peer-reviewed paper",
+    "quote": "\"The ISO Series 1 container standard caused a revolution in international intermodal transportation during the 1970s.\"",
+    "locator": "Abstract",
+    "quote_kind": "pdf_text",
+    "opened": true
+   }
+  ]
+ },
+ {
+  "id": "6.5",
+  "beat": 6,
+  "claim": "Rival box systems ended up copying the corners. European swap bodies had their own sizes, but the newer generation is stackable, has eight corner fittings and can be handled by ISO lifting equipment; the \"future container\" proposal of the late 1980s kept the Series 1 corner fittings.",
+  "numbers": [],
+  "status": "single source (Egyedi)",
+  "sources": [
+   {
+    "title": "The Standardized Container: Gateway Technologies in Cargo Transportation (T. M. Egyedi), Homo Oeconomicus 17, 2000, pp. 231-262 (author copy)",
+    "publisher": "Delft University of Technology (journal record: RePEc ideas.repec.org/a/hom/homoec/v17y2000p231-262.html)",
+    "url": "https://courses.edx.org/c4x/DelftX/NGI102x/asset/The_standarized_container.pdf",
+    "type": "peer-reviewed paper",
+    "quote": "\"a new generation of swap bodies has emerged. These are stackable, have eight corner fittings and can be handled by ISO lifting equipment\"; the future container draft \"assimilated elements from the ISO Series 1 (e.g. the overall design and corner fittings)\"",
+    "locator": "Secs. 5.2, 5.3",
+    "quote_kind": "pdf_text",
+    "opened": true
+   }
+  ],
+  "note": "Optional; good for \"even competitors adopted the corners\"."
+ },
+ {
+  "id": "6.6",
+  "beat": 6,
+  "claim": "In the 1980s to 90s the US pushed longer and taller boxes; a 49 ft \"future container\" draft was dropped after a 1994 worldwide evaluation because ships, cranes, rail wagons, terminals and chassis would all have needed adaptation; the installed base of Series 1 containers was too high.",
+  "numbers": [],
+  "status": "single source",
+  "sources": [
+   {
+    "title": "The Standardized Container: Gateway Technologies in Cargo Transportation (T. M. Egyedi), Homo Oeconomicus 17, 2000, pp. 231-262 (author copy)",
+    "publisher": "Delft University of Technology (journal record: RePEc ideas.repec.org/a/hom/homoec/v17y2000p231-262.html)",
+    "url": "https://courses.edx.org/c4x/DelftX/NGI102x/asset/The_standarized_container.pdf",
+    "type": "peer-reviewed paper",
+    "quote": "\"the advantages of the full-size 49 ft container would not outweigh the problems it posed (COST 315, 1994)... the installed base in the Series 1 containers was too high\"",
+    "locator": "Sec. 3.4",
+    "quote_kind": "pdf_text",
+    "opened": true
+   }
+  ],
+  "note": "Optional. Lock-in angle."
+ },
+ {
+  "id": "7.1",
+  "beat": 7,
+  "claim": "Economists estimate the container revolution had a very large effect on trade. For North-North trade the cumulative effect over 20 years was about 700 percent in the published abstract (790 percent in the 2013 working paper), larger than the estimated effect of GATT membership (285 percent) or a free trade agreement (45 percent) in the working paper.",
+  "numbers": [
+   {
+    "value": "about 700 (working paper 790)",
+    "unit": "percent",
+    "context": "cumulative 20-year effect on North-North trade"
+   },
+   {
+    "value": "285",
+    "unit": "percent",
+    "context": "GATT (working paper)"
+   },
+   {
+    "value": "45",
+    "unit": "percent",
+    "context": "free trade agreement (working paper)"
+   }
+  ],
+  "status": "supported (numbers differ between working paper and published abstract)",
+  "sources": [
+   {
+    "title": "Estimating the effects of the container revolution on world trade (Bernhofen, El-Sahli, Kneller), GEP Research Paper 2013/02; published J. Intl Economics 98 (2016) 36-50",
+    "publisher": "University of Nottingham GEP / Journal of International Economics",
+    "url": "https://www.nottingham.ac.uk/gep/documents/papers/2013/2013-02.pdf",
+    "type": "peer-reviewed paper",
+    "quote": "\"cumulative average treatment effects of containerization over a 20 year time period amount to about 700%... larger than the standard policy liberalization variables\"; body: 790%, GATT 285%, FTA 45%",
+    "locator": "Abstract; Sec. 5",
+    "quote_kind": "pdf_text",
+    "opened": true
+   },
+   {
+    "title": "RePEc record: Estimating the effects of the container revolution on world trade, J. Intl Economics 98 (2016) 36-50",
+    "publisher": "RePEc / EconPapers (Elsevier abstract)",
+    "url": "https://econpapers.repec.org/RePEc:eee:inecon:v:98:y:2016:i:c:p:36-50",
+    "type": "journal abstract",
+    "quote": "Journal of International Economics 98 (2016) 36-50; \"economically large concurrent and cumulative effects of containerization\"; \"driver of 20th century economic globalization\"",
+    "locator": "Abstract",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   }
+  ],
+  "note": "Attributes the effect to containerization as a system (box, ships, cranes), NOT to corner castings alone. Do not say corners caused 700 percent. Fact check should read the published JIE version for final numbers."
+ },
+ {
+  "id": "7.2",
+  "beat": 7,
+  "claim": "The authors who measured it are economists: Daniel Bernhofen (University of Nottingham, later American University), Zouheir El-Sahli (Lund) and Richard Kneller (Nottingham).",
+  "numbers": [],
+  "status": "supported",
+  "sources": [
+   {
+    "title": "Estimating the effects of the container revolution on world trade (Bernhofen, El-Sahli, Kneller), GEP Research Paper 2013/02; published J. Intl Economics 98 (2016) 36-50",
+    "publisher": "University of Nottingham GEP / Journal of International Economics",
+    "url": "https://www.nottingham.ac.uk/gep/documents/papers/2013/2013-02.pdf",
+    "type": "peer-reviewed paper",
+    "quote": "Author affiliations: Bernhofen, Professor of International Economics, Nottingham; El-Sahli, post-doc at Lund; Kneller, Professor of Economics, Nottingham",
+    "locator": "Authors page",
+    "quote_kind": "pdf_text",
+    "opened": true
+   },
+   {
+    "title": "RePEc record: Estimating the effects of the container revolution on world trade, J. Intl Economics 98 (2016) 36-50",
+    "publisher": "RePEc / EconPapers (Elsevier abstract)",
+    "url": "https://econpapers.repec.org/RePEc:eee:inecon:v:98:y:2016:i:c:p:36-50",
+    "type": "journal abstract",
+    "quote": "Authors Daniel Bernhofen, Zouheir El-Sahli, Richard Kneller; J. Intl Economics 2016",
+    "locator": "RePEc record",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   }
+  ],
+  "note": "Role lines for the people list. Bernhofen's American University affiliation appears on the Nottingham publication page (not RePEc)."
+ },
+ {
+  "id": "7.3",
+  "beat": 7,
+  "claim": "The International Convention for Safe Containers (CSC) was adopted in 1972 at a UN and IMO conference, with two aims: keep life safe in container handling and transport via test procedures and strength requirements, and ease international transport with uniform safety rules.",
+  "numbers": [
+   {
+    "value": "192,000 to 213,360",
+    "unit": "kg",
+    "context": "ISO 668 stacking requirement, 2005 amendment 3 (secondary source)"
+   }
+  ],
+  "status": "supported (second source secondary)",
+  "sources": [
+   {
+    "title": "International Convention for Safe Containers (CSC), Containers page",
+    "publisher": "International Maritime Organization",
+    "url": "https://www.imo.org/en/OurWork/Safety/Pages/Containers-Default.aspx",
+    "type": "intergovernmental body",
+    "quote": "CSC 1972 adopted at a conference jointly convened by the UN and IMO; aims: safety of life via test procedures and strength requirements; facilitate international transport",
+    "locator": "Containers page",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   },
+   {
+    "title": "ISO 668 (article that tabulates ISO 668 editions, amendments and sizes)",
+    "publisher": "Wikipedia (secondary; cites ISO pages)",
+    "url": "https://en.wikipedia.org/wiki/ISO_668",
+    "type": "encyclopedia (lead only)",
+    "quote": "Stacking strength discussion at IMO (2019 paper on discrepancies between ISO and the CSC); ISO 668 Amendment 3 (2005) raised stacking requirement from 192,000 to 213,360 kg",
+    "locator": "History (secondary)",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   }
+  ],
+  "note": "Optional close. The 213,360 kg figure needs ISO confirmation before use."
+ },
+ {
+  "id": "7.4",
+  "beat": 7,
+  "claim": "Marc Levinson is the author of The Box, the standard popular history of containerization; ISO describes him as a \"transport expert and author\".",
+  "numbers": [],
+  "status": "supported",
+  "sources": [
+   {
+    "title": "Boxing clever: How standardization built a global economy (ISOfocus)",
+    "publisher": "ISO",
+    "url": "https://www.iso.org/news/ref2215.html",
+    "type": "standards body article",
+    "quote": "\"Marc Levinson: Transport expert and author of The Box.\"",
+    "locator": "People named",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   },
+   {
+    "title": "Keith Tantlinger obituary segment with Marc Levinson (NPR transcript 140256967, 2011; host Neal Conan)",
+    "publisher": "NPR",
+    "url": "https://www.npr.org/transcripts/140256967",
+    "type": "radio transcript",
+    "quote": "Levinson interviewed as author about Tantlinger and McLean",
+    "locator": "Transcript",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   }
+  ],
+  "note": "Role line only; NPR segment shows he was the expert interviewed. The 2006 date is from Wikipedia memory/not opened: do not state it."
+ }
+]
