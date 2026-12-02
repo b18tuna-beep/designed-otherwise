@@ -1,0 +1,1484 @@
+[
+ {
+  "id": "1.1",
+  "beat": 1,
+  "claim": "Hand sewing pulls one thread through the cloth. Walter Hunt's machine, built in the mid 1830s, was the first time an inventor did not try to copy a hand stitch.",
+  "numbers": [],
+  "status": "supported",
+  "sources": [
+   {
+    "title": "The Invention of the Sewing Machine (G. R. Cooper, Smithsonian Bulletin 254, 1968)",
+    "publisher": "Smithsonian Institution via Project Gutenberg #32677",
+    "url": "https://gutenberg.org/ebooks/32677.html.images",
+    "type": "book",
+    "quote": "\"represented the first occasion an inventor had not attempted to reproduce a hand stitch.\"",
+    "locator": "Ch. 1 Early Efforts",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   },
+   {
+    "title": "1854 Walter Hunt's Patent Model, Sewing Machine (NMAH 1070410)",
+    "publisher": "Smithsonian NMAH (record text CC0)",
+    "url": "https://dashboard.si.edu/object/1854-walter-hunts-patent-model-sewing-machine:nmah_1070410",
+    "type": "museum",
+    "quote": "Hunt's machine used two interlocking threads, one passing through a loop in the other; the first time an inventor did not imitate a hand stitch.",
+    "locator": "Object description",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   }
+  ]
+ },
+ {
+  "id": "1.2",
+  "beat": 1,
+  "claim": "Early machine builders were held back by the idea that a sewing machine must imitate the human hands and fingers.",
+  "numbers": [],
+  "status": "needs_second_source",
+  "sources": [
+   {
+    "title": "The Invention of the Sewing Machine (G. R. Cooper, Smithsonian Bulletin 254, 1968)",
+    "publisher": "Smithsonian Institution via Project Gutenberg #32677",
+    "url": "https://gutenberg.org/ebooks/32677.html.images",
+    "type": "book",
+    "quote": "\"the erroneous idea that the sewing machine must imitate the human hands and fingers.\"",
+    "locator": "Ch. 1",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   },
+   {
+    "title": "Number 1 Standard Sewing Machine (From the Exhibition)",
+    "publisher": "Bard Graduate Center",
+    "url": "https://www.bgc.bard.edu/research/articles/183/number-1-standard-sewing-machine",
+    "type": "article",
+    "quote": "Howe moved the needle's eye to its point so a loop forms under the cloth, and a shuttle thread passes through the loop to lock the stitch (contrast with earlier chain stitch).",
+    "locator": "Lockstitch para",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   }
+  ],
+  "note": "Second source supports the lockstitch contrast only, not the 'imitate hands' wording. Fact check: PASS only if reworded to the Cooper line."
+ },
+ {
+  "id": "1.3",
+  "beat": 1,
+  "claim": "A lockstitch is made of two threads, an upper thread and a lower thread wound on a bobbin, which lock together inside the fabric, in the hole the needle makes.",
+  "numbers": [],
+  "status": "supported",
+  "sources": [
+   {
+    "title": "Lockstitch definition",
+    "publisher": "Apparel Search",
+    "url": "https://www.apparelsearch.com/definitions/sewing/lockstitch_definition.htm",
+    "type": "glossary",
+    "quote": "\"formed when an upper thread and a lower thread wound onto a bobbin lock together in the hole in the fabric\"",
+    "locator": "Definition",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   },
+   {
+    "title": "Industrial stitch types explained: Lockstitch (ISO 4915)",
+    "publisher": "Amann (thread manufacturer)",
+    "url": "https://www.amann.com/knowledgehub/amann-wiki/industrial-stitch-types-explained-sewing-thread-consumption-and-iso-4915/lockstitch/",
+    "type": "manufacturer",
+    "quote": "\"formed by interlacing a needle thread and a bobbin thread inside the material.\"",
+    "locator": "Intro",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   },
+   {
+    "title": "US 6,314,899 Hook and loop lock stitch and method and apparatus therefor (2001)",
+    "publisher": "USPTO via Google Patents (expired)",
+    "url": "https://patents.google.com/patent/US6314899",
+    "type": "patent",
+    "quote": "\"the upper thread 24 and lower thread 50P must properly entwine at a midpoint 16P of the workpiece 10P\"",
+    "locator": "Background",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   }
+  ]
+ },
+ {
+  "id": "1.4",
+  "beat": 1,
+  "claim": "The needle's eye is near the sharp end, not at the blunt end as in a hand needle, so the machine needle pushes a loop of thread through the cloth rather than carrying a thread fully through.",
+  "numbers": [],
+  "status": "supported",
+  "sources": [
+   {
+    "title": "US 4,750 Improvement in Sewing-Machines, E. Howe Jr., 10 Sep 1846",
+    "publisher": "USPTO via Google Patents (expired)",
+    "url": "https://patents.google.com/patent/US4750A/en",
+    "type": "patent",
+    "quote": "The needle has its eye near the pointed end, 'its inner or pointed end'; the thread is stretched above the needle 'something in the manner of a bow-string'.",
+    "locator": "Description",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   },
+   {
+    "title": "1846 Elias Howe Jr.'s Sewing Machine Patent Model (NMAH 630930)",
+    "publisher": "Smithsonian NMAH (record text CC0)",
+    "url": "https://si.edu/object/1846-elias-howe-jrs-sewing-machine-patent-model%3Anmah_630930",
+    "type": "museum",
+    "quote": "The model used a \"grooved and curved eye-pointed needle carried by a vibrating arm.\"",
+    "locator": "Object description",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   },
+   {
+    "title": "1851 Isaac Singer's Sewing Machine Patent Model (NMAH 1071133)",
+    "publisher": "Smithsonian NMAH (record text CC0)",
+    "url": "https://si.edu/object/nmah_1071133",
+    "type": "museum",
+    "quote": "The patented machine used \"a straight, eye-pointed needle and a reciprocating shuttle.\"",
+    "locator": "Object description",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   }
+  ],
+  "note": "Singer's 8,294 text puts the eye 'some distance above the point' (webfetch). So say 'near the point', never 'at the tip'. 'Never carried fully through' is our wording, derived from 2.1 and 2.6: needs the checker."
+ },
+ {
+  "id": "1.5",
+  "beat": 1,
+  "claim": "An earlier needle with its eye at the point was used by Chapman, who did not pass it completely through the fabric.",
+  "numbers": [],
+  "status": "single_source",
+  "sources": [
+   {
+    "title": "The Invention of the Sewing Machine (G. R. Cooper, Smithsonian Bulletin 254, 1968)",
+    "publisher": "Smithsonian Institution via Project Gutenberg #32677",
+    "url": "https://gutenberg.org/ebooks/32677.html.images",
+    "type": "book",
+    "quote": "\"Chapman used a needle with an eye at its point and did not pass it completely through the fabric\"",
+    "locator": "Ch. 1 summary of earlier developments",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   }
+  ],
+  "note": "Optional. No first name or date for Chapman found. Probably cut."
+ },
+ {
+  "id": "2.1",
+  "beat": 2,
+  "claim": "As the needle comes back up it leaves a loop of upper thread under the cloth. Howe's patent describes the thread stretched above the curved needle like a bow-string, leaving a small open space that the shuttle passes through.",
+  "numbers": [],
+  "status": "supported",
+  "sources": [
+   {
+    "title": "US 4,750 Improvement in Sewing-Machines, E. Howe Jr., 10 Sep 1846",
+    "publisher": "USPTO via Google Patents (expired)",
+    "url": "https://patents.google.com/patent/US4750A/en",
+    "type": "patent",
+    "quote": "The thread is \"stretched above the curved needle, something in the manner of a bow-string,\" leaving a small open space.",
+    "locator": "Description",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   },
+   {
+    "title": "How Machines Sew (Invention & Technology, Winter 1994, vol 9 no 3)",
+    "publisher": "American Heritage Invention & Technology",
+    "url": "https://www.inventionandtech.com/node/85689",
+    "type": "article",
+    "quote": "Howe's patent described the thread stretched \"something in the manner of a bowstring,\" leaving \"a small open space between the two.\" A shuttle passed through that gap to carry the bobbin thread.",
+    "locator": "Hunt and Howe para",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   }
+  ]
+ },
+ {
+  "id": "2.2",
+  "beat": 2,
+  "claim": "In Howe's machine a small shuttle carrying a bobbin passes entirely through the open loop of needle thread; in Singer's, a driver forces the shuttle through the loop of thread on the needle.",
+  "numbers": [],
+  "status": "supported",
+  "sources": [
+   {
+    "title": "US 4,750 Improvement in Sewing-Machines, E. Howe Jr., 10 Sep 1846",
+    "publisher": "USPTO via Google Patents (expired)",
+    "url": "https://patents.google.com/patent/US4750A/en",
+    "type": "patent",
+    "quote": "A small shuttle carrying a bobbin of thread \"is then made to pass entirely through this open space between the needle and the thread.\"",
+    "locator": "Description",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   },
+   {
+    "title": "US 8,294 Improvement in Sewing-Machines, I. M. Singer, 12 Aug 1851",
+    "publisher": "USPTO via Google Patents (expired)",
+    "url": "https://patents.google.com/patent/US8294A/en",
+    "type": "patent",
+    "quote": "The driver forces the shuttle \"to force-it through the loop formed by the thread on the needle.\"",
+    "locator": "Description",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   },
+   {
+    "title": "The Invention of the Sewing Machine (G. R. Cooper, Smithsonian Bulletin 254, 1968)",
+    "publisher": "Smithsonian Institution via Project Gutenberg #32677",
+    "url": "https://gutenberg.org/ebooks/32677.html.images",
+    "type": "book",
+    "quote": "\"Loops of thread from the needle were locked by a thread carried by a shuttle\"",
+    "locator": "Ch. 2",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   }
+  ]
+ },
+ {
+  "id": "2.3",
+  "beat": 2,
+  "claim": "Allen Wilson's 1851 patent (US 8,296) replaced the shuttle with a rotating hook. As the hook revolves it moves past the needle and holds the loop open while the traveling bobbin is passed completely through it.",
+  "numbers": [],
+  "status": "supported",
+  "sources": [
+   {
+    "title": "US 8,296 Improvement in Sewing-Machines, A. B. Wilson, 12 Aug 1851",
+    "publisher": "USPTO via Google Patents (expired)",
+    "url": "https://patents.google.com/patent/US8296A/en",
+    "type": "patent",
+    "quote": "\"this screw-thread is notched to form a hook, g, which, as the mandrel revolves, is moved past the needle c\"; \"the bobbin is completely through the loop before the hook g completes its revolution.\"",
+    "locator": "Description",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   },
+   {
+    "title": "Wilson with a Wonderlust",
+    "publisher": "International Sewing Machine Collectors' Society",
+    "url": "https://ismacs.net/wheelerandwilson/wilson_with_a_wonderlust.html",
+    "type": "article",
+    "quote": "The patent's first claim covers \"a combination of a rotating hook and a reciprocating bobbin for interlacing the two threads.\"",
+    "locator": "Rotary-hook para",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   },
+   {
+    "title": "How Machines Sew (Invention & Technology, Winter 1994, vol 9 no 3)",
+    "publisher": "American Heritage Invention & Technology",
+    "url": "https://www.inventionandtech.com/node/85689",
+    "type": "article",
+    "quote": "Wilson's revolving hook caught the loop at the needle's eye and pulled it around the entire bobbin and thread, giving the smoothest action of the period.",
+    "locator": "Wilson para",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   }
+  ]
+ },
+ {
+  "id": "2.4",
+  "beat": 2,
+  "claim": "Wilson's 1852 patent (US 9,041) flipped the arrangement: the bobbin stays put and the rotating hook extends the loop and passes it right over the bobbin, until the loop is wide enough for the bobbin to pass through it.",
+  "numbers": [],
+  "status": "supported",
+  "sources": [
+   {
+    "title": "US 9,041 Improvement in Sewing-Machines, A. B. Wilson, 15 Jun 1852",
+    "publisher": "USPTO via Google Patents (expired)",
+    "url": "https://patents.google.com/patent/US9041A/en",
+    "type": "patent",
+    "quote": "The hook is shaped to \"cause the said rotating hook to extend the loop and pass it right over the bobbin\"; the loop is wide enough \"to allow the bobbin F to pass through it.\"",
+    "locator": "Description",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   },
+   {
+    "title": "The Invention of the Sewing Machine (G. R. Cooper, Smithsonian Bulletin 254, 1968)",
+    "publisher": "Smithsonian Institution via Project Gutenberg #32677",
+    "url": "https://gutenberg.org/ebooks/32677.html.images",
+    "type": "book",
+    "quote": "\"Wilson contrived his third outstanding invention—the stationary bobbin\" (Fig. 26 caption: Wilson's stationary-bobbin patent model, 1852).",
+    "locator": "Ch. 3",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   },
+   {
+    "title": "Wilson with a Wonderlust",
+    "publisher": "International Sewing Machine Collectors' Society",
+    "url": "https://ismacs.net/wheelerandwilson/wilson_with_a_wonderlust.html",
+    "type": "article",
+    "quote": "Late 1851 to 1852: an improved design with a stationary bobbin replaced the rotary-hook version.",
+    "locator": "Wilson article",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   }
+  ]
+ },
+ {
+  "id": "2.5",
+  "beat": 2,
+  "claim": "In a modern lockstitch machine the rotating hook (loop taker) seizes the needle-thread loop as the needle rises and carries it completely around the bobbin case.",
+  "numbers": [],
+  "status": "supported",
+  "sources": [
+   {
+    "title": "US 3,693,565 Lockstitch loop takers for sewing machines (Singer Co, 1972)",
+    "publisher": "USPTO via Google Patents (expired)",
+    "url": "https://patents.google.com/patent/US3693565",
+    "type": "patent",
+    "quote": "\"Each needle thread loop seized by the loop taker is spread by the loop taker and passed completely about the bobbin case 50\"",
+    "locator": "Description",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   },
+   {
+    "title": "US 4,493,278 Rotary loop taker for lock-stitch sewing machine (Bakron, 1985)",
+    "publisher": "USPTO via Google Patents (expired)",
+    "url": "https://patents.google.com/patent/US4493278",
+    "type": "patent",
+    "quote": "The tip \"picks up a loop of needle thread as it rotates past needle 100, and carries the loop around\"; the loop passes \"around the bobbin case as it is carried around.\"",
+    "locator": "Detailed description Figs 7-18",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   },
+   {
+    "title": "US 4,292,906 Rotatable loop taker and bobbin case assembly (Singer Co, 1981)",
+    "publisher": "USPTO via Google Patents (expired)",
+    "url": "https://patents.google.com/patent/US4292906",
+    "type": "patent",
+    "quote": "\"the needle thread loop is carried about bobbin tab 75 in a clearance between the tab and bracket arm 82\"",
+    "locator": "Fig. 9 description",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   }
+  ]
+ },
+ {
+  "id": "2.6",
+  "beat": 2,
+  "claim": "The whole bobbin, with its entire supply of lower thread, is encircled by the loop of needle thread; any bobbin thread leaving the bobbin case is caught inside the loop and drawn up through the hole in the throat plate.",
+  "numbers": [],
+  "status": "supported",
+  "sources": [
+   {
+    "title": "US 3,693,565 Lockstitch loop takers for sewing machines (Singer Co, 1972)",
+    "publisher": "USPTO via Google Patents (expired)",
+    "url": "https://patents.google.com/patent/US3693565",
+    "type": "patent",
+    "quote": "\"Any bobbin thread extending from the bobbin case will thus be encompassed by the needle thread loop\"; drawn \"upwardly through the needle aperture 34 in the throat plate\"",
+    "locator": "Description",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   },
+   {
+    "title": "US 6,314,899 Hook and loop lock stitch and method and apparatus therefor (2001)",
+    "publisher": "USPTO via Google Patents (expired)",
+    "url": "https://patents.google.com/patent/US6314899",
+    "type": "patent",
+    "quote": "\"the bobbin 54P and the entire supply of lower thread 50P is encircled by the loop 26 in order to interlock the upper and lower threads\"",
+    "locator": "Background",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   }
+  ]
+ },
+ {
+  "id": "2.7",
+  "beat": 2,
+  "claim": "Why the loop goes around the bobbin: the bobbin thread is a long continuous supply, so it cannot be threaded through the loop like a needle; the loop has to go over the whole bobbin.",
+  "numbers": [],
+  "status": "inference",
+  "sources": [
+   {
+    "title": "US 6,314,899 Hook and loop lock stitch and method and apparatus therefor (2001)",
+    "publisher": "USPTO via Google Patents (expired)",
+    "url": "https://patents.google.com/patent/US6314899",
+    "type": "patent",
+    "quote": "The loop encircles the bobbin and 'the entire supply of lower thread' to interlock the threads.",
+    "locator": "Background",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   },
+   {
+    "title": "US 9,041 Improvement in Sewing-Machines, A. B. Wilson, 15 Jun 1852",
+    "publisher": "USPTO via Google Patents (expired)",
+    "url": "https://patents.google.com/patent/US9041A/en",
+    "type": "patent",
+    "quote": "Wilson claims a stationary bobbin with a hook that passes the loop over it, instead of moving the bobbin through the loop.",
+    "locator": "Description",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   }
+  ],
+  "note": "Our explanation, not stated in a source. Fact check: keep as framing only or drop."
+ },
+ {
+  "id": "2.8",
+  "beat": 2,
+  "claim": "After the loop has passed around the bobbin, it slides off and the stitch is drawn tight. In Wilson's 1851 patent the loop \"slips off\" the mandrel; in Singer's patent both threads are drawn tight at once on both faces of the cloth.",
+  "numbers": [],
+  "status": "supported",
+  "sources": [
+   {
+    "title": "US 8,296 Improvement in Sewing-Machines, A. B. Wilson, 12 Aug 1851",
+    "publisher": "USPTO via Google Patents (expired)",
+    "url": "https://patents.google.com/patent/US8296A/en",
+    "type": "patent",
+    "quote": "The loop \"slips off its vanishing extremity, and passes between the adjacent extremities of the lathe and stationary mandrels.\"",
+    "locator": "Description",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   },
+   {
+    "title": "US 8,294 Improvement in Sewing-Machines, I. M. Singer, 12 Aug 1851",
+    "publisher": "USPTO via Google Patents (expired)",
+    "url": "https://patents.google.com/patent/US8294A/en",
+    "type": "patent",
+    "quote": "The shuttle pulls its thread while the needle completes its upward motion, drawing \"the two threads simultaneously to complete and draw the stitch tight on both faces of the cloth.\"",
+    "locator": "Description",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   }
+  ]
+ },
+ {
+  "id": "2.9",
+  "beat": 2,
+  "claim": "Howe understood that thread tension must slacken as the needle enters the cloth, so a loop forms for the shuttle to pass through, then tighten as the needle withdraws to set the stitch.",
+  "numbers": [],
+  "status": "supported",
+  "sources": [
+   {
+    "title": "Elias Howe (Scientist of the Day)",
+    "publisher": "Linda Hall Library",
+    "url": "https://www.lindahall.org/about/news/scientist-of-the-day/elias-howe/",
+    "type": "library",
+    "quote": "Tension must be relaxed as the needle penetrates the cloth so a loop forms and the shuttle can pass through; it must tighten as the needle withdraws (paraphrase of Linda Hall text).",
+    "locator": "Stitch mechanics para",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   },
+   {
+    "title": "US 4,750 Improvement in Sewing-Machines, E. Howe Jr., 10 Sep 1846",
+    "publisher": "USPTO via Google Patents (expired)",
+    "url": "https://patents.google.com/patent/US4750A/en",
+    "type": "patent",
+    "quote": "A lifting pin draws up the thread before the needle enters the cloth, forming slack that the shuttle later passes through.",
+    "locator": "Description",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   }
+  ]
+ },
+ {
+  "id": "2.10",
+  "beat": 2,
+  "claim": "The shuttle in the machine Singer first saw (Lerow and Blodgett, built by Orson Phelps) travelled around a full circle; Singer changed it to a straight path and swapped the curved horizontal needle for a straight vertical one.",
+  "numbers": [],
+  "status": "supported",
+  "sources": [
+   {
+    "title": "1851 Isaac Singer's Sewing Machine Patent Model (NMAH 1071133)",
+    "publisher": "Smithsonian NMAH (record text CC0)",
+    "url": "https://si.edu/object/nmah_1071133",
+    "type": "museum",
+    "quote": "Singer replaced the curved horizontal needle of the Lerow and Blodgett machine with a straight, vertically moving needle; his shuttle moved in a straight path, unlike the Lerow and Blodgett shuttle, which moved in a complete circle.",
+    "locator": "Object description",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   },
+   {
+    "title": "The Invention of the Sewing Machine (G. R. Cooper, Smithsonian Bulletin 254, 1968)",
+    "publisher": "Smithsonian Institution via Project Gutenberg #32677",
+    "url": "https://gutenberg.org/ebooks/32677.html.images",
+    "type": "book",
+    "quote": "Singer \"criticized the action of the shuttle, which passed around a circle.\" Phelps welcomed his interest as the mechanism's design was faulty.",
+    "locator": "Singer biography",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   }
+  ]
+ },
+ {
+  "id": "3.1",
+  "beat": 3,
+  "claim": "A balanced lockstitch looks the same on both sides of the seam.",
+  "numbers": [],
+  "status": "supported",
+  "sources": [
+   {
+    "title": "Lockstitch definition",
+    "publisher": "Apparel Search",
+    "url": "https://www.apparelsearch.com/definitions/sewing/lockstitch_definition.htm",
+    "type": "glossary",
+    "quote": "\"a balanced lockstitch looks the same on both sides of the seam.\"",
+    "locator": "Definition",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   },
+   {
+    "title": "US 6,314,899 Hook and loop lock stitch and method and apparatus therefor (2001)",
+    "publisher": "USPTO via Google Patents (expired)",
+    "url": "https://patents.google.com/patent/US6314899",
+    "type": "patent",
+    "quote": "The lock stitch \"has a 'both-sides equal' aesthetic appearance.\"",
+    "locator": "Background",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   }
+  ]
+ },
+ {
+  "id": "3.2",
+  "beat": 3,
+  "claim": "The two threads meet and lock at a midpoint in the thickness of the fabric, which is why each side shows mainly its own thread and looks like a line of stitches.",
+  "numbers": [],
+  "status": "supported",
+  "sources": [
+   {
+    "title": "US 6,314,899 Hook and loop lock stitch and method and apparatus therefor (2001)",
+    "publisher": "USPTO via Google Patents (expired)",
+    "url": "https://patents.google.com/patent/US6314899",
+    "type": "patent",
+    "quote": "\"the upper thread 24 and lower thread 50P must properly entwine at a midpoint 16P of the workpiece 10P\"",
+    "locator": "Background",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   },
+   {
+    "title": "Industrial stitch types explained: Lockstitch (ISO 4915)",
+    "publisher": "Amann (thread manufacturer)",
+    "url": "https://www.amann.com/knowledgehub/amann-wiki/industrial-stitch-types-explained-sewing-thread-consumption-and-iso-4915/lockstitch/",
+    "type": "manufacturer",
+    "quote": "Threads interlace \"inside the material\".",
+    "locator": "Intro",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   },
+   {
+    "title": "US 4,750 Improvement in Sewing-Machines, E. Howe Jr., 10 Sep 1846",
+    "publisher": "USPTO via Google Patents (expired)",
+    "url": "https://patents.google.com/patent/US4750A/en",
+    "type": "patent",
+    "quote": "One side shows only the needle thread and the other only the shuttle thread; the seam looks like stitching.",
+    "locator": "Description",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   }
+  ],
+  "note": "'Each side shows its own thread' is the webfetch summary of Howe's patent, not a quote. Checker should open."
+ },
+ {
+  "id": "3.3",
+  "beat": 3,
+  "claim": "A lockstitch will not unravel the way a chain stitch can.",
+  "numbers": [],
+  "status": "supported",
+  "sources": [
+   {
+    "title": "Elias Howe (Scientist of the Day)",
+    "publisher": "Linda Hall Library",
+    "url": "https://www.lindahall.org/about/news/scientist-of-the-day/elias-howe/",
+    "type": "library",
+    "quote": "\"A chain-stitched seam can unravel; a lockstitch will not.\"",
+    "locator": "Stitch mechanics para",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   },
+   {
+    "title": "Number 1 Standard Sewing Machine (From the Exhibition)",
+    "publisher": "Bard Graduate Center",
+    "url": "https://www.bgc.bard.edu/research/articles/183/number-1-standard-sewing-machine",
+    "type": "article",
+    "quote": "The lockstitch was stronger than the earlier chain stitch, which tended to unravel.",
+    "locator": "Lockstitch para",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   }
+  ]
+ },
+ {
+  "id": "3.4",
+  "beat": 3,
+  "claim": "The earlier chain stitch was made with a hooked needle that pulled a loop through the fabric, each loop pulled through the one before.",
+  "numbers": [],
+  "status": "supported_thin",
+  "sources": [
+   {
+    "title": "The Invention of the Sewing Machine (G. R. Cooper, Smithsonian Bulletin 254, 1968)",
+    "publisher": "Smithsonian Institution via Project Gutenberg #32677",
+    "url": "https://gutenberg.org/ebooks/32677.html.images",
+    "type": "book",
+    "quote": "Thimonnier: \"made a chainstitch by means of a barbed or hooked needle\"; tambour: \"pulling a second loop through the first to which it became enchained.\"",
+    "locator": "Ch. 1",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   },
+   {
+    "title": "Elias Howe (Scientist of the Day)",
+    "publisher": "Linda Hall Library",
+    "url": "https://www.lindahall.org/about/news/scientist-of-the-day/elias-howe/",
+    "type": "library",
+    "quote": "Contrasts the lockstitch with the chain stitch of most predecessors.",
+    "locator": "Para on stitch",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   }
+  ],
+  "note": "Optional contrast beat. Thimonnier: Cooper calls him the first known to put a mechanical sewing device into commercial operation."
+ },
+ {
+  "id": "4.1",
+  "beat": 4,
+  "claim": "Walter Hunt (1796 to 1859) was a New York mechanic and independent inventor, also known for the safety pin.",
+  "numbers": [],
+  "status": "supported",
+  "sources": [
+   {
+    "title": "Walter Hunt",
+    "publisher": "Lemelson-MIT Program",
+    "url": "https://lemelson.mit.edu/resources/walter-hunt",
+    "type": "university",
+    "quote": "Hunt was a mechanic and independent inventor in New York; born July 29, 1796, died June 8, 1859; patented the safety pin on April 10, 1849.",
+    "locator": "Biography",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   },
+   {
+    "title": "1854 Walter Hunt's Patent Model, Sewing Machine (NMAH 1070410)",
+    "publisher": "Smithsonian NMAH (record text CC0)",
+    "url": "https://dashboard.si.edu/object/1854-walter-hunts-patent-model-sewing-machine:nmah_1070410",
+    "type": "museum",
+    "quote": "Holds Hunt's sewing machine patent model (Patent No. 11,161, 1854); gift of Clinton N. Hunt in honor of the Hunt Family.",
+    "locator": "Object description",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   }
+  ],
+  "note": "Birth and death dates are Lemelson only. Safety-pin number 6,281 not opened on Google Patents: do not use."
+ },
+ {
+  "id": "4.2",
+  "beat": 4,
+  "claim": "Hunt built a lockstitch machine in the early to mid 1830s.",
+  "numbers": [
+   "1832-1834"
+  ],
+  "status": "conflict",
+  "sources": [
+   {
+    "title": "The Invention of the Sewing Machine (G. R. Cooper, Smithsonian Bulletin 254, 1968)",
+    "publisher": "Smithsonian Institution via Project Gutenberg #32677",
+    "url": "https://gutenberg.org/ebooks/32677.html.images",
+    "type": "book",
+    "quote": "\"Sometime between 1832 and 1834 he produced at his shop in New York a machine that made a lockstitch.\"",
+    "locator": "Ch. 1",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   },
+   {
+    "title": "Walter Hunt",
+    "publisher": "Lemelson-MIT Program",
+    "url": "https://lemelson.mit.edu/resources/walter-hunt",
+    "type": "university",
+    "quote": "In 1834 he built \"one of the world's first eye-pointed-needle sewing machines.\"",
+    "locator": "Sewing machine para",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   },
+   {
+    "title": "1854 Walter Hunt's Patent Model, Sewing Machine (NMAH 1070410)",
+    "publisher": "Smithsonian NMAH (record text CC0)",
+    "url": "https://dashboard.si.edu/object/1854-walter-hunts-patent-model-sewing-machine:nmah_1070410",
+    "type": "museum",
+    "quote": "Page dates the invention to 1833 and also refers to his 1834 machine.",
+    "locator": "Object description",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   }
+  ],
+  "note": "Sources give 1832-34, 1833, 1834. Say 'the early 1830s' or 'around 1834'."
+ },
+ {
+  "id": "4.3",
+  "beat": 4,
+  "claim": "Hunt's machine combined an eye-pointed needle with a shuttle carrying a second thread.",
+  "numbers": [],
+  "status": "supported",
+  "sources": [
+   {
+    "title": "The Invention of the Sewing Machine (G. R. Cooper, Smithsonian Bulletin 254, 1968)",
+    "publisher": "Smithsonian Institution via Project Gutenberg #32677",
+    "url": "https://gutenberg.org/ebooks/32677.html.images",
+    "type": "book",
+    "quote": "\"an eye-pointed needle working in combination with a shuttle carrying a second thread.\"",
+    "locator": "Ch. 1",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   },
+   {
+    "title": "How Machines Sew (Invention & Technology, Winter 1994, vol 9 no 3)",
+    "publisher": "American Heritage Invention & Technology",
+    "url": "https://www.inventionandtech.com/node/85689",
+    "type": "article",
+    "quote": "Both early lockstitch models (Hunt and Howe) used a curved needle that pierced the cloth and withdrew under hand-crank control.",
+    "locator": "Hunt and Howe para",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   }
+  ]
+ },
+ {
+  "id": "4.4",
+  "beat": 4,
+  "claim": "Hunt sold his interest for a small sum and did not patent the 1830s machine.",
+  "numbers": [],
+  "status": "supported",
+  "sources": [
+   {
+    "title": "The Invention of the Sewing Machine (G. R. Cooper, Smithsonian Bulletin 254, 1968)",
+    "publisher": "Smithsonian Institution via Project Gutenberg #32677",
+    "url": "https://gutenberg.org/ebooks/32677.html.images",
+    "type": "book",
+    "quote": "\"After demonstrating that the machine would sew, he sold his interest in it for a small sum and did not bother to patent it.\"",
+    "locator": "Ch. 1",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   },
+   {
+    "title": "1854 Walter Hunt's Patent Model, Sewing Machine (NMAH 1070410)",
+    "publisher": "Smithsonian NMAH (record text CC0)",
+    "url": "https://dashboard.si.edu/object/1854-walter-hunts-patent-model-sewing-machine:nmah_1070410",
+    "type": "museum",
+    "quote": "Hunt did not patent the 1833 machine; he applied in 1853, and the Patent Office recognised his earlier invention but did not grant a patent.",
+    "locator": "Patent history",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   }
+  ]
+ },
+ {
+  "id": "4.5",
+  "beat": 4,
+  "claim": "A story says Hunt's daughter talked him out of commercialising it because it would put seamstresses out of work.",
+  "numbers": [],
+  "status": "single_source",
+  "sources": [
+   {
+    "title": "Walter Hunt",
+    "publisher": "Lemelson-MIT Program",
+    "url": "https://lemelson.mit.edu/resources/walter-hunt",
+    "type": "university",
+    "quote": "His daughter talked him out of commercialising it, warning \"it would lead to massive unemployment among seamstresses\" (\"it is said\").",
+    "locator": "Sewing machine para",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   }
+  ],
+  "note": "One source, hedged ('it is said'). Do not state as fact; mention as 'the story goes' or cut."
+ },
+ {
+  "id": "4.6",
+  "beat": 4,
+  "claim": "In court Howe's side was shown that Hunt had invented, perfected and sold two machines in 1834 and 1835, yet the jury still ruled for Howe.",
+  "numbers": [],
+  "status": "supported",
+  "sources": [
+   {
+    "title": "The Invention of the Sewing Machine (G. R. Cooper, Smithsonian Bulletin 254, 1968)",
+    "publisher": "Smithsonian Institution via Project Gutenberg #32677",
+    "url": "https://gutenberg.org/ebooks/32677.html.images",
+    "type": "book",
+    "quote": "\"The defendant succeeded in proving that Hunt invented, perfected, and sold two machines in 1834 and 1835\"; the jury still ruled for Howe.",
+    "locator": "Elias Howe biography/trial",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   },
+   {
+    "title": "1854 Walter Hunt's Patent Model, Sewing Machine (NMAH 1070410)",
+    "publisher": "Smithsonian NMAH (record text CC0)",
+    "url": "https://dashboard.si.edu/object/1854-walter-hunts-patent-model-sewing-machine:nmah_1070410",
+    "type": "museum",
+    "quote": "When Howe sued manufacturers, Hunt's earlier work came to light, but Howe's patent remained valid because of a technicality.",
+    "locator": "Object description",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   }
+  ],
+  "note": "Case name, court and judge not found. Do not name them."
+ },
+ {
+  "id": "5.1",
+  "beat": 5,
+  "claim": "Elias Howe Jr. was born on 9 July 1819 on his father's farm in Spencer, Massachusetts; he worked in a textile factory and then as a machinist.",
+  "numbers": [],
+  "status": "supported",
+  "sources": [
+   {
+    "title": "The Invention of the Sewing Machine (G. R. Cooper, Smithsonian Bulletin 254, 1968)",
+    "publisher": "Smithsonian Institution via Project Gutenberg #32677",
+    "url": "https://gutenberg.org/ebooks/32677.html.images",
+    "type": "book",
+    "quote": "\"Elias Howe, Jr., was born on his father's farm in Spencer, Massachusetts, on July 9, 1819.\"",
+    "locator": "Howe biography",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   },
+   {
+    "title": "Elias Howe (Scientist of the Day)",
+    "publisher": "Linda Hall Library",
+    "url": "https://www.lindahall.org/about/news/scientist-of-the-day/elias-howe/",
+    "type": "library",
+    "quote": "Born July 9, 1819; worked in a textile factory, then as a mechanic and machinist; working model by 1845.",
+    "locator": "Biography",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   }
+  ]
+ },
+ {
+  "id": "5.2",
+  "beat": 5,
+  "claim": "Howe's patent, US 4,750, was issued on 10 September 1846 and was the fifth US patent for a sewing machine.",
+  "numbers": [],
+  "status": "supported",
+  "sources": [
+   {
+    "title": "The Invention of the Sewing Machine (G. R. Cooper, Smithsonian Bulletin 254, 1968)",
+    "publisher": "Smithsonian Institution via Project Gutenberg #32677",
+    "url": "https://gutenberg.org/ebooks/32677.html.images",
+    "type": "book",
+    "quote": "\"The fifth United States patent (No. 4,750) for a sewing machine was issued to him on September 10, 1846.\"",
+    "locator": "Ch. 2",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   },
+   {
+    "title": "US 4,750 Improvement in Sewing-Machines, E. Howe Jr., 10 Sep 1846",
+    "publisher": "USPTO via Google Patents (expired)",
+    "url": "https://patents.google.com/patent/US4750A/en",
+    "type": "patent",
+    "quote": "Patent record: Sep 10, 1846, 'Improvement in Sewing-Machines', Elias Howe Jr. of Cambridge, Massachusetts.",
+    "locator": "Header",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   },
+   {
+    "title": "1846 Elias Howe Jr.'s Sewing Machine Patent Model (NMAH 630930)",
+    "publisher": "Smithsonian NMAH (record text CC0)",
+    "url": "https://si.edu/object/1846-elias-howe-jrs-sewing-machine-patent-model%3Anmah_630930",
+    "type": "museum",
+    "quote": "Patent No. 4,750 issued September 10, 1846; first machine built 1845.",
+    "locator": "Object description",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   }
+  ],
+  "note": "si_hunt page says Howe patented 'May 27, 1846': an error or application date. Use Sep 10."
+ },
+ {
+  "id": "5.3",
+  "beat": 5,
+  "claim": "Howe did not invent the eye-pointed needle and did not claim it; what the courts upheld was the combination of an eye-pointed needle with a shuttle to make a lockstitch.",
+  "numbers": [],
+  "status": "supported",
+  "sources": [
+   {
+    "title": "The Invention of the Sewing Machine (G. R. Cooper, Smithsonian Bulletin 254, 1968)",
+    "publisher": "Smithsonian Institution via Project Gutenberg #32677",
+    "url": "https://gutenberg.org/ebooks/32677.html.images",
+    "type": "book",
+    "quote": "\"he did not claim the invention of the eye-pointed needle, for which he has so often been credited.\"",
+    "locator": "Ch. 2",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   },
+   {
+    "title": "Elias Howe (Scientist of the Day)",
+    "publisher": "Linda Hall Library",
+    "url": "https://www.lindahall.org/about/news/scientist-of-the-day/elias-howe/",
+    "type": "library",
+    "quote": "\"His machine used an eye-pointed needle, but Howe did not invent that, and it was not a part of his patent application.\"",
+    "locator": "Stitch mechanics para",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   },
+   {
+    "title": "1846 Elias Howe Jr.'s Sewing Machine Patent Model (NMAH 630930)",
+    "publisher": "Smithsonian NMAH (record text CC0)",
+    "url": "https://si.edu/object/1846-elias-howe-jrs-sewing-machine-patent-model%3Anmah_630930",
+    "type": "museum",
+    "quote": "Courts upheld Howe's claim to control the \"combination of the eye-pointed needle with a shuttle to form a lockstitch.\"",
+    "locator": "Object description",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   }
+  ]
+ },
+ {
+  "id": "5.4",
+  "beat": 5,
+  "claim": "Howe's machine used a curved needle on a vibrating arm and a small shuttle like the larger weaving shuttle.",
+  "numbers": [],
+  "status": "supported",
+  "sources": [
+   {
+    "title": "US 4,750 Improvement in Sewing-Machines, E. Howe Jr., 10 Sep 1846",
+    "publisher": "USPTO via Google Patents (expired)",
+    "url": "https://patents.google.com/patent/US4750A/en",
+    "type": "patent",
+    "quote": "The needle is curved to match the arm's length; the shuttle is \"similar to the larger shuttle used in weaving.\"",
+    "locator": "Description",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   },
+   {
+    "title": "1846 Elias Howe Jr.'s Sewing Machine Patent Model (NMAH 630930)",
+    "publisher": "Smithsonian NMAH (record text CC0)",
+    "url": "https://si.edu/object/1846-elias-howe-jrs-sewing-machine-patent-model%3Anmah_630930",
+    "type": "museum",
+    "quote": "\"grooved and curved eye-pointed needle carried by a vibrating arm\"; shuttle moved by reciprocating drivers.",
+    "locator": "Object description",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   }
+  ]
+ },
+ {
+  "id": "5.5",
+  "beat": 5,
+  "claim": "Howe's machine was clumsy: a rival called the loop device a \"very bungling device\" and the operator had to realign the cloth every six inches.",
+  "numbers": [
+   "six inches"
+  ],
+  "status": "single_source",
+  "sources": [
+   {
+    "title": "How Machines Sew (Invention & Technology, Winter 1994, vol 9 no 3)",
+    "publisher": "American Heritage Invention & Technology",
+    "url": "https://www.inventionandtech.com/node/85689",
+    "type": "article",
+    "quote": "A competitor called the device \"very bungling\"; the operator had to realign the cloth every six inches.",
+    "locator": "Howe's machine para",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   }
+  ],
+  "note": "Single source. Unattributed competitor."
+ },
+ {
+  "id": "5.6",
+  "beat": 5,
+  "claim": "Howe wanted to license rather than manufacture; after returning from England he found Singer and others using his patented ideas, and sued.",
+  "numbers": [],
+  "status": "supported",
+  "sources": [
+   {
+    "title": "Elias Howe (Scientist of the Day)",
+    "publisher": "Linda Hall Library",
+    "url": "https://www.lindahall.org/about/news/scientist-of-the-day/elias-howe/",
+    "type": "library",
+    "quote": "Howe wanted to sell licenses; found Isaac Singer and others using his inventions without paying; sued, won.",
+    "locator": "Singer and royalties para",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   },
+   {
+    "title": "Number 1 Standard Sewing Machine (From the Exhibition)",
+    "publisher": "Bard Graduate Center",
+    "url": "https://www.bgc.bard.edu/research/articles/183/number-1-standard-sewing-machine",
+    "type": "article",
+    "quote": "Howe failed to market his machine in the US and returned from England penniless to find Singer's machines resembling his design; he sued, starting 'The Sewing Machine War.'",
+    "locator": "Howe and Singer",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   }
+  ],
+  "note": "Return year conflicts (1849 Linda Hall, 1850 BGC): say no year."
+ },
+ {
+  "id": "6.1",
+  "beat": 6,
+  "claim": "Isaac Merritt Singer was born on 27 October 1811 in Pittstown, New York; he worked as a mechanic, cabinetmaker and actor before building sewing machines.",
+  "numbers": [],
+  "status": "supported",
+  "sources": [
+   {
+    "title": "1851 Isaac Singer's Sewing Machine Patent Model (NMAH 1071133)",
+    "publisher": "Smithsonian NMAH (record text CC0)",
+    "url": "https://si.edu/object/nmah_1071133",
+    "type": "museum",
+    "quote": "Born Oct 27, 1811, Pittstown, New York; mechanic, cabinetmaker, actor; invented a type-carving machine in Ohio.",
+    "locator": "Object description",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   },
+   {
+    "title": "The Invention of the Sewing Machine (G. R. Cooper, Smithsonian Bulletin 254, 1968)",
+    "publisher": "Smithsonian Institution via Project Gutenberg #32677",
+    "url": "https://gutenberg.org/ebooks/32677.html.images",
+    "type": "book",
+    "quote": "Born in Pittstown, New York, on October 27, 1811; \"he went to Rochester and became an actor.\"",
+    "locator": "Singer biography",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   }
+  ]
+ },
+ {
+  "id": "6.2",
+  "beat": 6,
+  "claim": "In Boston Singer saw the machine Orson Phelps was building at 19 Harvard Place and developed his own design.",
+  "numbers": [],
+  "status": "supported",
+  "sources": [
+   {
+    "title": "1851 Isaac Singer's Sewing Machine Patent Model (NMAH 1071133)",
+    "publisher": "Smithsonian NMAH (record text CC0)",
+    "url": "https://si.edu/object/nmah_1071133",
+    "type": "museum",
+    "quote": "In Boston, Singer saw the sewing machine Orson C. Phelps was building for Lerow and Blodgett and developed his own design.",
+    "locator": "Object description",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   },
+   {
+    "title": "The Invention of the Sewing Machine (G. R. Cooper, Smithsonian Bulletin 254, 1968)",
+    "publisher": "Smithsonian Institution via Project Gutenberg #32677",
+    "url": "https://gutenberg.org/ebooks/32677.html.images",
+    "type": "book",
+    "quote": "Singer rented display space in the steam-powered workshop of Orson C. Phelps at 19 Harvard Place.",
+    "locator": "Singer biography",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   }
+  ]
+ },
+ {
+  "id": "6.3",
+  "beat": 6,
+  "claim": "Singer's patent, US 8,294, was granted on 12 August 1851. Wilson's rotary-hook patent, US 8,296, was granted the same day.",
+  "numbers": [],
+  "status": "supported",
+  "sources": [
+   {
+    "title": "US 8,294 Improvement in Sewing-Machines, I. M. Singer, 12 Aug 1851",
+    "publisher": "USPTO via Google Patents (expired)",
+    "url": "https://patents.google.com/patent/US8294A/en",
+    "type": "patent",
+    "quote": "Patent 8,294, Aug 12, 1851, Isaac M. Singer.",
+    "locator": "Header",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   },
+   {
+    "title": "US 8,296 Improvement in Sewing-Machines, A. B. Wilson, 12 Aug 1851",
+    "publisher": "USPTO via Google Patents (expired)",
+    "url": "https://patents.google.com/patent/US8296A/en",
+    "type": "patent",
+    "quote": "Patent 8,296, Aug 12, 1851, Allen B. Wilson.",
+    "locator": "Header",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   },
+   {
+    "title": "1851 Isaac Singer's Sewing Machine Patent Model (NMAH 1071133)",
+    "publisher": "Smithsonian NMAH (record text CC0)",
+    "url": "https://si.edu/object/nmah_1071133",
+    "type": "museum",
+    "quote": "Patent issued August 12, 1851, No. 8,294.",
+    "locator": "Object description",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   },
+   {
+    "title": "Wilson with a Wonderlust",
+    "publisher": "International Sewing Machine Collectors' Society",
+    "url": "https://ismacs.net/wheelerandwilson/wilson_with_a_wonderlust.html",
+    "type": "article",
+    "quote": "Wilson's rotary-hook patent, number 8,296; model dated August 1851.",
+    "locator": "Wilson article",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   }
+  ]
+ },
+ {
+  "id": "6.4",
+  "beat": 6,
+  "claim": "Singer's patent did not claim the lockstitch. Its three claims were a shuttle motion to tighten the stitch, a friction pad on the thread, and an adjustable bobbin arm.",
+  "numbers": [],
+  "status": "supported",
+  "sources": [
+   {
+    "title": "US 8,294 Improvement in Sewing-Machines, I. M. Singer, 12 Aug 1851",
+    "publisher": "USPTO via Google Patents (expired)",
+    "url": "https://patents.google.com/patent/US8294A/en",
+    "type": "patent",
+    "quote": "Claims 1-3: extra forward shuttle motion to draw the stitch tight; friction-pad with eye on the needle-carrier; adjustable bobbin arm.",
+    "locator": "Claims",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   },
+   {
+    "title": "1851 Isaac Singer's Sewing Machine Patent Model (NMAH 1071133)",
+    "publisher": "Smithsonian NMAH (record text CC0)",
+    "url": "https://si.edu/object/nmah_1071133",
+    "type": "museum",
+    "quote": "One patent claim covered the shuttle's additional forward motion to tighten the stitch.",
+    "locator": "Object description",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   }
+  ],
+  "note": "'Did not claim the lockstitch' is our reading of the claims list. Checker should read the full claims."
+ },
+ {
+  "id": "6.5",
+  "beat": 6,
+  "claim": "Singer's machine had a straight vertical needle and an overhanging arm, which improved on Howe's lockstitch design.",
+  "numbers": [],
+  "status": "supported",
+  "sources": [
+   {
+    "title": "Number 1 Standard Sewing Machine (From the Exhibition)",
+    "publisher": "Bard Graduate Center",
+    "url": "https://www.bgc.bard.edu/research/articles/183/number-1-standard-sewing-machine",
+    "type": "article",
+    "quote": "Singer used Howe's lockstitch but improved it with a straight needle and an overhanging arm.",
+    "locator": "Howe and Singer",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   },
+   {
+    "title": "1851 Isaac Singer's Sewing Machine Patent Model (NMAH 1071133)",
+    "publisher": "Smithsonian NMAH (record text CC0)",
+    "url": "https://si.edu/object/nmah_1071133",
+    "type": "museum",
+    "quote": "Straight, vertically moving needle replaced the curved horizontal one.",
+    "locator": "Object description",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   }
+  ]
+ },
+ {
+  "id": "6.6",
+  "beat": 6,
+  "claim": "Howe sued Singer and other manufacturers; a court restrained several firms from selling Singer machines while the suit was pending, and Singer settled in 1854 with a lump sum plus a royalty on each machine.",
+  "numbers": [],
+  "status": "supported",
+  "sources": [
+   {
+    "title": "The Invention of the Sewing Machine (G. R. Cooper, Smithsonian Bulletin 254, 1968)",
+    "publisher": "Smithsonian Institution via Project Gutenberg #32677",
+    "url": "https://gutenberg.org/ebooks/32677.html.images",
+    "type": "book",
+    "quote": "A court order \"restrained several firms from selling Singer machines while the Howe suit was pending.\"",
+    "locator": "The Combination",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   },
+   {
+    "title": "Number 1 Standard Sewing Machine (From the Exhibition)",
+    "publisher": "Bard Graduate Center",
+    "url": "https://www.bgc.bard.edu/research/articles/183/number-1-standard-sewing-machine",
+    "type": "article",
+    "quote": "Singer settled in 1854, paying Howe a lump sum plus a royalty on each machine sold afterward.",
+    "locator": "Lawsuits",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   }
+  ],
+  "note": "Cooper does not say 1854; BGC does. Judge and court not found."
+ },
+ {
+  "id": "6.7",
+  "beat": 6,
+  "claim": "Edward Clark was the lawyer who co-founded I. M. Singer & Co.; he devised the hire-purchase plan, called the first instalment-payment plan in the United States.",
+  "numbers": [],
+  "status": "supported_thin",
+  "sources": [
+   {
+    "title": "How Singer Won the Sewing Machine War",
+    "publisher": "Smithsonian Magazine",
+    "url": "https://www.smithsonianmag.com/smithsonian-institution/how-singer-won-sewing-machine-war-180955919/",
+    "type": "article",
+    "quote": "Clark co-founded I.M. Singer & Co., created early advertising, devised the 'hire-purchase plan', 'the first installment-payment plan in the United States'; formed Singer Manufacturing Company in 1863.",
+    "locator": "Clark para",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   },
+   {
+    "title": "The Invention of the Sewing Machine (G. R. Cooper, Smithsonian Bulletin 254, 1968)",
+    "publisher": "Smithsonian Institution via Project Gutenberg #32677",
+    "url": "https://gutenberg.org/ebooks/32677.html.images",
+    "type": "book",
+    "quote": "Covers the industry's commercial growth including installment buying and showroom marketing (Summary).",
+    "locator": "Description of book",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   }
+  ],
+  "note": "Cooper only generally supports instalment buying. Optional line."
+ },
+ {
+  "id": "7.1",
+  "beat": 7,
+  "claim": "In 1856 the four main patent holders (Howe, Wheeler & Wilson, I. M. Singer & Co., Grover & Baker) formed the Sewing Machine Combination and shared their patents.",
+  "numbers": [],
+  "status": "supported",
+  "sources": [
+   {
+    "title": "The Invention of the Sewing Machine (G. R. Cooper, Smithsonian Bulletin 254, 1968)",
+    "publisher": "Smithsonian Institution via Project Gutenberg #32677",
+    "url": "https://gutenberg.org/ebooks/32677.html.images",
+    "type": "book",
+    "quote": "The four member parties were Howe, Wheeler & Wilson, I. M. Singer & Co., and Grover & Baker; formed in 1856.",
+    "locator": "The Combination",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   },
+   {
+    "title": "Number 1 Standard Sewing Machine (From the Exhibition)",
+    "publisher": "Bard Graduate Center",
+    "url": "https://www.bgc.bard.edu/research/articles/183/number-1-standard-sewing-machine",
+    "type": "article",
+    "quote": "Four major patent holders formed the 'Sewing Machine Combination' in 1856; members could use one another's patents.",
+    "locator": "1856 pool",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   },
+   {
+    "title": "How Singer Won the Sewing Machine War",
+    "publisher": "Smithsonian Magazine",
+    "url": "https://www.smithsonianmag.com/smithsonian-institution/how-singer-won-sewing-machine-war-180955919/",
+    "type": "article",
+    "quote": "The first 'patent pool' merged patents into the Combination; the four stakeholders were Howe, Singer, Grover and Baker, and Wheeler and Wilson.",
+    "locator": "Combination para",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   }
+  ]
+ },
+ {
+  "id": "7.2",
+  "beat": 7,
+  "claim": "Orlando B. Potter, a lawyer and president of Grover and Baker, proposed the Combination after costly lawsuits.",
+  "numbers": [],
+  "status": "supported",
+  "sources": [
+   {
+    "title": "The Invention of the Sewing Machine (G. R. Cooper, Smithsonian Bulletin 254, 1968)",
+    "publisher": "Smithsonian Institution via Project Gutenberg #32677",
+    "url": "https://gutenberg.org/ebooks/32677.html.images",
+    "type": "book",
+    "quote": "Orlando B. Potter, \"president of the Grover and Baker company, advanced in 1856 the idea of a 'Combination'.\"",
+    "locator": "The Combination",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   },
+   {
+    "title": "How Singer Won the Sewing Machine War",
+    "publisher": "Smithsonian Magazine",
+    "url": "https://www.smithsonianmag.com/smithsonian-institution/how-singer-won-sewing-machine-war-180955919/",
+    "type": "article",
+    "quote": "\"a lawyer and the president of rival manufacturer Grover and Baker Sewing Machine Company\"; proposed merging under a single reduced licensing fee.",
+    "locator": "Potter para",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   }
+  ]
+ },
+ {
+  "id": "7.3",
+  "beat": 7,
+  "claim": "The Combination is described as the first patent pool.",
+  "numbers": [],
+  "status": "supported",
+  "sources": [
+   {
+    "title": "How Singer Won the Sewing Machine War",
+    "publisher": "Smithsonian Magazine",
+    "url": "https://www.smithsonianmag.com/smithsonian-institution/how-singer-won-sewing-machine-war-180955919/",
+    "type": "article",
+    "quote": "It was the first 'patent pool'.",
+    "locator": "Combination para",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   },
+   {
+    "title": "Number 1 Standard Sewing Machine (From the Exhibition)",
+    "publisher": "Bard Graduate Center",
+    "url": "https://www.bgc.bard.edu/research/articles/183/number-1-standard-sewing-machine",
+    "type": "article",
+    "quote": "The article calls it the first patent pool of its kind.",
+    "locator": "1856 pool",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   }
+  ],
+  "note": "'First' is a museum characterisation, say 'often called the first'."
+ },
+ {
+  "id": "7.4",
+  "beat": 7,
+  "claim": "Members paid a license fee per machine and the fee fell over time.",
+  "numbers": [],
+  "status": "conflict",
+  "sources": [
+   {
+    "title": "The Invention of the Sewing Machine (G. R. Cooper, Smithsonian Bulletin 254, 1968)",
+    "publisher": "Smithsonian Institution via Project Gutenberg #32677",
+    "url": "https://gutenberg.org/ebooks/32677.html.images",
+    "type": "book",
+    "quote": "Fee was $15 per machine; in 1860 reduced from $15 to $7; Howe's special royalty fell to $1.",
+    "locator": "The Combination",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   },
+   {
+    "title": "How Singer Won the Sewing Machine War",
+    "publisher": "Smithsonian Magazine",
+    "url": "https://www.smithsonianmag.com/smithsonian-institution/how-singer-won-sewing-machine-war-180955919/",
+    "type": "article",
+    "quote": "Fee fell from $25 per machine (almost half the price) to $5 about a decade after the pool took effect.",
+    "locator": "Licensing para",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   },
+   {
+    "title": "Number 1 Standard Sewing Machine (From the Exhibition)",
+    "publisher": "Bard Graduate Center",
+    "url": "https://www.bgc.bard.edu/research/articles/183/number-1-standard-sewing-machine",
+    "type": "article",
+    "quote": "Howe received $5 per machine in the US and $1 abroad.",
+    "locator": "1856 pool",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   }
+  ],
+  "note": "Three sources, three sets of numbers. Say 'a fee on every machine, which fell over time' with no figure."
+ },
+ {
+  "id": "7.5",
+  "beat": 7,
+  "claim": "Howe's patent expired in 1867 and the Combination ended when the Bachelder patent expired in 1877; open competition and a small price fall followed.",
+  "numbers": [],
+  "status": "conflict",
+  "sources": [
+   {
+    "title": "The Invention of the Sewing Machine (G. R. Cooper, Smithsonian Bulletin 254, 1968)",
+    "publisher": "Smithsonian Institution via Project Gutenberg #32677",
+    "url": "https://gutenberg.org/ebooks/32677.html.images",
+    "type": "book",
+    "quote": "\"Howe remained a member until his patent ran out in 1867.\" Combination until 1877 when the Bachelder patent finally expired; open competition and a slight price fall followed.",
+    "locator": "The Combination",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   },
+   {
+    "title": "Number 1 Standard Sewing Machine (From the Exhibition)",
+    "publisher": "Bard Graduate Center",
+    "url": "https://www.bgc.bard.edu/research/articles/183/number-1-standard-sewing-machine",
+    "type": "article",
+    "quote": "Members could use one another's patents until Howe's license expired in 1877.",
+    "locator": "1856 pool",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   }
+  ],
+  "note": "Cooper 1867/1877; BGC 1877 for Howe. Say 'the Combination lasted into the 1870s'."
+ },
+ {
+  "id": "7.6",
+  "beat": 7,
+  "claim": "Howe earned at least two million dollars in license fees between 1856 and 1867.",
+  "numbers": [
+   "$2,000,000"
+  ],
+  "status": "single_source",
+  "sources": [
+   {
+    "title": "The Invention of the Sewing Machine (G. R. Cooper, Smithsonian Bulletin 254, 1968)",
+    "publisher": "Smithsonian Institution via Project Gutenberg #32677",
+    "url": "https://gutenberg.org/ebooks/32677.html.images",
+    "type": "book",
+    "quote": "Text estimates he received \"at least $2,000,000\" in license fees, 1856 to 1867.",
+    "locator": "The Combination",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   }
+  ],
+  "note": "Cooper only. Linda Hall says only 'very wealthy'."
+ },
+ {
+  "id": "7.7",
+  "beat": 7,
+  "claim": "Wheeler & Wilson was the largest sewing-machine maker of the 1850s and 1860s; Allen Wilson conceived his machine in 1847 in Adrian, Michigan, and partnered with Nathaniel Wheeler in 1851.",
+  "numbers": [],
+  "status": "supported",
+  "sources": [
+   {
+    "title": "The Invention of the Sewing Machine (G. R. Cooper, Smithsonian Bulletin 254, 1968)",
+    "publisher": "Smithsonian Institution via Project Gutenberg #32677",
+    "url": "https://gutenberg.org/ebooks/32677.html.images",
+    "type": "book",
+    "quote": "Wheeler & Wilson (Watertown, Connecticut) was the largest sewing-machine maker of the 1850s and 1860s; Wilson conceived his idea in 1847 in Adrian, Michigan.",
+    "locator": "Figs 128-129, 136",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   },
+   {
+    "title": "Wilson with a Wonderlust",
+    "publisher": "International Sewing Machine Collectors' Society",
+    "url": "https://ismacs.net/wheelerandwilson/wilson_with_a_wonderlust.html",
+    "type": "article",
+    "quote": "Wilson built his first machine by 1848; partnered with Nathaniel Wheeler in early 1851; about 300 machines built and sold within a year of the patent.",
+    "locator": "Wilson article",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   }
+  ],
+  "note": "Wilson's birth/death years not found. Role line uses company and inventions only."
+ },
+ {
+  "id": "7.8",
+  "beat": 7,
+  "claim": "The pooled patents included Howe's grooved eye-pointed needle and Wilson's four-motion feed; the pool's list in Cooper does not name the rotary hook.",
+  "numbers": [],
+  "status": "single_source",
+  "sources": [
+   {
+    "title": "The Invention of the Sewing Machine (G. R. Cooper, Smithsonian Bulletin 254, 1968)",
+    "publisher": "Smithsonian Institution via Project Gutenberg #32677",
+    "url": "https://gutenberg.org/ebooks/32677.html.images",
+    "type": "book",
+    "quote": "Pooled groups: Howe's grooved, eye-pointed needle; A. B. Wilson's four-motion feed; five Bachelder, Morey and Johnson, and Singer patents.",
+    "locator": "The Combination",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   }
+  ],
+  "note": "Interesting but not a story beat unless a second source confirms the hook was not in the pool. Probably cut."
+ },
+ {
+  "id": "8.1",
+  "beat": 8,
+  "claim": "The rotary hook idea survives in modern industrial machines: Singer Company's own 1970s and 1980s patents describe rotating loop takers that pass the needle loop around the bobbin case.",
+  "numbers": [],
+  "status": "supported",
+  "sources": [
+   {
+    "title": "US 3,693,565 Lockstitch loop takers for sewing machines (Singer Co, 1972)",
+    "publisher": "USPTO via Google Patents (expired)",
+    "url": "https://patents.google.com/patent/US3693565",
+    "type": "patent",
+    "quote": "Singer Co patent, 1972: loop taker passes needle thread loop completely about the bobbin case.",
+    "locator": "Description",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   },
+   {
+    "title": "US 4,292,906 Rotatable loop taker and bobbin case assembly (Singer Co, 1981)",
+    "publisher": "USPTO via Google Patents (expired)",
+    "url": "https://patents.google.com/patent/US4292906",
+    "type": "patent",
+    "quote": "Singer Co patent, 1981: rotatable loop taker and bobbin case assembly.",
+    "locator": "Header",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   }
+  ],
+  "note": "Says nothing about when Singer adopted the hook. Not found."
+ }
+]
