@@ -1,0 +1,4228 @@
+{
+ "source_words": "audio/words.json",
+ "fps": 30,
+ "total_s": 510.64,
+ "scenes": [
+  {
+   "id": "S00a",
+   "beat": 1,
+   "anchor": "the lip on a train wheel",
+   "tool": "motion-canvas",
+   "visual": "Slate. A chalk side view of one steel wheel on a rail draws in, flange lip on the inner edge, `emphasis` weight on the lip only. On 'not what keeps it' a hairline chalk cross strikes through the lip's outline (no colour). Through the 1 s beat after the first line the frame holds: only the lip breathes (tiny scale pulse), nothing else moves.",
+   "changes": [
+    "wheel and rail draw on 'the lip'",
+    "lip goes emphasis on 'train wheel'",
+    "cross strikes the lip on 'not what keeps it'",
+    "lip breathes through the beat after 'track'"
+   ],
+   "text": [],
+   "facts": [
+    "2.4"
+   ],
+   "hook": true,
+   "clock_start": 0.0,
+   "clock_end": 0.0,
+   "static_s": 1.6,
+   "start": 0.0,
+   "end": 4.35,
+   "duration": 4.35,
+   "cues": [
+    0.3,
+    0.78,
+    1.9,
+    3.48
+   ],
+   "words": "the lip on a train wheel is not what keeps it on the track",
+   "change_every_s": 1.1,
+   "chapter": "cold open",
+   "tags": []
+  },
+  {
+   "id": "S00b",
+   "beat": 1,
+   "anchor": "not on most bends",
+   "tool": "motion-canvas",
+   "visual": "Plan view of a gentle curved rail drawn in `grid`; the wheel glyph sits on it, the lip drawn as a thin chalk line. On 'only the backup' the word BACKUP types on beside the lip in 34 px mono and the lip drops to `structure` weight.",
+   "changes": [
+    "curve draws on 'most bends'",
+    "BACKUP on 'only the backup'"
+   ],
+   "text": [
+    "BACKUP"
+   ],
+   "facts": [
+    "2.4"
+   ],
+   "clock_start": 0.0,
+   "clock_end": 0.0,
+   "static_s": 2.0,
+   "start": 4.35,
+   "end": 8.71,
+   "duration": 4.36,
+   "cues": [
+    0.43,
+    2.41
+   ],
+   "words": "not on most bends there the lip is only the backup",
+   "change_every_s": 2.2,
+   "chapter": "cold open",
+   "tags": []
+  },
+  {
+   "id": "S00c",
+   "beat": 1,
+   "anchor": "something quieter does the work",
+   "tool": "blender",
+   "visual": "HERO H1 curve plan, window 0 to 2.5 s: high camera, chalk wheelset on a grid rail, muted dashed ghost on the track centreline; the wheelset begins to drift from the ghost as the rail curves. Tag SHIFT SHOWN 50x at 34 px. Fallback: 2D shot 5 plan view.",
+   "changes": [
+    "tag on 'something quieter'",
+    "ghost appears on 'does the work'"
+   ],
+   "text": [
+    "SHIFT SHOWN 50x"
+   ],
+   "facts": [
+    "2.2"
+   ],
+   "clip": "H1",
+   "window": [
+    0,
+    2.5
+   ],
+   "clock_start": 0.0,
+   "clock_end": 0.0,
+   "static_s": 2.2,
+   "start": 8.71,
+   "end": 11.85,
+   "duration": 3.14,
+   "cues": [
+    0.3,
+    0.97
+   ],
+   "words": "something quieter does the work",
+   "change_every_s": 1.6,
+   "chapter": "cold open",
+   "tags": []
+  },
+  {
+   "id": "S00d",
+   "beat": 1,
+   "anchor": "in our sums",
+   "tool": "motion-canvas",
+   "visual": "Two nested chalk circles (one wheel radius, one barely larger), the gap between them a chalk bracket, no arrows. Label 'UNDER 1 MM' at 52 px mono, qualifier 'IN OUR SUMS' at 34 px always beside it.",
+   "changes": [
+    "circles draw on 'in our sums'",
+    "bracket on 'a difference of under a millimeter'",
+    "label on 'between the two wheels'"
+   ],
+   "text": [
+    "UNDER 1 MM",
+    "IN OUR SUMS"
+   ],
+   "facts": [
+    "ws",
+    "2.3"
+   ],
+   "clock_start": 0.0,
+   "clock_end": 0.0,
+   "static_s": 2.4,
+   "start": 11.85,
+   "end": 17.27,
+   "duration": 5.42,
+   "cues": [
+    0.3,
+    1.37,
+    3.03
+   ],
+   "words": "in our sums a difference of under a millimeter between the two wheels",
+   "change_every_s": 1.8,
+   "chapter": "cold open",
+   "tags": []
+  },
+  {
+   "id": "S00e",
+   "beat": 1,
+   "anchor": "no sensor no motor",
+   "tool": "motion-canvas",
+   "visual": "Two small chalk glyphs, a sensor eye and a motor drum, drawn one at a time, each struck through with a chalk hairline on its word. Nothing else on the slate.",
+   "changes": [
+    "sensor glyph + strike on 'no sensor'",
+    "motor glyph + strike on 'no motor'"
+   ],
+   "text": [
+    "NO SENSOR",
+    "NO MOTOR"
+   ],
+   "facts": [
+    "2.2"
+   ],
+   "clock_start": 0.0,
+   "clock_end": 0.0,
+   "static_s": 1.6,
+   "start": 17.27,
+   "end": 20.29,
+   "duration": 3.02,
+   "cues": [
+    0.3,
+    1.41
+   ],
+   "words": "no sensor no motor",
+   "change_every_s": 1.5,
+   "chapter": "cold open",
+   "tags": []
+  },
+  {
+   "id": "S00f",
+   "beat": 1,
+   "anchor": "and that quiet fix has a catch",
+   "tool": "motion-canvas",
+   "visual": "The wheelset glyph from S00c, drawn small, with a `muted` dashed straight line behind it; a chalk hook shape draws on the line, labelled 'THE CATCH' on the word 'catch'.",
+   "changes": [
+    "glyph draws on 'quiet fix'",
+    "hook draws on 'a catch'"
+   ],
+   "text": [
+    "THE CATCH"
+   ],
+   "facts": [
+    "none"
+   ],
+   "clock_start": 0.0,
+   "clock_end": 0.0,
+   "static_s": 1.7,
+   "start": 20.29,
+   "end": 23.53,
+   "duration": 3.24,
+   "cues": [
+    0.37,
+    1.59
+   ],
+   "words": "and that quiet fix has a catch",
+   "change_every_s": 1.6,
+   "chapter": "cold open",
+   "tags": []
+  },
+  {
+   "id": "S00g",
+   "beat": 1,
+   "anchor": "past a certain speed",
+   "tool": "motion-canvas",
+   "visual": "Word swap card: 'THE FIX' in chalk sits left; a short speed ruler in `grid` fills under it. On 'becomes the problem' 'THE FIX' is replaced by 'THE PROBLEM' in the same slot (a cut, no colour).",
+   "changes": [
+    "ruler fills on 'certain speed'",
+    "swap on 'becomes the problem'"
+   ],
+   "text": [
+    "THE FIX",
+    "THE PROBLEM"
+   ],
+   "facts": [
+    "3.4"
+   ],
+   "clock_start": 0.0,
+   "clock_end": 0.0,
+   "static_s": 1.7,
+   "start": 23.53,
+   "end": 27.31,
+   "duration": 3.78,
+   "cues": [
+    0.43,
+    2.05
+   ],
+   "words": "past a certain speed the fix becomes the problem",
+   "change_every_s": 1.9,
+   "chapter": "cold open",
+   "tags": []
+  },
+  {
+   "id": "S00h",
+   "beat": 1,
+   "anchor": "so today the wheel's patch notes",
+   "tool": "motion-canvas",
+   "visual": "The six version tags draw down the left as a chalk stack, one per beat of 'six versions': v0 CYLINDER to v5 PROFILE (a preview of the progress bar; this is the only time all six show before the close). On 'six versions' a hairline brackets the stack with the number 6.",
+   "changes": [
+    "title 'PATCH NOTES' types on 'patch notes'",
+    "tags stack in on 'six versions'",
+    "bracket + 6 on 'versions'"
+   ],
+   "text": [
+    "PATCH NOTES",
+    "6 VERSIONS"
+   ],
+   "facts": [
+    "none"
+   ],
+   "clock_start": 0.0,
+   "clock_end": 0.0,
+   "static_s": 1.8,
+   "start": 27.31,
+   "end": 32.11,
+   "duration": 4.8,
+   "cues": [
+    1.59,
+    2.43,
+    3.01
+   ],
+   "words": "so today the wheel's patch notes six versions",
+   "change_every_s": 1.6,
+   "chapter": "cold open",
+   "tags": []
+  },
+  {
+   "id": "S00i",
+   "beat": 1,
+   "anchor": "and every fix is the next version's bug",
+   "tool": "motion-canvas",
+   "visual": "Two rows: 'v1  FIX: LIP' and below it 'v2  BUG: ...' typed as 'THE FIX IS THE NEXT BUG' (kept to 7 words). A chalk hairline joins the fix row to the bug row (no arrowhead). Then the frame eases to clean slate for the soft landing into the intro sting (music eases out).",
+   "changes": [
+    "fix row on 'every fix'",
+    "bug row on 'next version's bug'",
+    "frame eases to slate on 'bug'"
+   ],
+   "text": [
+    "FIX",
+    "NEXT VERSION'S BUG"
+   ],
+   "facts": [
+    "none"
+   ],
+   "clock_start": 0.0,
+   "clock_end": 0.0,
+   "static_s": 1.8,
+   "start": 32.11,
+   "end": 36.31,
+   "duration": 4.2,
+   "cues": [
+    0.3,
+    1.53,
+    2.45
+   ],
+   "words": "and every fix is the next version's bug",
+   "change_every_s": 1.4,
+   "chapter": "cold open",
+   "tags": []
+  },
+  {
+   "id": "S01",
+   "beat": 2,
+   "anchor": "version zero is the wheel",
+   "tool": "motion-canvas",
+   "visual": "CHANGELOG CARD v0. Title 'v0  CYLINDER' (Archivo SemiCondensed 88 px). Rows type on: 'FIXED  nothing', 'KNOWN ISSUES  no steering, slips'. Holds 2.7 s then shrinks to the corner tag.",
+   "changes": [
+    "title on 'version zero'",
+    "FIXED row on 'the wheel'",
+    "KNOWN ISSUES row on 'you'd draw first'"
+   ],
+   "text": [
+    "v0  CYLINDER",
+    "FIXED  nothing",
+    "KNOWN ISSUES  no steering, slips"
+   ],
+   "facts": [
+    "none"
+   ],
+   "card": true,
+   "clock_start": 0.0,
+   "clock_end": 0.0,
+   "static_s": 1.3,
+   "start": 36.31,
+   "end": 38.91,
+   "duration": 2.6,
+   "cues": [
+    0.3,
+    0.85,
+    1.26
+   ],
+   "words": "version zero is the wheel you'd draw first",
+   "change_every_s": 0.9,
+   "chapter": "v0 cylinder",
+   "tags": [
+    "v0  CYLINDER"
+   ]
+  },
+  {
+   "id": "S02",
+   "beat": 2,
+   "anchor": "a plain drum no lip",
+   "tool": "motion-canvas",
+   "visual": "Two plain chalk drums on one axle, side view, no flange; the corner tag v0 CYLINDER now shows. A muted caption 'NO LIP' with a hairline to the empty edge.",
+   "changes": [
+    "drums draw on 'a plain drum'",
+    "caption on 'no lip'"
+   ],
+   "text": [
+    "NO LIP"
+   ],
+   "facts": [
+    "none"
+   ],
+   "clock_start": 0.0,
+   "clock_end": 0.0,
+   "static_s": 1.5,
+   "start": 38.91,
+   "end": 41.77,
+   "duration": 2.86,
+   "cues": [
+    0.3,
+    1.37
+   ],
+   "words": "a plain drum no lip",
+   "change_every_s": 1.4,
+   "chapter": "v0 cylinder",
+   "tags": [
+    "v0  CYLINDER"
+   ]
+  },
+  {
+   "id": "S03",
+   "beat": 2,
+   "anchor": "both wheels are fixed to one axle",
+   "tool": "motion-canvas",
+   "visual": "Front-on view of the two drums on a solid chalk axle; a small turn-marker (a notch on each rim) rotates identically on both. Label 'ONE AXLE, ONE TURN RATE'.",
+   "changes": [
+    "axle draws on 'one axle'",
+    "notches rotate together on 'turn at the same rate'"
+   ],
+   "text": [
+    "ONE AXLE, ONE TURN RATE"
+   ],
+   "facts": [
+    "2.1"
+   ],
+   "clock_start": 0.0,
+   "clock_end": 0.0,
+   "static_s": 2.2,
+   "start": 41.77,
+   "end": 46.95,
+   "duration": 5.18,
+   "cues": [
+    1.23,
+    2.99
+   ],
+   "words": "both wheels are fixed to one axle so they always turn at the same rate",
+   "change_every_s": 2.6,
+   "chapter": "v0 cylinder",
+   "tags": [
+    "v0  CYLINDER"
+   ]
+  },
+  {
+   "id": "S04",
+   "beat": 2,
+   "anchor": "but on a curve the outer rail",
+   "tool": "motion-canvas",
+   "visual": "Plan view of a curved pair of rails (v0 rule: rails of different length), the outer rail drawn long, the inner short, each with a chalk length bracket. Locator inset: wheelset thumbnail.",
+   "changes": [
+    "rails draw on 'on a curve'",
+    "outer bracket on 'the outer rail is longer'",
+    "inner bracket on 'the inner one'"
+   ],
+   "text": [
+    "OUTER: LONGER",
+    "INNER: SHORTER"
+   ],
+   "facts": [
+    "2.1"
+   ],
+   "clock_start": 0.0,
+   "clock_end": 0.0,
+   "static_s": 1.7,
+   "start": 46.95,
+   "end": 51.55,
+   "duration": 4.6,
+   "cues": [
+    0.3,
+    1.25,
+    2.89
+   ],
+   "words": "but on a curve the outer rail is longer than the inner one",
+   "change_every_s": 1.5,
+   "chapter": "v0 cylinder",
+   "tags": [
+    "v0  CYLINDER"
+   ]
+  },
+  {
+   "id": "S05",
+   "beat": 2,
+   "anchor": "same turn rate different distances",
+   "tool": "motion-canvas",
+   "visual": "Both drums roll along the two rails of different length, equal turns counted by two chalk tally ticks; the outer drum's tally trails the track length, 'DIFFERENT DISTANCES' types on.",
+   "changes": [
+    "tally ticks on 'same turn rate'",
+    "distances label on 'different distances'"
+   ],
+   "text": [
+    "DIFFERENT DISTANCES"
+   ],
+   "facts": [
+    "2.1"
+   ],
+   "clock_start": 0.0,
+   "clock_end": 0.0,
+   "static_s": 1.0,
+   "start": 51.55,
+   "end": 53.55,
+   "duration": 2.0,
+   "cues": [
+    0.3,
+    1.27
+   ],
+   "words": "same turn rate different distances",
+   "change_every_s": 1.0,
+   "chapter": "v0 cylinder",
+   "tags": [
+    "v0  CYLINDER"
+   ]
+  },
+  {
+   "id": "S06",
+   "beat": 2,
+   "anchor": "with equal-size wheels",
+   "tool": "motion-canvas",
+   "visual": "The inner drum's tread gets short `muted` hatch marks sliding against the rail (slip). Label 'ONE MUST SLIP' at 34 px. No colour.",
+   "changes": [
+    "hatch marks on 'one of them'",
+    "label on 'has to slip'"
+   ],
+   "text": [
+    "ONE MUST SLIP"
+   ],
+   "facts": [
+    "2.1"
+   ],
+   "clock_start": 0.0,
+   "clock_end": 0.0,
+   "static_s": 2.2,
+   "start": 53.55,
+   "end": 57.91,
+   "duration": 4.36,
+   "cues": [
+    2.21,
+    2.69
+   ],
+   "words": "with equal size wheels one of them has to slip",
+   "change_every_s": 2.2,
+   "chapter": "v0 cylinder",
+   "tags": [
+    "v0  CYLINDER"
+   ]
+  },
+  {
+   "id": "S07",
+   "beat": 2,
+   "anchor": "and a plain drum gives no steering",
+   "tool": "motion-canvas",
+   "visual": "Front-on drums on a straight pair of rails, a `muted` dashed centreline. On 'if it drifts' the wheelset slides off the centreline to one side; 'NO STEERING' types on.",
+   "changes": [
+    "'NO STEERING' on 'no steering at all'"
+   ],
+   "text": [
+    "NO STEERING"
+   ],
+   "facts": [
+    "2.6"
+   ],
+   "clock_start": 0.0,
+   "clock_end": 0.0,
+   "static_s": 1.7,
+   "start": 57.91,
+   "end": 61.07,
+   "duration": 3.16,
+   "cues": [
+    1.49
+   ],
+   "words": "and a plain drum gives no steering at all",
+   "change_every_s": 3.2,
+   "chapter": "v0 cylinder",
+   "tags": [
+    "v0  CYLINDER"
+   ]
+  },
+  {
+   "id": "S08",
+   "beat": 2,
+   "anchor": "if it drifts to one side",
+   "tool": "motion-canvas",
+   "visual": "The drifted wheelset stays off the centreline; a `muted` dashed outline of the centred position and a bracket for the gap; the wheelset does not move back (held still, label 'NOTHING PULLS IT BACK').",
+   "changes": [
+    "wheelset drifts on 'drifts to one side'",
+    "label on 'nothing pulls it back'"
+   ],
+   "text": [
+    "NOTHING PULLS IT BACK"
+   ],
+   "facts": [
+    "2.6"
+   ],
+   "clock_start": 0.0,
+   "clock_end": 0.0,
+   "static_s": 2.4,
+   "start": 61.07,
+   "end": 65.35,
+   "duration": 4.28,
+   "cues": [
+    0.41,
+    1.89
+   ],
+   "words": "if it drifts to one side nothing pulls it back",
+   "change_every_s": 2.1,
+   "chapter": "v0 cylinder",
+   "tags": [
+    "v0  CYLINDER"
+   ]
+  },
+  {
+   "id": "S09",
+   "beat": 2,
+   "anchor": "known issues it slips",
+   "tool": "motion-canvas",
+   "visual": "Two stamped rows beneath the v0 tag, one at a time: 'SLIPS' then 'CAN'T STEER'. Each stamps with a chalk box that settles on the beat.",
+   "changes": [
+    "SLIPS stamp on 'it slips'",
+    "CAN'T STEER stamp on 'can't steer'"
+   ],
+   "text": [
+    "SLIPS",
+    "CAN'T STEER"
+   ],
+   "facts": [
+    "2.1",
+    "2.6"
+   ],
+   "clock_start": 0.0,
+   "clock_end": 0.0,
+   "static_s": 2.1,
+   "start": 65.35,
+   "end": 69.37,
+   "duration": 4.02,
+   "cues": [
+    0.87,
+    1.93
+   ],
+   "words": "known issues it slips and it can't steer",
+   "change_every_s": 2.0,
+   "chapter": "v0 cylinder",
+   "tags": [
+    "v0  CYLINDER"
+   ]
+  },
+  {
+   "id": "S10",
+   "beat": 3,
+   "anchor": "version one adds a lip on the inner edge",
+   "tool": "motion-canvas",
+   "visual": "CHANGELOG CARD v1. Title 'v1  FLANGE'. Rows: 'FIXED  stays on the rail', 'KNOWN ISSUES  works by touching'. The previous known issue ('slips, can't steer') shows above the new FIXED row, struck through with a chalk hairline.",
+   "changes": [
+    "title on 'version one'",
+    "FIXED row on 'adds a lip'",
+    "KNOWN ISSUES on 'each wheel'"
+   ],
+   "text": [
+    "v1  FLANGE",
+    "FIXED  stays on the rail",
+    "KNOWN ISSUES  works by touching"
+   ],
+   "facts": [
+    "1.2"
+   ],
+   "card": true,
+   "clock_start": 1.0,
+   "clock_end": 1.0,
+   "static_s": 1.8,
+   "start": 69.37,
+   "end": 72.75,
+   "duration": 3.38,
+   "cues": [
+    0.3,
+    0.43,
+    2.23
+   ],
+   "words": "version one adds a lip on the inner edge of each wheel",
+   "change_every_s": 1.1,
+   "chapter": "v1 flange",
+   "tags": [
+    "v1  FLANGE",
+    "v0  CYLINDER"
+   ]
+  },
+  {
+   "id": "S11",
+   "beat": 3,
+   "anchor": "the flange it's there to stop",
+   "tool": "motion-canvas",
+   "visual": "Front-on wheel profile on a rail; the flange (the lip on the inner edge) in `emphasis` weight, labelled 'FLANGE'. On 'running off the edge' a muted dashed ghost wheel sits one flange-width past the rail edge, stopped by the lip.",
+   "changes": [
+    "flange label on 'the flange'",
+    "ghost wheel on 'running off the edge'"
+   ],
+   "text": [
+    "FLANGE"
+   ],
+   "facts": [
+    "1.2"
+   ],
+   "clock_start": 1.0,
+   "clock_end": 1.0,
+   "static_s": 2.8,
+   "start": 72.75,
+   "end": 77.41,
+   "duration": 4.66,
+   "cues": [
+    0.3,
+    3.07
+   ],
+   "words": "the flange it's there to stop the wheel running off the edge",
+   "change_every_s": 2.3,
+   "chapter": "v1 flange",
+   "tags": [
+    "v1  FLANGE",
+    "v0  CYLINDER"
+   ]
+  },
+  {
+   "id": "S12",
+   "beat": 3,
+   "anchor": "remember that job",
+   "tool": "motion-canvas",
+   "visual": "A chalk sticky-note tag 'JOB: STOP THE EDGE' pins to the flange, kept small in the corner of the frame so it can be recalled at the v2 handover.",
+   "changes": [
+    "tag on 'remember'",
+    "tag pins on 'that job'"
+   ],
+   "text": [
+    "JOB: STOP THE EDGE"
+   ],
+   "facts": [
+    "1.2",
+    "2.4"
+   ],
+   "clock_start": 1.0,
+   "clock_end": 1.0,
+   "static_s": 1.7,
+   "start": 77.41,
+   "end": 79.47,
+   "duration": 2.06,
+   "cues": [
+    0.3,
+    0.35
+   ],
+   "words": "remember that job",
+   "change_every_s": 1.0,
+   "chapter": "v1 flange",
+   "tags": [
+    "v1  FLANGE",
+    "v0  CYLINDER"
+   ]
+  },
+  {
+   "id": "S13",
+   "beat": 3,
+   "anchor": "but on a tight curve the flange",
+   "tool": "motion-canvas",
+   "visual": "Plan view, tight curve rail in `grid`; wheelset glyph with the outer flange pressed to the rail (a short chalk contact line). Label 'THE FLANGE TAKES THE LOAD'.",
+   "changes": [
+    "tight curve draws on 'a tight curve'",
+    "contact line on 'has to take'",
+    "label on 'the load'"
+   ],
+   "text": [
+    "THE FLANGE TAKES THE LOAD"
+   ],
+   "facts": [
+    "2.4"
+   ],
+   "clock_start": 1.0,
+   "clock_end": 1.0,
+   "static_s": 1.7,
+   "start": 79.47,
+   "end": 83.59,
+   "duration": 4.12,
+   "cues": [
+    0.37,
+    2.07,
+    2.71
+   ],
+   "words": "but on a tight curve the flange has to take the load",
+   "change_every_s": 1.4,
+   "chapter": "v1 flange",
+   "tags": [
+    "v1  FLANGE",
+    "v0  CYLINDER"
+   ]
+  },
+  {
+   "id": "S14",
+   "beat": 3,
+   "anchor": "and a flange rubbing on a rail",
+   "tool": "blender",
+   "visual": "HERO H3 contact patch, window 0 to 2.5 s, then the last frame holds: one wheel on a rail, low close camera; the flange rubs the rail head. Overlay (the only orange in the video): a small `heat` glow at the contact and one short `heat` arrow (the only arrowhead in the video), three chalk dashes radiating for squeal (no arrowheads). Labels 'HEAT' and 'NOISE' at 34 px. Fallback: 2D shot 2.",
+   "changes": [
+    "glow and the one heat arrow on 'turns a lot of energy into heat'",
+    "squeal dashes on 'noise'",
+    "label HEAT on 'heat'"
+   ],
+   "text": [
+    "HEAT",
+    "NOISE"
+   ],
+   "facts": [
+    "2.5"
+   ],
+   "clip": "H3",
+   "window": [
+    0,
+    2.5
+   ],
+   "clock_start": 1.0,
+   "clock_end": 1.0,
+   "static_s": 2.1,
+   "start": 83.59,
+   "end": 89.77,
+   "duration": 6.18,
+   "cues": [
+    2.07,
+    4.61,
+    3.93
+   ],
+   "words": "and a flange rubbing on a rail turns a lot of energy into heat and noise",
+   "change_every_s": 2.1,
+   "chapter": "v1 flange",
+   "tags": [
+    "v1  FLANGE",
+    "v0  CYLINDER"
+   ]
+  },
+  {
+   "id": "S15",
+   "beat": 3,
+   "anchor": "so version one works",
+   "tool": "motion-canvas",
+   "visual": "The glow and the arrow fade out and the frame returns to chalk and muted only (heat exits when v2 starts). A bracket 'WORKS' and a second bracket 'BY TOUCHING' compose into one line 'WORKS BY TOUCHING'.",
+   "changes": [
+    "'WORKS' on 'works'",
+    "'BY TOUCHING' on 'only by touching'"
+   ],
+   "text": [
+    "WORKS BY TOUCHING"
+   ],
+   "facts": [
+    "2.5"
+   ],
+   "clock_start": 1.0,
+   "clock_end": 1.0,
+   "static_s": 2.3,
+   "start": 89.77,
+   "end": 93.89,
+   "duration": 4.12,
+   "cues": [
+    0.87,
+    1.81
+   ],
+   "words": "so version one works but only by touching",
+   "change_every_s": 2.1,
+   "chapter": "v1 flange",
+   "tags": [
+    "v1  FLANGE",
+    "v0  CYLINDER"
+   ]
+  },
+  {
+   "id": "S16",
+   "beat": 4,
+   "anchor": "version two changes the shape",
+   "tool": "motion-canvas",
+   "visual": "CHANGELOG CARD v2. Title 'v2  CONE'. Rows: 'YEAR  by 1821', 'FIXED  self-centring, steering', 'KNOWN ISSUES  weaves'. The v1 known issue 'works by touching' is struck through above.",
+   "changes": [
+    "title on 'version two'",
+    "YEAR row on 'changes'",
+    "FIXED row on 'the shape'",
+    "KNOWN ISSUES on 'of the tread'"
+   ],
+   "text": [
+    "v2  CONE",
+    "YEAR  by 1821",
+    "FIXED  self-centring, steering",
+    "KNOWN ISSUES  weaves"
+   ],
+   "facts": [
+    "1.1"
+   ],
+   "card": true,
+   "clock_start": 2.0,
+   "clock_end": 2.0,
+   "static_s": 1.9,
+   "start": 93.89,
+   "end": 97.71,
+   "duration": 3.82,
+   "cues": [
+    0.3,
+    0.67,
+    1.43,
+    1.93
+   ],
+   "words": "version two changes the shape of the tread",
+   "change_every_s": 1.0,
+   "chapter": "v2 cone",
+   "tags": [
+    "v2  CONE",
+    "v1  FLANGE",
+    "v0  CYLINDER"
+   ]
+  },
+  {
+   "id": "S17",
+   "beat": 4,
+   "anchor": "wider next to the flange",
+   "tool": "motion-canvas",
+   "visual": "Cone cross-section (vocab 2): one wheel profile on a rail, a wedge, wide end by the flange (inside), narrow outside. Labels 'WIDER' and 'NARROWER' outside the shape. Tag NOT TO SCALE at 34 px.",
+   "changes": [
+    "wedge draws on 'wider next to the flange'",
+    "'NARROWER' on 'narrower toward the outside'",
+    "label 'A CONE' on 'a cone'"
+   ],
+   "text": [
+    "WIDER",
+    "NARROWER",
+    "A CONE",
+    "NOT TO SCALE"
+   ],
+   "facts": [
+    "1.1"
+   ],
+   "clock_start": 2.0,
+   "clock_end": 2.0,
+   "static_s": 1.8,
+   "start": 97.71,
+   "end": 102.55,
+   "duration": 4.84,
+   "cues": [
+    0.3,
+    1.65,
+    3.45
+   ],
+   "words": "wider next to the flange narrower toward the outside a cone",
+   "change_every_s": 1.6,
+   "chapter": "v2 cone",
+   "tags": [
+    "v2  CONE",
+    "v1  FLANGE",
+    "v0  CYLINDER"
+   ]
+  },
+  {
+   "id": "S18",
+   "beat": 4,
+   "anchor": "the usual slope is about one in twenty",
+   "tool": "motion-canvas",
+   "visual": "The hairline run/rise bracket on the cone: run 20, rise 1, tag '1 IN 20'. The tag 'NOT TO SCALE' stays; the real slope is barely visible so the bracket carries it.",
+   "changes": [
+    "bracket on 'the usual slope'",
+    "'1 IN 20' on 'one in twenty'"
+   ],
+   "text": [
+    "1 IN 20",
+    "NOT TO SCALE"
+   ],
+   "facts": [
+    "4.2"
+   ],
+   "clock_start": 2.0,
+   "clock_end": 2.0,
+   "static_s": 2.3,
+   "start": 102.55,
+   "end": 106.73,
+   "duration": 4.18,
+   "cues": [
+    0.3,
+    1.83
+   ],
+   "words": "the usual slope is about one in twenty",
+   "change_every_s": 2.1,
+   "chapter": "v2 cone",
+   "tags": [
+    "v2  CONE",
+    "v1  FLANGE",
+    "v0  CYLINDER"
+   ]
+  },
+  {
+   "id": "S19",
+   "beat": 4,
+   "anchor": "by eighteen twenty-one",
+   "tool": "motion-canvas",
+   "visual": "A chalk timeline line draws left to right with a single dot labelled '1821' in 34 px mono and 'BY 1821' beside it. No names.",
+   "changes": [
+    "timeline on 'by'",
+    "dot + year on 'eighteen twenty-one'"
+   ],
+   "text": [
+    "BY 1821"
+   ],
+   "facts": [
+    "6.1"
+   ],
+   "clock_start": 2.0,
+   "clock_end": 2.0,
+   "static_s": 4.5,
+   "start": 106.73,
+   "end": 111.67,
+   "duration": 4.94,
+   "cues": [
+    0.3,
+    0.48
+   ],
+   "words": "by eighteen twenty one the cone was already well established on the early railways",
+   "change_every_s": 2.5,
+   "chapter": "v2 cone",
+   "tags": [
+    "v2  CONE",
+    "v1  FLANGE",
+    "v0  CYLINDER"
+   ]
+  },
+  {
+   "id": "S20",
+   "beat": 4,
+   "anchor": "even the standard history",
+   "tool": "motion-canvas",
+   "visual": "A `muted` hairline left of the 1821 dot fades to nothing with the label 'WHEN IT BEGAN: NOT KNOWN'. The dot stays chalk.",
+   "changes": [
+    "hairline on 'the standard history'",
+    "label on 'can't say when it began'"
+   ],
+   "text": [
+    "WHEN IT BEGAN: NOT KNOWN"
+   ],
+   "facts": [
+    "6.1"
+   ],
+   "clock_start": 2.0,
+   "clock_end": 2.0,
+   "static_s": 2.7,
+   "start": 111.67,
+   "end": 116.41,
+   "duration": 4.74,
+   "cues": [
+    0.93,
+    2.07
+   ],
+   "words": "even the standard history can't say when it began",
+   "change_every_s": 2.4,
+   "chapter": "v2 cone",
+   "tags": [
+    "v2  CONE",
+    "v1  FLANGE",
+    "v0  CYLINDER"
+   ]
+  },
+  {
+   "id": "S21",
+   "beat": 4,
+   "anchor": "now watch what it does in a curve",
+   "tool": "motion-canvas",
+   "visual": "Plan view: a rail curve draws in `grid`, a `muted` dashed track centreline on it, a small chalk wheelset glyph centred at the entrance. Locator inset (240 px wheelset thumbnail, cone in emphasis).",
+   "changes": [
+    "curve draws on 'in a curve'",
+    "centreline on 'what it does'"
+   ],
+   "text": [
+    "IN A CURVE"
+   ],
+   "facts": [
+    "none"
+   ],
+   "clock_start": 2.0,
+   "clock_end": 2.0,
+   "static_s": 2.0,
+   "start": 116.41,
+   "end": 119.69,
+   "duration": 3.28,
+   "cues": [
+    1.29,
+    0.55
+   ],
+   "words": "now watch what it does in a curve",
+   "change_every_s": 1.6,
+   "chapter": "v2 cone",
+   "tags": [
+    "v2  CONE",
+    "v1  FLANGE",
+    "v0  CYLINDER"
+   ]
+  },
+  {
+   "id": "S22",
+   "beat": 4,
+   "anchor": "the train swings toward the outside",
+   "tool": "blender",
+   "visual": "HERO H1 curve plan, window 2.5 to 6 s: the wheelset drifts outward from the muted ghost (50x, tagged SHIFT SHOWN 50x); the two contact dots slide to different rings; the outer wheel's flange clears the rail with a thin gap. Camera push max 8 percent. Fallback: 2D shot 5.",
+   "changes": [
+    "drift starts on 'the train swings'",
+    "ghost label on 'the wheelset drifts with it'"
+   ],
+   "text": [
+    "SHIFT SHOWN 50x"
+   ],
+   "facts": [
+    "2.2"
+   ],
+   "clip": "H1",
+   "window": [
+    2.5,
+    6.0
+   ],
+   "clock_start": 2.0,
+   "clock_end": 2.0,
+   "static_s": 3.0,
+   "start": 119.69,
+   "end": 125.13,
+   "duration": 5.44,
+   "cues": [
+    0.3,
+    3.27
+   ],
+   "words": "the train swings toward the outside of the bend the wheelset drifts with it",
+   "change_every_s": 2.7,
+   "chapter": "v2 cone",
+   "tags": [
+    "v2  CONE",
+    "v1  FLANGE",
+    "v0  CYLINDER"
+   ]
+  },
+  {
+   "id": "S23",
+   "beat": 4,
+   "anchor": "that puts the outer wheel on a wider part",
+   "tool": "motion-canvas",
+   "visual": "Two radii (vocab 3) over the frozen H1 still: contact points as chalk dots with rings, two radius lines from the axle centre in `emphasis` weight, 'R OUTER' (long line, big ring) and 'R INNER' (short line, small ring) outside the shape, the difference a bracket, no arrows. Read by size and weight, never by colour.",
+   "changes": [
+    "outer ring + line on 'the outer wheel on a wider part'",
+    "inner ring + line on 'the inner wheel on a narrower part'",
+    "difference bracket on 'narrower part'"
+   ],
+   "text": [
+    "R OUTER",
+    "R INNER"
+   ],
+   "facts": [
+    "2.2"
+   ],
+   "under": "H1",
+   "clock_start": 2.0,
+   "clock_end": 2.0,
+   "static_s": 3.0,
+   "start": 125.13,
+   "end": 131.65,
+   "duration": 6.52,
+   "cues": [
+    0.65,
+    3.67,
+    4.97
+   ],
+   "words": "that puts the outer wheel on a wider part of its cone and the inner wheel on a narrower part",
+   "change_every_s": 2.2,
+   "chapter": "v2 cone",
+   "tags": [
+    "v2  CONE",
+    "v1  FLANGE",
+    "v0  CYLINDER"
+   ]
+  },
+  {
+   "id": "S24",
+   "beat": 4,
+   "anchor": "the outer wheel covers more ground",
+   "tool": "motion-canvas",
+   "visual": "Rolling-circle diagram (vocab 5): plan of two cones tip-to-tip as two arcs of different radius (outer long arc, inner short arc) in chalk, `muted` dashed full circles at their centres. Labels 'MORE GROUND' (outer), 'LESS' (inner), 'SAME AXLE, SAME TURN RATE' at 34 px.",
+   "changes": [
+    "outer arc on 'covers more ground per turn'",
+    "inner arc on 'the inner covers less'",
+    "label on 'same axle'"
+   ],
+   "text": [
+    "MORE GROUND",
+    "LESS",
+    "SAME AXLE, SAME TURN RATE"
+   ],
+   "facts": [
+    "2.1",
+    "2.2"
+   ],
+   "clock_start": 2.0,
+   "clock_end": 2.0,
+   "static_s": 2.0,
+   "start": 131.65,
+   "end": 138.03,
+   "duration": 6.38,
+   "cues": [
+    0.99,
+    3.03,
+    4.77
+   ],
+   "words": "the outer wheel covers more ground per turn the inner covers less same axle same turn rate",
+   "change_every_s": 2.1,
+   "chapter": "v2 cone",
+   "tags": [
+    "v2  CONE",
+    "v1  FLANGE",
+    "v0  CYLINDER"
+   ]
+  },
+  {
+   "id": "S25",
+   "beat": 4,
+   "anchor": "a car needs a differential gear",
+   "tool": "blender",
+   "visual": "HERO H1 curve plan, window 6 to 9 s: the wheelset holds its shifted position and glides through the curve; nothing else moves. Text: 'CAR: A DIFFERENTIAL GEAR' on the left in muted, 'TRAIN: A SHAPE' in chalk on the right. Lands the line.",
+   "changes": [
+    "car label on 'a differential gear'",
+    "train label on 'from a shape'"
+   ],
+   "text": [
+    "CAR: A DIFFERENTIAL GEAR",
+    "TRAIN: A SHAPE"
+   ],
+   "facts": [
+    "1.1",
+    "2.1"
+   ],
+   "clip": "H1",
+   "window": [
+    6,
+    9
+   ],
+   "clock_start": 2.0,
+   "clock_end": 2.0,
+   "static_s": 3.1,
+   "start": 138.03,
+   "end": 144.71,
+   "duration": 6.68,
+   "cues": [
+    1.85,
+    4.95
+   ],
+   "words": "a car needs a differential gear to do that a train gets it from a shape",
+   "change_every_s": 3.3,
+   "chapter": "v2 cone",
+   "tags": [
+    "v2  CONE",
+    "v1  FLANGE",
+    "v0  CYLINDER"
+   ]
+  },
+  {
+   "id": "S26",
+   "beat": 4,
+   "anchor": "no sensor no motor no moving part",
+   "tool": "motion-canvas",
+   "visual": "The cone profile alone in a chalk frame, 'SHAPE ONLY' beneath; three hairline strikes tick off three small labels 'SENSOR', 'MOTOR', 'MOVING PART' (types on, struck through one by one).",
+   "changes": [
+    "SENSOR struck on 'no sensor'",
+    "MOTOR struck on 'no motor'",
+    "MOVING PART struck on 'no moving part'"
+   ],
+   "text": [
+    "SHAPE ONLY"
+   ],
+   "facts": [
+    "2.2"
+   ],
+   "clock_start": 2.0,
+   "clock_end": 2.0,
+   "static_s": 1.9,
+   "start": 144.71,
+   "end": 148.61,
+   "duration": 3.9,
+   "cues": [
+    0.3,
+    1.05,
+    1.95
+   ],
+   "words": "no sensor no motor no moving part",
+   "change_every_s": 1.3,
+   "chapter": "v2 cone",
+   "tags": [
+    "v2  CONE",
+    "v1  FLANGE",
+    "v0  CYLINDER"
+   ]
+  },
+  {
+   "id": "S27",
+   "beat": 4,
+   "anchor": "let's put numbers on it",
+   "tool": "motion-canvas",
+   "visual": "A boxed notice builds row by row: 'WORKED EXAMPLE', 'ASSUMED FIGURES', 'NOT ANY PARTICULAR TRAIN'. Each row is under 7 words.",
+   "changes": [
+    "WORKED EXAMPLE on 'a worked example'",
+    "ASSUMED FIGURES on 'with assumed figures'",
+    "NOT ANY PARTICULAR TRAIN on 'not any particular train'"
+   ],
+   "text": [
+    "WORKED EXAMPLE",
+    "ASSUMED FIGURES",
+    "NOT ANY PARTICULAR TRAIN"
+   ],
+   "facts": [
+    "ws"
+   ],
+   "clock_start": 2.0,
+   "clock_end": 2.0,
+   "static_s": 2.4,
+   "start": 148.61,
+   "end": 155.93,
+   "duration": 7.32,
+   "cues": [
+    2.15,
+    3.03,
+    4.89
+   ],
+   "words": "let's put numbers on it this is a worked example with assumed figures not any particular train",
+   "change_every_s": 2.4,
+   "chapter": "v2 cone",
+   "tags": [
+    "v2  CONE",
+    "v1  FLANGE",
+    "v0  CYLINDER"
+   ]
+  },
+  {
+   "id": "S28",
+   "beat": 4,
+   "anchor": "take a wheel about three feet across",
+   "tool": "motion-canvas",
+   "visual": "Front-on wheelset sketch: a dimension line across one wheel 'about 3 FT ACROSS', a dimension line between the two contact points 'about 5 FT APART', a taper tag '1 IN 20'. Chalk, hairline dimension lines, no arrowheads (end ticks).",
+   "changes": [
+    "wheel dimension on 'three feet across'",
+    "contact points dimension on 'five feet apart'",
+    "taper tag on 'one in twenty'"
+   ],
+   "text": [
+    "3 FT ACROSS",
+    "5 FT APART",
+    "1 IN 20"
+   ],
+   "facts": [
+    "ws",
+    "2.3"
+   ],
+   "clock_start": 2.0,
+   "clock_end": 2.0,
+   "static_s": 2.6,
+   "start": 155.93,
+   "end": 162.61,
+   "duration": 6.68,
+   "cues": [
+    0.89,
+    3.53,
+    5.13
+   ],
+   "words": "take a wheel about three feet across contact points about five feet apart one in twenty",
+   "change_every_s": 2.2,
+   "chapter": "v2 cone",
+   "tags": [
+    "v2  CONE",
+    "v1  FLANGE",
+    "v0  CYLINDER"
+   ]
+  },
+  {
+   "id": "S29",
+   "beat": 4,
+   "anchor": "round a bend a kilometer in radius",
+   "tool": "motion-canvas",
+   "visual": "Tiny-number card (vocab 4): a bend drawn as an arc with a radius label '1 KM', then '7 MM' at 52 px mono beside a pencil-width bar drawn to scale, qualifier 'IN OUR EXAMPLE'. Tag 'SIDEWAYS SHIFT'.",
+   "changes": [
+    "bend label on 'a kilometer in radius'",
+    "'7 MM' + pencil bar on 'seven millimeters'",
+    "qualifier on 'about'"
+   ],
+   "text": [
+    "1 KM",
+    "7 MM",
+    "IN OUR EXAMPLE"
+   ],
+   "facts": [
+    "ws",
+    "2.3"
+   ],
+   "clock_start": 2.0,
+   "clock_end": 2.0,
+   "static_s": 3.5,
+   "start": 162.61,
+   "end": 169.65,
+   "duration": 7.04,
+   "cues": [
+    1.03,
+    5.03,
+    4.55
+   ],
+   "words": "round a bend a kilometer in radius the wheels shift sideways about seven millimeters",
+   "change_every_s": 2.3,
+   "chapter": "v2 cone",
+   "tags": [
+    "v2  CONE",
+    "v1  FLANGE",
+    "v0  CYLINDER"
+   ]
+  },
+  {
+   "id": "S30",
+   "beat": 4,
+   "anchor": "and the outer wheel ends up",
+   "tool": "motion-canvas",
+   "visual": "Tiny-number card: '0.69 MM' at 52 px mono beside a drawn 1 mm ruler bar to scale (the number is under the first tick), label 'RADIUS DIFFERENCE', qualifier 'IN OUR EXAMPLE'.",
+   "changes": [
+    "number on 'under a millimeter'",
+    "ruler bar on 'bigger than the inner one'"
+   ],
+   "text": [
+    "0.69 MM",
+    "RADIUS DIFFERENCE",
+    "IN OUR EXAMPLE"
+   ],
+   "facts": [
+    "ws",
+    "2.3"
+   ],
+   "clock_start": 2.0,
+   "clock_end": 2.0,
+   "static_s": 2.8,
+   "start": 169.65,
+   "end": 175.33,
+   "duration": 5.68,
+   "cues": [
+    2.77,
+    3.85
+   ],
+   "words": "and the outer wheel ends up rolling on a circle under a millimeter bigger than the inner one",
+   "change_every_s": 2.8,
+   "chapter": "v2 cone",
+   "tags": [
+    "v2  CONE",
+    "v1  FLANGE",
+    "v0  CYLINDER"
+   ]
+  },
+  {
+   "id": "S31",
+   "beat": 4,
+   "anchor": "in this example that's the whole",
+   "tool": "motion-canvas",
+   "visual": "Chalk line 'THAT IS THE WHOLE STEERING' with 'IN THIS EXAMPLE' under it; the two nested circles from S00d are not repeated, a single chalk bracket on the ruler bar holds.",
+   "changes": [
+    "line on 'that's the whole steering'",
+    "qualifier on 'in this example'"
+   ],
+   "text": [
+    "THE WHOLE STEERING"
+   ],
+   "facts": [
+    "ws"
+   ],
+   "clock_start": 2.0,
+   "clock_end": 2.0,
+   "static_s": 2.3,
+   "start": 175.33,
+   "end": 178.85,
+   "duration": 3.52,
+   "cues": [
+    1.21,
+    0.3
+   ],
+   "words": "in this example that's the whole steering",
+   "change_every_s": 1.8,
+   "chapter": "v2 cone",
+   "tags": [
+    "v2  CONE",
+    "v1  FLANGE",
+    "v0  CYLINDER"
+   ]
+  },
+  {
+   "id": "S32",
+   "beat": 4,
+   "anchor": "all of that rides on a patch",
+   "tool": "blender",
+   "visual": "HERO H3 contact patch, window 2.5 to 5 s then hold: low close camera on one wheel on a rail, the cone profile just readable, a coin-width ellipse of contact lit in chalk emphasis on the tread, everything else `grid`. Fallback: 2D shot 2.",
+   "changes": [
+    "ellipse lights on 'a patch'",
+    "label on 'the size of a coin'"
+   ],
+   "text": [
+    "PATCH THE SIZE OF A COIN"
+   ],
+   "facts": [
+    "1.3"
+   ],
+   "clip": "H3",
+   "window": [
+    2.5,
+    5.0
+   ],
+   "clock_start": 2.0,
+   "clock_end": 2.0,
+   "static_s": 2.3,
+   "start": 178.85,
+   "end": 182.77,
+   "duration": 3.92,
+   "cues": [
+    1.19,
+    1.61
+   ],
+   "words": "all of that rides on a patch the size of a coin",
+   "change_every_s": 2.0,
+   "chapter": "v2 cone",
+   "tags": [
+    "v2  CONE",
+    "v1  FLANGE",
+    "v0  CYLINDER"
+   ]
+  },
+  {
+   "id": "S33",
+   "beat": 4,
+   "anchor": "on a loaded north american freight car",
+   "tool": "motion-canvas",
+   "visual": "Over the frozen H3 still: '36,000 LB' at 52 px mono beside the ellipse, with 'PER WHEEL' and 'LOADED NORTH AMERICAN FREIGHT CAR'. The ellipse pulses once on the number.",
+   "changes": [
+    "label on 'a loaded north american freight car'",
+    "'36,000 LB' on 'thirty-six thousand pounds'",
+    "'PER WHEEL' on 'a wheel'"
+   ],
+   "text": [
+    "36,000 LB",
+    "PER WHEEL"
+   ],
+   "facts": [
+    "1.3"
+   ],
+   "under": "H3",
+   "clock_start": 2.0,
+   "clock_end": 2.0,
+   "static_s": 2.8,
+   "start": 182.77,
+   "end": 188.47,
+   "duration": 5.7,
+   "cues": [
+    0.3,
+    3.1,
+    4.51
+   ],
+   "words": "on a loaded north american freight car about thirty six thousand pounds a wheel",
+   "change_every_s": 1.9,
+   "chapter": "v2 cone",
+   "tags": [
+    "v2  CONE",
+    "v1  FLANGE",
+    "v0  CYLINDER"
+   ]
+  },
+  {
+   "id": "S34",
+   "beat": 4,
+   "anchor": "so the lip from version one",
+   "tool": "motion-canvas",
+   "visual": "Front-on wheel-on-rail profile with the flange gap drawn as a thin bracket (no contact, no orange). The tag 'JOB: STOP THE EDGE' from S12 returns; on 'lost its main job' it is struck through and 'NOW: THE BACKUP' types beside it.",
+   "changes": [
+    "tag returns on 'the lip from version one'",
+    "strike on 'lost its main job'",
+    "'NOW: THE BACKUP' on 'the backup'"
+   ],
+   "text": [
+    "NOW: THE BACKUP"
+   ],
+   "facts": [
+    "2.4"
+   ],
+   "clock_start": 2.0,
+   "clock_end": 2.0,
+   "static_s": 3.5,
+   "start": 188.47,
+   "end": 195.37,
+   "duration": 6.9,
+   "cues": [
+    0.65,
+    1.95,
+    5.41
+   ],
+   "words": "so the lip from version one lost its main job it's still there but now it's the backup",
+   "change_every_s": 2.3,
+   "chapter": "v2 cone",
+   "tags": [
+    "v2  CONE",
+    "v1  FLANGE",
+    "v0  CYLINDER"
+   ]
+  },
+  {
+   "id": "S35",
+   "beat": 4,
+   "anchor": "for small movements the cone",
+   "tool": "motion-canvas",
+   "visual": "Handover bar (new): a horizontal bar in `grid` from GENTLE to TIGHT; the left stretch fills chalk and is labelled 'CONE GUIDES' on 'small movements'.",
+   "changes": [
+    "bar draws on 'small movements'",
+    "'CONE GUIDES' on 'does the guiding'"
+   ],
+   "text": [
+    "CONE GUIDES"
+   ],
+   "facts": [
+    "2.4"
+   ],
+   "clock_start": 2.0,
+   "clock_end": 2.0,
+   "static_s": 1.6,
+   "start": 195.37,
+   "end": 198.77,
+   "duration": 3.4,
+   "cues": [
+    0.3,
+    1.93
+   ],
+   "words": "for small movements the cone does the guiding",
+   "change_every_s": 1.7,
+   "chapter": "v2 cone",
+   "tags": [
+    "v2  CONE",
+    "v1  FLANGE",
+    "v0  CYLINDER"
+   ]
+  },
+  {
+   "id": "S36",
+   "beat": 4,
+   "anchor": "the engineer brunel",
+   "tool": "motion-canvas",
+   "visual": "Name card, no portrait: 'BRUNEL' at 88 px, 'engineer' and '1838' beneath in 34 px mono.",
+   "changes": [
+    "name on 'brunel'",
+    "role + year on 'eighteen thirty-eight'"
+   ],
+   "text": [
+    "BRUNEL",
+    "engineer",
+    "1838"
+   ],
+   "facts": [
+    "2.4",
+    "role: PASS"
+   ],
+   "clock_start": 2.0,
+   "clock_end": 2.0,
+   "static_s": 2.3,
+   "start": 198.77,
+   "end": 203.45,
+   "duration": 4.68,
+   "cues": [
+    0.6,
+    2.9
+   ],
+   "words": "the engineer brunel described it that way in eighteen thirty eight",
+   "change_every_s": 2.3,
+   "chapter": "v2 cone",
+   "tags": [
+    "v2  CONE",
+    "v1  FLANGE",
+    "v0  CYLINDER"
+   ]
+  },
+  {
+   "id": "S37",
+   "beat": 4,
+   "anchor": "on sharper bends and switches",
+   "tool": "motion-canvas",
+   "visual": "The handover bar continues: the right stretch fills and is labelled 'FLANGE TAKES OVER' on 'the flange takes over'; 'SWITCHES' tag on the bar.",
+   "changes": [
+    "right stretch on 'sharper bends and switches'",
+    "label on 'takes over'"
+   ],
+   "text": [
+    "FLANGE TAKES OVER",
+    "SWITCHES"
+   ],
+   "facts": [
+    "2.4"
+   ],
+   "clock_start": 2.0,
+   "clock_end": 2.0,
+   "static_s": 2.3,
+   "start": 203.45,
+   "end": 207.23,
+   "duration": 3.78,
+   "cues": [
+    0.3,
+    2.59
+   ],
+   "words": "on sharper bends and switches the flange takes over",
+   "change_every_s": 1.9,
+   "chapter": "v2 cone",
+   "tags": [
+    "v2  CONE",
+    "v1  FLANGE",
+    "v0  CYLINDER"
+   ]
+  },
+  {
+   "id": "S38",
+   "beat": 4,
+   "anchor": "in the tightest bends",
+   "tool": "motion-canvas",
+   "visual": "The far right end of the bar thickens to `emphasis` and reads 'TIGHTEST: NO AVOIDING IT'. A thin flange contact line is drawn at the end of the bar in chalk.",
+   "changes": [
+    "end thickens on 'the tightest bends'",
+    "label on 'no avoiding it'"
+   ],
+   "text": [
+    "TIGHTEST: NO AVOIDING IT"
+   ],
+   "facts": [
+    "2.4"
+   ],
+   "clock_start": 2.0,
+   "clock_end": 2.0,
+   "static_s": 1.8,
+   "start": 207.23,
+   "end": 210.67,
+   "duration": 3.44,
+   "cues": [
+    0.3,
+    1.65
+   ],
+   "words": "in the tightest bends there's no avoiding it",
+   "change_every_s": 1.7,
+   "chapter": "v2 cone",
+   "tags": [
+    "v2  CONE",
+    "v1  FLANGE",
+    "v0  CYLINDER"
+   ]
+  },
+  {
+   "id": "S39",
+   "beat": 4,
+   "anchor": "the cone has one more trick",
+   "tool": "motion-canvas",
+   "visual": "Plan view of a straight track and the wheelset glyph slightly off the centreline; it moves back to the muted dashed centreline in one glide (no arrow). Labels 'ONE MORE TRICK' and 'BACK TO CENTRE'. Locator inset on the cone.",
+   "changes": [
+    "title on 'one more trick'",
+    "glide on 'on straight track'",
+    "label on 'back toward the center'"
+   ],
+   "text": [
+    "ONE MORE TRICK",
+    "BACK TO CENTRE"
+   ],
+   "facts": [
+    "2.6"
+   ],
+   "clock_start": 2.0,
+   "clock_end": 2.0,
+   "static_s": 2.8,
+   "start": 210.67,
+   "end": 217.43,
+   "duration": 6.76,
+   "cues": [
+    0.91,
+    2.21,
+    5.03
+   ],
+   "words": "the cone has one more trick on straight track it also nudges the wheelset back toward the center",
+   "change_every_s": 2.3,
+   "chapter": "v2 cone",
+   "tags": [
+    "v2  CONE",
+    "v1  FLANGE",
+    "v0  CYLINDER"
+   ]
+  },
+  {
+   "id": "S40",
+   "beat": 5,
+   "anchor": "version three doesn't change the wheel",
+   "tool": "motion-canvas",
+   "visual": "CHANGELOG CARD v3. Title 'v3  MATHS'. Rows: 'YEARS  1855, 1883', 'FIXED  the weave becomes a formula', 'KNOWN ISSUES  speed makes it worse'. v2's 'weaves' struck through above.",
+   "changes": [
+    "title on 'version three'",
+    "YEARS row on 'doesn't'",
+    "FIXED row on 'change'",
+    "KNOWN ISSUES on 'the wheel'"
+   ],
+   "text": [
+    "v3  MATHS",
+    "YEARS  1855, 1883",
+    "FIXED  the weave is a formula",
+    "KNOWN ISSUES  speed makes it worse"
+   ],
+   "facts": [
+    "none"
+   ],
+   "card": true,
+   "clock_start": 3.0,
+   "clock_end": 3.0,
+   "static_s": 1.1,
+   "start": 217.43,
+   "end": 220.59,
+   "duration": 3.16,
+   "cues": [
+    0.3,
+    1.35,
+    2.03,
+    2.31
+   ],
+   "words": "version three doesn't change the wheel",
+   "change_every_s": 0.8,
+   "chapter": "v3 maths",
+   "tags": [
+    "v3  MATHS",
+    "v2  CONE",
+    "v1  FLANGE",
+    "v0  CYLINDER"
+   ]
+  },
+  {
+   "id": "S41",
+   "beat": 5,
+   "anchor": "it changes what we can calculate",
+   "tool": "motion-canvas",
+   "visual": "Two chalk columns: 'THE WHEEL: SAME' (a small cone glyph, unchanged) and 'WHAT WE CAN CALCULATE: NEW' (a chalk equals sign and a blank box that fills on the word).",
+   "changes": [
+    "left column on 'it changes'",
+    "right column on 'what we can calculate'"
+   ],
+   "text": [
+    "THE WHEEL: SAME",
+    "WHAT WE CAN CALCULATE: NEW"
+   ],
+   "facts": [
+    "none"
+   ],
+   "clock_start": 3.0,
+   "clock_end": 3.0,
+   "static_s": 2.5,
+   "start": 220.59,
+   "end": 223.87,
+   "duration": 3.28,
+   "cues": [
+    0.3,
+    0.73
+   ],
+   "words": "it changes what we can calculate",
+   "change_every_s": 1.6,
+   "chapter": "v3 maths",
+   "tags": [
+    "v3  MATHS",
+    "v2  CONE",
+    "v1  FLANGE",
+    "v0  CYLINDER"
+   ]
+  },
+  {
+   "id": "S42",
+   "beat": 5,
+   "anchor": "start with that nudge",
+   "tool": "blender",
+   "visual": "HERO H2 weave plan, window 0 to 7 s: plan view, the wheelset travels a straight track; a chalk trace is written behind it as a snaking sine wave on a `muted` centreline. It starts off-centre (on 'push the wheelset off center'), steers back, overshoots, steers back. Camera locked, slow pull-back max 8 percent. Tag 'NOT TO SCALE'. Fallback: 2D shot 6.",
+   "changes": [
+    "wheelset starts off-centre on 'push the wheelset off center'",
+    "trace crosses centreline on 'steers back'",
+    "overshoot on 'overshoots'",
+    "full snake on 'it snakes'"
+   ],
+   "text": [
+    "NOT TO SCALE"
+   ],
+   "facts": [
+    "3.1"
+   ],
+   "clip": "H2",
+   "window": [
+    0,
+    7
+   ],
+   "clock_start": 3.0,
+   "clock_end": 3.0,
+   "static_s": 2.2,
+   "start": 223.87,
+   "end": 231.79,
+   "duration": 7.92,
+   "cues": [
+    1.31,
+    2.93,
+    4.25,
+    6.41
+   ],
+   "words": "start with that nudge push the wheelset off center and it steers back overshoots steers back again it snakes",
+   "change_every_s": 2.0,
+   "chapter": "v3 maths",
+   "tags": [
+    "v3  MATHS",
+    "v2  CONE",
+    "v1  FLANGE",
+    "v0  CYLINDER"
+   ]
+  },
+  {
+   "id": "S43",
+   "beat": 5,
+   "anchor": "a purely geometric weave",
+   "tool": "motion-canvas",
+   "visual": "Over the frozen H2 still: the trace complete, tag 'GEOMETRY ALONE' and 'A WEAVE' with a chalk bracket over one cycle.",
+   "changes": [
+    "tag on 'a purely geometric'",
+    "bracket on 'weave'"
+   ],
+   "text": [
+    "GEOMETRY ALONE"
+   ],
+   "facts": [
+    "3.1"
+   ],
+   "under": "H2",
+   "clock_start": 3.0,
+   "clock_end": 3.0,
+   "static_s": 1.7,
+   "start": 231.79,
+   "end": 234.91,
+   "duration": 3.12,
+   "cues": [
+    0.3,
+    1.47
+   ],
+   "words": "a purely geometric weave",
+   "change_every_s": 1.6,
+   "chapter": "v3 maths",
+   "tags": [
+    "v3  MATHS",
+    "v2  CONE",
+    "v1  FLANGE",
+    "v0  CYLINDER"
+   ]
+  },
+  {
+   "id": "S44",
+   "beat": 5,
+   "anchor": "george stephenson",
+   "tool": "motion-canvas",
+   "visual": "Name card, no portrait: 'STEPHENSON' at 88 px, 'English railway engineer' and '1821' beneath. A timeline dot at 1821 (the dot from S19 reappears as the same line, extended).",
+   "changes": [
+    "name on 'george stephenson'",
+    "role on 'an english railway engineer'",
+    "year on 'eighteen twenty-one'"
+   ],
+   "text": [
+    "STEPHENSON",
+    "English railway engineer",
+    "1821"
+   ],
+   "facts": [
+    "3.2",
+    "role: PASS"
+   ],
+   "clock_start": 3.0,
+   "clock_end": 3.0,
+   "static_s": 3.1,
+   "start": 234.91,
+   "end": 241.05,
+   "duration": 6.14,
+   "cues": [
+    0.3,
+    1.45,
+    4.59
+   ],
+   "words": "george stephenson an english railway engineer noticed it in eighteen twenty one",
+   "change_every_s": 2.0,
+   "chapter": "v3 maths",
+   "tags": [
+    "v3  MATHS",
+    "v2  CONE",
+    "v1  FLANGE",
+    "v0  CYLINDER"
+   ]
+  },
+  {
+   "id": "S45",
+   "beat": 5,
+   "anchor": "edge-railway wheels are conical",
+   "tool": "motion-canvas",
+   "visual": "Quote card, typed line by line: 'EDGE-RAILWAY WHEELS ARE CONICAL', then 'GAIN AND LOSE GROUND ON EACH OTHER' (two lines, 7 words max each).",
+   "changes": [
+    "line one on 'edge-railway wheels are conical'",
+    "line two on 'alternately gain and lose ground'"
+   ],
+   "text": [
+    "EDGE-RAILWAY WHEELS ARE CONICAL",
+    "GAIN AND LOSE GROUND ON EACH OTHER"
+   ],
+   "facts": [
+    "3.2"
+   ],
+   "clock_start": 3.0,
+   "clock_end": 3.0,
+   "static_s": 3.9,
+   "start": 241.05,
+   "end": 248.49,
+   "duration": 7.44,
+   "cues": [
+    0.3,
+    3.53
+   ],
+   "words": "edge railway wheels are conical he wrote and the wheels alternately gain and lose ground on each other",
+   "change_every_s": 3.7,
+   "chapter": "v3 maths",
+   "tags": [
+    "v3  MATHS",
+    "v2  CONE",
+    "v1  FLANGE",
+    "v0  CYLINDER"
+   ]
+  },
+  {
+   "id": "S46",
+   "beat": 5,
+   "anchor": "the result he said",
+   "tool": "motion-canvas",
+   "visual": "The quote card gains a third line 'AN OSCILLATORY BUT EASY MOTION' (chalk), the first two lines dim to muted. Attribution 'STEPHENSON, 1821' in 34 px mono.",
+   "changes": [
+    "line on 'oscillatory but easy motion'",
+    "attribution on 'he said'"
+   ],
+   "text": [
+    "AN OSCILLATORY BUT EASY MOTION"
+   ],
+   "facts": [
+    "3.2"
+   ],
+   "clock_start": 3.0,
+   "clock_end": 3.0,
+   "static_s": 2.2,
+   "start": 248.49,
+   "end": 252.72,
+   "duration": 4.24,
+   "cues": [
+    1.99,
+    0.67
+   ],
+   "words": "the result he said would be an oscillatory but easy motion",
+   "change_every_s": 2.1,
+   "chapter": "v3 maths",
+   "tags": [
+    "v3  MATHS",
+    "v2  CONE",
+    "v1  FLANGE",
+    "v0  CYLINDER"
+   ]
+  },
+  {
+   "id": "S47",
+   "beat": 5,
+   "anchor": "eighteen fifty-five",
+   "tool": "motion-canvas",
+   "visual": "The timeline extends: a dot at 1855 with '1855' in 34 px mono; the 1821 dot stays.",
+   "changes": [
+    "dot on 'eighteen fifty-five'"
+   ],
+   "text": [
+    "1855"
+   ],
+   "facts": [
+    "6.2"
+   ],
+   "clock_start": 3.0,
+   "clock_end": 3.0,
+   "static_s": 2.5,
+   "start": 252.72,
+   "end": 255.47,
+   "duration": 2.75,
+   "cues": [
+    0.3
+   ],
+   "words": "eighteen fifty five",
+   "change_every_s": 2.8,
+   "chapter": "v3 maths",
+   "tags": [
+    "v3  MATHS",
+    "v2  CONE",
+    "v1  FLANGE",
+    "v0  CYLINDER"
+   ]
+  },
+  {
+   "id": "S48",
+   "beat": 5,
+   "anchor": "ferdinand redtenbacher",
+   "tool": "motion-canvas",
+   "visual": "Name card, no portrait: 'REDTENBACHER' at 88 px, 'engineering professor, Karlsruhe' and '1855' beneath.",
+   "changes": [
+    "name on 'ferdinand redtenbacher'",
+    "role on 'an engineering professor at karlsruhe'"
+   ],
+   "text": [
+    "REDTENBACHER",
+    "engineering professor, Karlsruhe",
+    "1855"
+   ],
+   "facts": [
+    "6.2",
+    "role: FIX wording"
+   ],
+   "clock_start": 3.0,
+   "clock_end": 3.0,
+   "static_s": 2.5,
+   "start": 255.47,
+   "end": 259.63,
+   "duration": 4.16,
+   "cues": [
+    0.3,
+    1.65
+   ],
+   "words": "ferdinand redtenbacher an engineering professor at karlsruhe",
+   "change_every_s": 2.1,
+   "chapter": "v3 maths",
+   "tags": [
+    "v3  MATHS",
+    "v2  CONE",
+    "v1  FLANGE",
+    "v0  CYLINDER"
+   ]
+  },
+  {
+   "id": "S49",
+   "beat": 5,
+   "anchor": "gives the first theoretical analysis",
+   "tool": "motion-canvas",
+   "visual": "A hairline plan of a wheelset on a curve with 'FIRST THEORY: HOW A WHEELSET CURVES' typed beside it.",
+   "changes": [
+    "wheelset draws on 'the first theoretical analysis'",
+    "text on 'how a wheelset curves'"
+   ],
+   "text": [
+    "FIRST THEORY: HOW A WHEELSET CURVES"
+   ],
+   "facts": [
+    "6.2"
+   ],
+   "clock_start": 3.0,
+   "clock_end": 3.0,
+   "static_s": 2.4,
+   "start": 259.63,
+   "end": 264.65,
+   "duration": 5.02,
+   "cues": [
+    0.3,
+    2.63
+   ],
+   "words": "gives the first theoretical analysis of how a wheelset curves",
+   "change_every_s": 2.5,
+   "chapter": "v3 maths",
+   "tags": [
+    "v3  MATHS",
+    "v2  CONE",
+    "v1  FLANGE",
+    "v0  CYLINDER"
+   ]
+  },
+  {
+   "id": "S50",
+   "beat": 5,
+   "anchor": "tighter bend bigger shift",
+   "tool": "motion-canvas",
+   "visual": "Two curve plans side by side: a gentle bend with 'SHIFT 3.5 MM at 2 KM' and a tighter one with 'SHIFT 7 MM at 1 KM' (the second bracket visibly longer), tagged 'IN OUR EXAMPLE'.",
+   "changes": [
+    "gentle bend on 'tighter bend'",
+    "tight bend + 7 MM on 'bigger shift'"
+   ],
+   "text": [
+    "IN OUR EXAMPLE",
+    "3.5 MM",
+    "7 MM"
+   ],
+   "facts": [
+    "ws",
+    "2.3"
+   ],
+   "clock_start": 3.0,
+   "clock_end": 3.0,
+   "static_s": 1.0,
+   "start": 264.65,
+   "end": 266.75,
+   "duration": 2.1,
+   "cues": [
+    0.3,
+    1.11
+   ],
+   "words": "tighter bend bigger shift",
+   "change_every_s": 1.1,
+   "chapter": "v3 maths",
+   "tags": [
+    "v3  MATHS",
+    "v2  CONE",
+    "v1  FLANGE",
+    "v0  CYLINDER"
+   ]
+  },
+  {
+   "id": "S51",
+   "beat": 5,
+   "anchor": "that's where our seven millimeters",
+   "tool": "motion-canvas",
+   "visual": "The '7 MM' from S29 slides back into the tight bend card and a hairline links it to 'OUR 7 MM' label. A chalk tick on the timeline at 1855.",
+   "changes": [
+    "link on 'our seven millimeters'",
+    "tick on 'came from'"
+   ],
+   "text": [
+    "OUR 7 MM"
+   ],
+   "facts": [
+    "2.3",
+    "ws"
+   ],
+   "clock_start": 3.0,
+   "clock_end": 3.0,
+   "static_s": 1.1,
+   "start": 266.75,
+   "end": 269.39,
+   "duration": 2.64,
+   "cues": [
+    0.51,
+    1.53
+   ],
+   "words": "that's where our seven millimeters came from",
+   "change_every_s": 1.3,
+   "chapter": "v3 maths",
+   "tags": [
+    "v3  MATHS",
+    "v2  CONE",
+    "v1  FLANGE",
+    "v0  CYLINDER"
+   ]
+  },
+  {
+   "id": "S52",
+   "beat": 5,
+   "anchor": "eighteen eighty-three",
+   "tool": "motion-canvas",
+   "visual": "Timeline: dot at 1883, '1883' in 34 px mono.",
+   "changes": [
+    "dot on 'eighteen eighty-three'"
+   ],
+   "text": [
+    "1883"
+   ],
+   "facts": [
+    "6.2"
+   ],
+   "clock_start": 3.0,
+   "clock_end": 3.0,
+   "static_s": 2.1,
+   "start": 269.39,
+   "end": 271.79,
+   "duration": 2.4,
+   "cues": [
+    0.3
+   ],
+   "words": "eighteen eighty three",
+   "change_every_s": 2.4,
+   "chapter": "v3 maths",
+   "tags": [
+    "v3  MATHS",
+    "v2  CONE",
+    "v1  FLANGE",
+    "v0  CYLINDER"
+   ]
+  },
+  {
+   "id": "S53",
+   "beat": 5,
+   "anchor": "an engineer called klingel",
+   "tool": "motion-canvas",
+   "visual": "Name card, no portrait: 'KLINGEL' at 88 px, 'engineer, Karlsruhe' and '1883' beneath.",
+   "changes": [
+    "name on 'klingel'",
+    "role on 'writing in karlsruhe'"
+   ],
+   "text": [
+    "KLINGEL",
+    "engineer, Karlsruhe",
+    "1883"
+   ],
+   "facts": [
+    "6.2",
+    "role: FIX wording"
+   ],
+   "clock_start": 3.0,
+   "clock_end": 3.0,
+   "static_s": 1.7,
+   "start": 271.79,
+   "end": 275.31,
+   "duration": 3.52,
+   "cues": [
+    1.19,
+    1.81
+   ],
+   "words": "an engineer called klingel writing in karlsruhe",
+   "change_every_s": 1.8,
+   "chapter": "v3 maths",
+   "tags": [
+    "v3  MATHS",
+    "v2  CONE",
+    "v1  FLANGE",
+    "v0  CYLINDER"
+   ]
+  },
+  {
+   "id": "S54",
+   "beat": 5,
+   "anchor": "gives the first mathematical analysis",
+   "tool": "motion-canvas",
+   "visual": "Straight-track plan sketch with a single sine trace and 'FIRST MATHS OF THE WEAVE' typed beside it.",
+   "changes": [
+    "sketch draws on 'mathematical analysis'",
+    "text on 'of the weave on straight track'"
+   ],
+   "text": [
+    "FIRST MATHS OF THE WEAVE"
+   ],
+   "facts": [
+    "3.3",
+    "6.2"
+   ],
+   "clock_start": 3.0,
+   "clock_end": 3.0,
+   "static_s": 3.0,
+   "start": 275.31,
+   "end": 280.37,
+   "duration": 5.06,
+   "cues": [
+    0.67,
+    2.01
+   ],
+   "words": "gives the first mathematical analysis of the weave on straight track",
+   "change_every_s": 2.5,
+   "chapter": "v3 maths",
+   "tags": [
+    "v3  MATHS",
+    "v2  CONE",
+    "v1  FLANGE",
+    "v0  CYLINDER"
+   ]
+  },
+  {
+   "id": "S55",
+   "beat": 5,
+   "anchor": "more taper a shorter quicker weave",
+   "tool": "motion-canvas",
+   "visual": "Weave trace (vocab 6), two stacked traces on a `muted` centreline: the upper (more taper) has short cycles, the lower (less taper) long ones. Labels 'MORE TAPER: SHORTER' and 'LESS TAPER: LONGER'.",
+   "changes": [
+    "upper trace on 'more taper'",
+    "lower trace on 'a shorter quicker weave'"
+   ],
+   "text": [
+    "MORE TAPER: SHORTER",
+    "LESS TAPER: LONGER"
+   ],
+   "facts": [
+    "3.3"
+   ],
+   "clock_start": 3.0,
+   "clock_end": 3.0,
+   "static_s": 2.3,
+   "start": 280.37,
+   "end": 283.87,
+   "duration": 3.5,
+   "cues": [
+    0.3,
+    1.17
+   ],
+   "words": "more taper a shorter quicker weave",
+   "change_every_s": 1.8,
+   "chapter": "v3 maths",
+   "tags": [
+    "v3  MATHS",
+    "v2  CONE",
+    "v1  FLANGE",
+    "v0  CYLINDER"
+   ]
+  },
+  {
+   "id": "S56",
+   "beat": 5,
+   "anchor": "with our example figures",
+   "tool": "motion-canvas",
+   "visual": "A single sine trace on a `muted` centreline with a wavelength bracket '16.5 M' (no arrowheads), tags 'TAPER 1 IN 20' and 'IN OUR EXAMPLE', 'NOT TO SCALE'.",
+   "changes": [
+    "trace on 'our example figures'",
+    "bracket on 'sixteen and a half meters long'"
+   ],
+   "text": [
+    "16.5 M",
+    "TAPER 1 IN 20",
+    "NOT TO SCALE"
+   ],
+   "facts": [
+    "ws",
+    "3.3"
+   ],
+   "clock_start": 3.0,
+   "clock_end": 3.0,
+   "static_s": 3.7,
+   "start": 283.87,
+   "end": 290.85,
+   "duration": 6.98,
+   "cues": [
+    0.3,
+    4.04
+   ],
+   "words": "with our example figures one in twenty gives a weave about sixteen and a half meters long",
+   "change_every_s": 3.5,
+   "chapter": "v3 maths",
+   "tags": [
+    "v3  MATHS",
+    "v2  CONE",
+    "v1  FLANGE",
+    "v0  CYLINDER"
+   ]
+  },
+  {
+   "id": "S57",
+   "beat": 5,
+   "anchor": "at a hundred kilometers an hour",
+   "tool": "motion-canvas",
+   "visual": "Number card: '100 KM/H' at 52 px mono; beside it the trace ticks and a counter reads '1.7 PER SECOND'. Qualifier 'IN OUR EXAMPLE'.",
+   "changes": [
+    "'100 KM/H' on 'a hundred kilometers an hour'",
+    "counter on 'one point seven weaves every second'"
+   ],
+   "text": [
+    "100 KM/H",
+    "1.7 PER SECOND",
+    "IN OUR EXAMPLE"
+   ],
+   "facts": [
+    "ws",
+    "3.3"
+   ],
+   "clock_start": 3.0,
+   "clock_end": 3.0,
+   "static_s": 2.7,
+   "start": 290.85,
+   "end": 296.24,
+   "duration": 5.39,
+   "cues": [
+    0.3,
+    2.96
+   ],
+   "words": "at a hundred kilometers an hour that's about one point seven weaves every second",
+   "change_every_s": 2.7,
+   "chapter": "v3 maths",
+   "tags": [
+    "v3  MATHS",
+    "v2  CONE",
+    "v1  FLANGE",
+    "v0  CYLINDER"
+   ]
+  },
+  {
+   "id": "S58",
+   "beat": 5,
+   "anchor": "sixty-two years between",
+   "tool": "motion-canvas",
+   "visual": "The timeline again, a chalk bracket from the 1821 dot to the 1883 dot with '62 YEARS' at 52 px mono; the 1855 dot sits between, small.",
+   "changes": [
+    "bracket on 'between seeing the weave'",
+    "'62 YEARS' on 'sixty-two years'",
+    "label 'CALCULATE' on 'calculate it'"
+   ],
+   "text": [
+    "62 YEARS"
+   ],
+   "facts": [
+    "3.2",
+    "3.3"
+   ],
+   "clock_start": 3.0,
+   "clock_end": 3.0,
+   "static_s": 3.0,
+   "start": 296.24,
+   "end": 303.13,
+   "duration": 6.89,
+   "cues": [
+    1.92,
+    0.3,
+    4.94
+   ],
+   "words": "sixty two years between seeing the weave and being able to calculate it",
+   "change_every_s": 2.3,
+   "chapter": "v3 maths",
+   "tags": [
+    "v3  MATHS",
+    "v2  CONE",
+    "v1  FLANGE",
+    "v0  CYLINDER"
+   ]
+  },
+  {
+   "id": "S59",
+   "beat": 5,
+   "anchor": "below a certain speed",
+   "tool": "motion-canvas",
+   "visual": "Critical speed ladder (vocab 7): a vertical `grid` speed ruler; below the marked line the weave trace shrinks to the centreline, above it grows. 'WEAVE DIES AWAY' below, 'WEAVE GROWS' above.",
+   "changes": [
+    "ruler draws on 'a certain speed'",
+    "trace shrinks on 'the weave dies away'",
+    "trace grows on 'above it the weave grows'"
+   ],
+   "text": [
+    "WEAVE DIES AWAY",
+    "WEAVE GROWS"
+   ],
+   "facts": [
+    "3.4"
+   ],
+   "clock_start": 3.0,
+   "clock_end": 3.0,
+   "static_s": 2.4,
+   "start": 303.13,
+   "end": 308.57,
+   "duration": 5.44,
+   "cues": [
+    0.3,
+    1.43,
+    3.07
+   ],
+   "words": "below a certain speed the weave dies away above it the weave grows",
+   "change_every_s": 1.8,
+   "chapter": "v3 maths",
+   "tags": [
+    "v3  MATHS",
+    "v2  CONE",
+    "v1  FLANGE",
+    "v0  CYLINDER"
+   ]
+  },
+  {
+   "id": "S60",
+   "beat": 5,
+   "anchor": "that critical speed limits",
+   "tool": "motion-canvas",
+   "visual": "The line on the ladder is labelled 'CRITICAL SPEED' at 34 px and a chalk ceiling mark appears over it: 'A LIMIT ON TOP SPEED' (steel-wheeled trains).",
+   "changes": [
+    "line label on 'that critical speed'",
+    "ceiling on 'limits how fast steel-wheeled trains can run'"
+   ],
+   "text": [
+    "CRITICAL SPEED",
+    "A LIMIT ON TOP SPEED"
+   ],
+   "facts": [
+    "3.4"
+   ],
+   "clock_start": 3.0,
+   "clock_end": 3.0,
+   "static_s": 4.0,
+   "start": 308.57,
+   "end": 313.65,
+   "duration": 5.08,
+   "cues": [
+    0.3,
+    1.09
+   ],
+   "words": "that critical speed limits how fast steel wheeled trains can run",
+   "change_every_s": 2.5,
+   "chapter": "v3 maths",
+   "tags": [
+    "v3  MATHS",
+    "v2  CONE",
+    "v1  FLANGE",
+    "v0  CYLINDER"
+   ]
+  },
+  {
+   "id": "S61",
+   "beat": 5,
+   "anchor": "it's been a problem since",
+   "tool": "motion-canvas",
+   "visual": "A plan of an early short coach: two wheelsets close together under a chalk box, the wheelbase bracket short. 'EARLY RAILWAYS' tag.",
+   "changes": [
+    "coach draws on 'a problem'",
+    "tag on 'the early railways'"
+   ],
+   "text": [
+    "EARLY RAILWAYS"
+   ],
+   "facts": [
+    "3.4"
+   ],
+   "clock_start": 3.0,
+   "clock_end": 3.0,
+   "static_s": 1.8,
+   "start": 313.65,
+   "end": 316.59,
+   "duration": 2.94,
+   "cues": [
+    0.43,
+    1.17
+   ],
+   "words": "it's been a problem since the early railways",
+   "change_every_s": 1.5,
+   "chapter": "v3 maths",
+   "tags": [
+    "v3  MATHS",
+    "v2  CONE",
+    "v1  FLANGE",
+    "v0  CYLINDER"
+   ]
+  },
+  {
+   "id": "S62",
+   "beat": 5,
+   "anchor": "early coaches with short wheelbases",
+   "tool": "motion-canvas",
+   "visual": "The coach keeps shaking: a small chalk jiggle line (vibration marks, no arrows) at the wheelsets; text 'HUNT VIOLENTLY AT ANY SPEED' types on. 'REPUTED' tag at 34 px.",
+   "changes": [
+    "bracket 'SHORT WHEELBASE' on 'short wheelbases'",
+    "text on 'hunt violently'",
+    "'REPUTED' tag on 'were reputed to'"
+   ],
+   "text": [
+    "SHORT WHEELBASE",
+    "HUNT VIOLENTLY AT ANY SPEED",
+    "REPUTED"
+   ],
+   "facts": [
+    "3.4"
+   ],
+   "clock_start": 3.0,
+   "clock_end": 3.0,
+   "static_s": 2.8,
+   "start": 316.59,
+   "end": 322.53,
+   "duration": 5.94,
+   "cues": [
+    0.97,
+    3.17,
+    1.95
+   ],
+   "words": "early coaches with short wheelbases were reputed to hunt violently at any speed",
+   "change_every_s": 2.0,
+   "chapter": "v3 maths",
+   "tags": [
+    "v3  MATHS",
+    "v2  CONE",
+    "v1  FLANGE",
+    "v0  CYLINDER"
+   ]
+  },
+  {
+   "id": "S63",
+   "beat": 5,
+   "anchor": "add the forces between steel",
+   "tool": "motion-canvas",
+   "visual": "Word swap: 'WEAVE' (muted) and 'FORCES BETWEEN STEEL AND STEEL' (chalk) join into the title 'HUNTING' at 88 px.",
+   "changes": [
+    "'WEAVE' on 'add the forces'",
+    "forces label on 'steel and steel'",
+    "title on 'hunting'"
+   ],
+   "text": [
+    "WEAVE",
+    "HUNTING"
+   ],
+   "facts": [
+    "3.1"
+   ],
+   "clock_start": 3.0,
+   "clock_end": 3.0,
+   "static_s": 3.2,
+   "start": 322.53,
+   "end": 328.53,
+   "duration": 6.0,
+   "cues": [
+    0.3,
+    1.35,
+    4.55
+   ],
+   "words": "add the forces between steel and steel and the weave gets a name hunting",
+   "change_every_s": 2.0,
+   "chapter": "v3 maths",
+   "tags": [
+    "v3  MATHS",
+    "v2  CONE",
+    "v1  FLANGE",
+    "v0  CYLINDER"
+   ]
+  },
+  {
+   "id": "S64",
+   "beat": 5,
+   "anchor": "same cone the shape that steers",
+   "tool": "motion-canvas",
+   "visual": "The cone profile from S17 does not return; instead a new chalk cone-on-rail glyph with two captions beneath: 'STEERS THE TRAIN' and 'MAKES IT WEAVE', each drawn in one bracket from the same cone.",
+   "changes": [
+    "glyph on 'same cone'",
+    "'STEERS THE TRAIN' on 'steers the train'",
+    "'MAKES IT WEAVE' on 'makes it weave'"
+   ],
+   "text": [
+    "SAME CONE",
+    "STEERS THE TRAIN",
+    "MAKES IT WEAVE"
+   ],
+   "facts": [
+    "3.1",
+    "2.2"
+   ],
+   "clock_start": 3.0,
+   "clock_end": 3.0,
+   "static_s": 2.1,
+   "start": 328.53,
+   "end": 334.31,
+   "duration": 5.78,
+   "cues": [
+    0.3,
+    1.81,
+    3.95
+   ],
+   "words": "same cone the shape that steers the train is the shape that makes it weave",
+   "change_every_s": 1.9,
+   "chapter": "v3 maths",
+   "tags": [
+    "v3  MATHS",
+    "v2  CONE",
+    "v1  FLANGE",
+    "v0  CYLINDER"
+   ]
+  },
+  {
+   "id": "S65",
+   "beat": 6,
+   "anchor": "so what taper do you pick",
+   "tool": "motion-canvas",
+   "visual": "CHANGELOG CARD v4. Title 'v4  COMPROMISE TAPER'. Rows: 'FIXED  a workable middle', 'KNOWN ISSUES  the tread wears'. v3's 'speed makes it worse' struck through.",
+   "changes": [
+    "title on 'so what taper'",
+    "FIXED row on 'any number you pick'",
+    "KNOWN ISSUES on 'costs you something'"
+   ],
+   "text": [
+    "v4  COMPROMISE TAPER",
+    "FIXED  a workable middle",
+    "KNOWN ISSUES  the tread wears"
+   ],
+   "facts": [
+    "4.1"
+   ],
+   "card": true,
+   "clock_start": 4.0,
+   "clock_end": 4.0,
+   "static_s": 2.1,
+   "start": 334.31,
+   "end": 339.11,
+   "duration": 4.8,
+   "cues": [
+    0.3,
+    1.87,
+    2.65
+   ],
+   "words": "so what taper do you pick any number you pick costs you something",
+   "change_every_s": 1.6,
+   "chapter": "v4 compromise",
+   "tags": [
+    "v4  COMPROMISE",
+    "v3  MATHS",
+    "v2  CONE",
+    "v1  FLANGE",
+    "v0  CYLINDER"
+   ]
+  },
+  {
+   "id": "S66",
+   "beat": 6,
+   "anchor": "a bigger taper steers",
+   "tool": "motion-canvas",
+   "visual": "Bargain seesaw (vocab 8): two chalk bars on a fulcrum, labelled CURVES and SPEED; a taper slider moves a chalk weight up; the beam tilts to CURVES. No arrows, no colour. 'BIGGER TAPER: TIGHTER CURVES' tag.",
+   "changes": [
+    "seesaw draws on 'a bigger taper'",
+    "tilt on 'tighter curves'",
+    "'WITHOUT THE FLANGE' tag on 'without the flange touching'"
+   ],
+   "text": [
+    "CURVES",
+    "SPEED",
+    "BIGGER TAPER"
+   ],
+   "facts": [
+    "4.1"
+   ],
+   "clock_start": 4.0,
+   "clock_end": 4.0,
+   "static_s": 2.0,
+   "start": 339.11,
+   "end": 343.51,
+   "duration": 4.4,
+   "cues": [
+    0.3,
+    1.59,
+    2.45
+   ],
+   "words": "a bigger taper steers round tighter curves without the flange touching",
+   "change_every_s": 1.5,
+   "chapter": "v4 compromise",
+   "tags": [
+    "v4  COMPROMISE",
+    "v3  MATHS",
+    "v2  CONE",
+    "v1  FLANGE",
+    "v0  CYLINDER"
+   ]
+  },
+  {
+   "id": "S67",
+   "beat": 6,
+   "anchor": "but it's less stable at speed",
+   "tool": "motion-canvas",
+   "visual": "Same seesaw: the SPEED end lifts and 'LESS STABLE AT SPEED' types on.",
+   "changes": [
+    "SPEED end lifts on 'less stable'",
+    "label on 'at speed'"
+   ],
+   "text": [
+    "LESS STABLE AT SPEED"
+   ],
+   "facts": [
+    "4.1"
+   ],
+   "clock_start": 4.0,
+   "clock_end": 4.0,
+   "static_s": 1.5,
+   "start": 343.51,
+   "end": 346.01,
+   "duration": 2.5,
+   "cues": [
+    0.41,
+    0.99
+   ],
+   "words": "but it's less stable at speed",
+   "change_every_s": 1.2,
+   "chapter": "v4 compromise",
+   "tags": [
+    "v4  COMPROMISE",
+    "v3  MATHS",
+    "v2  CONE",
+    "v1  FLANGE",
+    "v0  CYLINDER"
+   ]
+  },
+  {
+   "id": "S68",
+   "beat": 6,
+   "anchor": "a smaller taper is stable",
+   "tool": "motion-canvas",
+   "visual": "The slider moves down; the beam tilts to SPEED. Label 'SMALLER TAPER: STABLE'. On 'needs the flange sooner' a small flange tag lights at the CURVES end: 'FLANGE SOONER'.",
+   "changes": [
+    "slider moves on 'a smaller taper'",
+    "beam tilts on 'stable at speed'",
+    "'FLANGE SOONER' on 'needs the flange sooner'"
+   ],
+   "text": [
+    "SMALLER TAPER: STABLE",
+    "FLANGE SOONER"
+   ],
+   "facts": [
+    "4.1"
+   ],
+   "clock_start": 4.0,
+   "clock_end": 4.0,
+   "static_s": 3.2,
+   "start": 346.01,
+   "end": 352.19,
+   "duration": 6.18,
+   "cues": [
+    0.3,
+    0.3,
+    3.01
+   ],
+   "words": "a smaller taper is stable at speed but needs the flange sooner in a curve",
+   "change_every_s": 2.1,
+   "chapter": "v4 compromise",
+   "tags": [
+    "v4  COMPROMISE",
+    "v3  MATHS",
+    "v2  CONE",
+    "v1  FLANGE",
+    "v0  CYLINDER"
+   ]
+  },
+  {
+   "id": "S69",
+   "beat": 6,
+   "anchor": "more taper makes hunting worse",
+   "tool": "motion-canvas",
+   "visual": "Title card: 'MORE TAPER = MORE HUNTING' (4 words) with the seesaw hairlined small in the corner.",
+   "changes": [
+    "title on 'more taper'",
+    "'HUNTING' bold on 'hunting worse'"
+   ],
+   "text": [
+    "MORE TAPER",
+    "WORSE HUNTING"
+   ],
+   "facts": [
+    "3.5"
+   ],
+   "clock_start": 4.0,
+   "clock_end": 4.0,
+   "static_s": 1.3,
+   "start": 352.19,
+   "end": 354.57,
+   "duration": 2.38,
+   "cues": [
+    0.3,
+    1.03
+   ],
+   "words": "more taper makes hunting worse",
+   "change_every_s": 1.2,
+   "chapter": "v4 compromise",
+   "tags": [
+    "v4  COMPROMISE",
+    "v3  MATHS",
+    "v2  CONE",
+    "v1  FLANGE",
+    "v0  CYLINDER"
+   ]
+  },
+  {
+   "id": "S70",
+   "beat": 6,
+   "anchor": "it raises the forces that cause it",
+   "tool": "motion-canvas",
+   "visual": "Two chalk bar columns appear: 'FORCES' rises to a taller bar as 'MORE TAPER' ticks up.",
+   "changes": [
+    "columns draw on 'it raises the forces'",
+    "bar rises on 'that cause it'"
+   ],
+   "text": [
+    "FORCES: UP"
+   ],
+   "facts": [
+    "3.5"
+   ],
+   "clock_start": 4.0,
+   "clock_end": 4.0,
+   "static_s": 0.9,
+   "start": 354.57,
+   "end": 356.71,
+   "duration": 2.14,
+   "cues": [
+    0.3,
+    1.25
+   ],
+   "words": "it raises the forces that cause it",
+   "change_every_s": 1.1,
+   "chapter": "v4 compromise",
+   "tags": [
+    "v4  COMPROMISE",
+    "v3  MATHS",
+    "v2  CONE",
+    "v1  FLANGE",
+    "v0  CYLINDER"
+   ]
+  },
+  {
+   "id": "S71",
+   "beat": 6,
+   "anchor": "and it lowers the speed",
+   "tool": "motion-canvas",
+   "visual": "A second bar 'SPEED WHERE HUNTING STARTS' drops while the forces bar stays tall. A muted dashed outline marks where it was.",
+   "changes": [
+    "bar drops on 'it lowers the speed'",
+    "ghost outline on 'at which hunting starts'"
+   ],
+   "text": [
+    "START SPEED: DOWN"
+   ],
+   "facts": [
+    "3.5"
+   ],
+   "clock_start": 4.0,
+   "clock_end": 4.0,
+   "static_s": 2.5,
+   "start": 356.71,
+   "end": 360.73,
+   "duration": 4.02,
+   "cues": [
+    0.47,
+    1.53
+   ],
+   "words": "and it lowers the speed at which hunting starts",
+   "change_every_s": 2.0,
+   "chapter": "v4 compromise",
+   "tags": [
+    "v4  COMPROMISE",
+    "v3  MATHS",
+    "v2  CONE",
+    "v1  FLANGE",
+    "v0  CYLINDER"
+   ]
+  },
+  {
+   "id": "S72",
+   "beat": 6,
+   "anchor": "a h wickens",
+   "tool": "motion-canvas",
+   "visual": "Name card, no portrait: 'WICKENS' at 88 px, 'ran research at British Railways' beneath in 34 px mono.",
+   "changes": [
+    "name on 'wickens'",
+    "role on 'who ran research at british railways'"
+   ],
+   "text": [
+    "WICKENS",
+    "ran research at British Railways"
+   ],
+   "facts": [
+    "4.1",
+    "role: PASS"
+   ],
+   "clock_start": 4.0,
+   "clock_end": 4.0,
+   "static_s": 2.3,
+   "start": 360.73,
+   "end": 364.35,
+   "duration": 3.62,
+   "cues": [
+    0.39,
+    1.31
+   ],
+   "words": "a h wickens who ran research at british railways",
+   "change_every_s": 1.8,
+   "chapter": "v4 compromise",
+   "tags": [
+    "v4  COMPROMISE",
+    "v3  MATHS",
+    "v2  CONE",
+    "v1  FLANGE",
+    "v0  CYLINDER"
+   ]
+  },
+  {
+   "id": "S73",
+   "beat": 6,
+   "anchor": "calls this the fundamental conflict",
+   "tool": "motion-canvas",
+   "visual": "Text card: 'THE FUNDAMENTAL CONFLICT' with 'STABILITY' and 'CURVING' on either side of a thin chalk line.",
+   "changes": [
+    "title on 'the fundamental conflict'",
+    "words on 'stability and curving'"
+   ],
+   "text": [
+    "THE FUNDAMENTAL CONFLICT",
+    "STABILITY",
+    "CURVING"
+   ],
+   "facts": [
+    "4.1"
+   ],
+   "clock_start": 4.0,
+   "clock_end": 4.0,
+   "static_s": 2.5,
+   "start": 364.35,
+   "end": 369.63,
+   "duration": 5.28,
+   "cues": [
+    0.67,
+    2.79
+   ],
+   "words": "calls this the fundamental conflict between stability and curving",
+   "change_every_s": 2.6,
+   "chapter": "v4 compromise",
+   "tags": [
+    "v4  COMPROMISE",
+    "v3  MATHS",
+    "v2  CONE",
+    "v1  FLANGE",
+    "v0  CYLINDER"
+   ]
+  },
+  {
+   "id": "S74",
+   "beat": 6,
+   "anchor": "some high-speed lines use one in forty",
+   "tool": "motion-canvas",
+   "visual": "Taper scale (new): a chalk number line from steep to shallow with a '1 IN 20' marker and a '1 IN 40' marker. 'HALF THE TAPER' tag.",
+   "changes": [
+    "scale draws on 'some high-speed lines'",
+    "'1 IN 40' marker on 'one in forty'",
+    "'HALF THE TAPER' on 'half the taper'"
+   ],
+   "text": [
+    "1 IN 20",
+    "1 IN 40",
+    "HALF THE TAPER"
+   ],
+   "facts": [
+    "4.3"
+   ],
+   "clock_start": 4.0,
+   "clock_end": 4.0,
+   "static_s": 2.0,
+   "start": 369.63,
+   "end": 373.85,
+   "duration": 4.22,
+   "cues": [
+    0.3,
+    1.49,
+    3.49
+   ],
+   "words": "some high speed lines use one in forty instead half the taper",
+   "change_every_s": 1.4,
+   "chapter": "v4 compromise",
+   "tags": [
+    "v4  COMPROMISE",
+    "v3  MATHS",
+    "v2  CONE",
+    "v1  FLANGE",
+    "v0  CYLINDER"
+   ]
+  },
+  {
+   "id": "S75",
+   "beat": 6,
+   "anchor": "japan tested shinkansen cars",
+   "tool": "motion-canvas",
+   "visual": "Number card: 'SHINKANSEN' (title), '240 KM/H' at 52 px mono. Tag 'TESTED'.",
+   "changes": [
+    "title on 'shinkansen cars'",
+    "'240 KM/H' on 'two hundred and forty kilometers an hour'"
+   ],
+   "text": [
+    "SHINKANSEN",
+    "240 KM/H"
+   ],
+   "facts": [
+    "4.3"
+   ],
+   "clock_start": 4.0,
+   "clock_end": 4.0,
+   "static_s": 2.7,
+   "start": 373.85,
+   "end": 380.11,
+   "duration": 6.26,
+   "cues": [
+    1.99,
+    3.54
+   ],
+   "words": "japan tested shinkansen cars at two hundred and forty kilometers an hour",
+   "change_every_s": 3.1,
+   "chapter": "v4 compromise",
+   "tags": [
+    "v4  COMPROMISE",
+    "v3  MATHS",
+    "v2  CONE",
+    "v1  FLANGE",
+    "v0  CYLINDER"
+   ]
+  },
+  {
+   "id": "S76",
+   "beat": 6,
+   "anchor": "on wheels with a one in forty taper",
+   "tool": "motion-canvas",
+   "visual": "Cone cross-section with the shallower 1 IN 40 slope next to a `muted` ghost of the 1 IN 20 wedge. Tag NOT TO SCALE.",
+   "changes": [
+    "shallow wedge on 'a one in forty taper'",
+    "ghost on 'wheels'"
+   ],
+   "text": [
+    "1 IN 40",
+    "NOT TO SCALE"
+   ],
+   "facts": [
+    "4.3"
+   ],
+   "clock_start": 4.0,
+   "clock_end": 4.0,
+   "static_s": 2.4,
+   "start": 380.11,
+   "end": 383.87,
+   "duration": 3.76,
+   "cues": [
+    1.31,
+    0.33
+   ],
+   "words": "on wheels with a one in forty taper",
+   "change_every_s": 1.9,
+   "chapter": "v4 compromise",
+   "tags": [
+    "v4  COMPROMISE",
+    "v3  MATHS",
+    "v2  CONE",
+    "v1  FLANGE",
+    "v0  CYLINDER"
+   ]
+  },
+  {
+   "id": "S77",
+   "beat": 6,
+   "anchor": "the frame that holds the wheels",
+   "tool": "motion-canvas",
+   "visual": "Plan view of a bogie frame: a chalk rectangle holding two wheelsets, label 'THE FRAME'. Locator inset.",
+   "changes": [
+    "frame draws on 'the frame that holds the wheels'",
+    "label on 'built to help too'"
+   ],
+   "text": [
+    "THE FRAME"
+   ],
+   "facts": [
+    "4.4"
+   ],
+   "clock_start": 4.0,
+   "clock_end": 4.0,
+   "static_s": 1.9,
+   "start": 383.87,
+   "end": 387.55,
+   "duration": 3.68,
+   "cues": [
+    0.3,
+    2.21
+   ],
+   "words": "the frame that holds the wheels is built to help too",
+   "change_every_s": 1.8,
+   "chapter": "v4 compromise",
+   "tags": [
+    "v4  COMPROMISE",
+    "v3  MATHS",
+    "v2  CONE",
+    "v1  FLANGE",
+    "v0  CYLINDER"
+   ]
+  },
+  {
+   "id": "S78",
+   "beat": 6,
+   "anchor": "it raises the speed where hunting starts",
+   "tool": "motion-canvas",
+   "visual": "The 'START SPEED' bar from S71 is redrawn from the muted ghost, now rising above its old level, tagged 'THE FRAME HELPS'.",
+   "changes": [
+    "bar rises on 'raises the speed'",
+    "label on 'where hunting starts'"
+   ],
+   "text": [
+    "THE FRAME HELPS"
+   ],
+   "facts": [
+    "4.4"
+   ],
+   "clock_start": 4.0,
+   "clock_end": 4.0,
+   "static_s": 2.2,
+   "start": 387.55,
+   "end": 390.95,
+   "duration": 3.4,
+   "cues": [
+    0.3,
+    1.23
+   ],
+   "words": "it raises the speed where hunting starts",
+   "change_every_s": 1.7,
+   "chapter": "v4 compromise",
+   "tags": [
+    "v4  COMPROMISE",
+    "v3  MATHS",
+    "v2  CONE",
+    "v1  FLANGE",
+    "v0  CYLINDER"
+   ]
+  },
+  {
+   "id": "S79",
+   "beat": 6,
+   "anchor": "known issues whatever taper you choose",
+   "tool": "motion-canvas",
+   "visual": "A stamped row under the v4 tag: 'WHATEVER YOU CHOOSE:' then 'THE WHEEL WON'T KEEP IT' (two lines).",
+   "changes": [
+    "row on 'whatever taper you choose'",
+    "row on 'won't keep it'"
+   ],
+   "text": [
+    "WHATEVER TAPER YOU CHOOSE",
+    "THE WHEEL WON'T KEEP IT"
+   ],
+   "facts": [
+    "5.1"
+   ],
+   "clock_start": 4.0,
+   "clock_end": 4.0,
+   "static_s": 1.9,
+   "start": 390.95,
+   "end": 395.87,
+   "duration": 4.92,
+   "cues": [
+    1.37,
+    3.29
+   ],
+   "words": "known issues whatever taper you choose the wheel won't keep it",
+   "change_every_s": 2.5,
+   "chapter": "v4 compromise",
+   "tags": [
+    "v4  COMPROMISE",
+    "v3  MATHS",
+    "v2  CONE",
+    "v1  FLANGE",
+    "v0  CYLINDER"
+   ]
+  },
+  {
+   "id": "S80",
+   "beat": 7,
+   "anchor": "a pure cone doesn't stay a cone",
+   "tool": "motion-canvas",
+   "visual": "CHANGELOG CARD v5. Title 'v5  PROFILE'. Rows: 'YEARS  1937, 2020', 'FIXED  designed to wear in', 'KNOWN ISSUES  no single worn shape'. v4's 'the tread wears' struck through.",
+   "changes": [
+    "title on 'a pure cone'",
+    "YEARS row on 'doesn't'",
+    "FIXED row on 'stay'",
+    "KNOWN ISSUES on 'a cone'"
+   ],
+   "text": [
+    "v5  PROFILE",
+    "YEARS  1937, 2020",
+    "FIXED  designed to wear in",
+    "KNOWN ISSUES  no single worn shape"
+   ],
+   "facts": [
+    "5.1"
+   ],
+   "card": true,
+   "clock_start": 5.0,
+   "clock_end": 5.0,
+   "static_s": 1.4,
+   "start": 395.87,
+   "end": 399.01,
+   "duration": 3.14,
+   "cues": [
+    0.3,
+    0.95,
+    1.49,
+    1.75
+   ],
+   "words": "a pure cone doesn't stay a cone",
+   "change_every_s": 0.8,
+   "chapter": "v5 profile",
+   "tags": [
+    "v5  PROFILE",
+    "v4  COMPROMISE",
+    "v3  MATHS",
+    "v2  CONE",
+    "v1  FLANGE",
+    "v0  CYLINDER"
+   ]
+  },
+  {
+   "id": "S81",
+   "beat": 7,
+   "anchor": "the tread wears quickly",
+   "tool": "motion-canvas",
+   "visual": "Wear morph (vocab 9): a new tread profile in `muted`, the worn profile drawn over it in chalk, morphing across four stages over the scene; the hollow stays chalk, never orange. Tag 'WORN IN SERVICE'.",
+   "changes": [
+    "stage one on 'the tread wears'",
+    "stage three on 'settles into'",
+    "'HOLLOW' label on 'a hollow shape'"
+   ],
+   "text": [
+    "HOLLOW"
+   ],
+   "facts": [
+    "5.1"
+   ],
+   "clock_start": 5.0,
+   "clock_end": 5.0,
+   "static_s": 1.8,
+   "start": 399.01,
+   "end": 403.63,
+   "duration": 4.62,
+   "cues": [
+    0.3,
+    2.15,
+    2.87
+   ],
+   "words": "the tread wears quickly and settles into a hollow shape",
+   "change_every_s": 1.5,
+   "chapter": "v5 profile",
+   "tags": [
+    "v5  PROFILE",
+    "v4  COMPROMISE",
+    "v3  MATHS",
+    "v2  CONE",
+    "v1  FLANGE",
+    "v0  CYLINDER"
+   ]
+  },
+  {
+   "id": "S82",
+   "beat": 7,
+   "anchor": "a worn wheel steers differently",
+   "tool": "motion-canvas",
+   "visual": "The new (muted) and worn (chalk) profiles side by side on rails, labelled 'NEW' and 'WORN', with 'STEERS DIFFERENTLY' beneath.",
+   "changes": [
+    "profiles draw on 'a worn wheel'",
+    "label on 'steers differently'"
+   ],
+   "text": [
+    "NEW",
+    "WORN",
+    "STEERS DIFFERENTLY"
+   ],
+   "facts": [
+    "5.1"
+   ],
+   "clock_start": 5.0,
+   "clock_end": 5.0,
+   "static_s": 2.2,
+   "start": 403.63,
+   "end": 406.91,
+   "duration": 3.28,
+   "cues": [
+    0.3,
+    1.05
+   ],
+   "words": "a worn wheel steers differently",
+   "change_every_s": 1.6,
+   "chapter": "v5 profile",
+   "tags": [
+    "v5  PROFILE",
+    "v4  COMPROMISE",
+    "v3  MATHS",
+    "v2  CONE",
+    "v1  FLANGE",
+    "v0  CYLINDER"
+   ]
+  },
+  {
+   "id": "S83",
+   "beat": 7,
+   "anchor": "a hollow tread can act like",
+   "tool": "motion-canvas",
+   "visual": "The worn profile with a chalk tangent line at the contact showing a steeper slope than the muted 1 IN 20 line; 'LIKE A STEEPER CONE' and 'HUNTING STARTS LOWER' (a short speed ruler tick that drops).",
+   "changes": [
+    "tangent on 'a hollow tread'",
+    "label on 'a much steeper cone'",
+    "tick drops on 'hunting starts at a lower speed'"
+   ],
+   "text": [
+    "LIKE A STEEPER CONE",
+    "HUNTING STARTS LOWER"
+   ],
+   "facts": [
+    "5.1"
+   ],
+   "clock_start": 5.0,
+   "clock_end": 5.0,
+   "static_s": 3.0,
+   "start": 406.91,
+   "end": 413.11,
+   "duration": 6.2,
+   "cues": [
+    0.3,
+    1.53,
+    3.23
+   ],
+   "words": "a hollow tread can act like a much steeper cone so hunting starts at a lower speed",
+   "change_every_s": 2.1,
+   "chapter": "v5 profile",
+   "tags": [
+    "v5  PROFILE",
+    "v4  COMPROMISE",
+    "v3  MATHS",
+    "v2  CONE",
+    "v1  FLANGE",
+    "v0  CYLINDER"
+   ]
+  },
+  {
+   "id": "S84",
+   "beat": 7,
+   "anchor": "so in nineteen thirty-seven",
+   "tool": "motion-canvas",
+   "visual": "The timeline extends to a dot at 1937 with '1937' in 34 px mono.",
+   "changes": [
+    "dot on 'nineteen thirty-seven'"
+   ],
+   "text": [
+    "1937"
+   ],
+   "facts": [
+    "5.2"
+   ],
+   "clock_start": 5.0,
+   "clock_end": 5.0,
+   "static_s": 1.4,
+   "start": 413.11,
+   "end": 415.21,
+   "duration": 2.1,
+   "cues": [
+    0.71
+   ],
+   "words": "so in nineteen thirty seven",
+   "change_every_s": 2.1,
+   "chapter": "v5 profile",
+   "tags": [
+    "v5  PROFILE",
+    "v4  COMPROMISE",
+    "v3  MATHS",
+    "v2  CONE",
+    "v1  FLANGE",
+    "v0  CYLINDER"
+   ]
+  },
+  {
+   "id": "S85",
+   "beat": 7,
+   "anchor": "a german engineering professor named heumann",
+   "tool": "motion-canvas",
+   "visual": "Name card, no portrait: 'HEUMANN' at 88 px, 'German engineering professor' and '1937' beneath.",
+   "changes": [
+    "name on 'heumann'",
+    "role on 'a german engineering professor'"
+   ],
+   "text": [
+    "HEUMANN",
+    "German engineering professor",
+    "1937"
+   ],
+   "facts": [
+    "5.2",
+    "role: FIX wording"
+   ],
+   "clock_start": 5.0,
+   "clock_end": 5.0,
+   "static_s": 3.6,
+   "start": 415.21,
+   "end": 420.93,
+   "duration": 5.72,
+   "cues": [
+    2.11,
+    0.3
+   ],
+   "words": "a german engineering professor named heumann suggested something strange",
+   "change_every_s": 2.9,
+   "chapter": "v5 profile",
+   "tags": [
+    "v5  PROFILE",
+    "v4  COMPROMISE",
+    "v3  MATHS",
+    "v2  CONE",
+    "v1  FLANGE",
+    "v0  CYLINDER"
+   ]
+  },
+  {
+   "id": "S86",
+   "beat": 7,
+   "anchor": "don't build pure cones",
+   "tool": "motion-canvas",
+   "visual": "A chalk cone profile is crossed out in `muted`; to its right a worn-looking profile draws in chalk. Text 'CLOSE TO THE FULLY WORN SHAPE' types on.",
+   "changes": [
+    "cone crossed on 'don't build pure cones'",
+    "worn profile on 'build something close to the fully worn shape'"
+   ],
+   "text": [
+    "CLOSE TO THE FULLY WORN SHAPE"
+   ],
+   "facts": [
+    "5.2"
+   ],
+   "clock_start": 5.0,
+   "clock_end": 5.0,
+   "static_s": 3.3,
+   "start": 420.93,
+   "end": 426.55,
+   "duration": 5.62,
+   "cues": [
+    0.3,
+    2.33
+   ],
+   "words": "don't build pure cones he said build something close to the fully worn shape",
+   "change_every_s": 2.8,
+   "chapter": "v5 profile",
+   "tags": [
+    "v5  PROFILE",
+    "v4  COMPROMISE",
+    "v3  MATHS",
+    "v2  CONE",
+    "v1  FLANGE",
+    "v0  CYLINDER"
+   ]
+  },
+  {
+   "id": "S87",
+   "beat": 7,
+   "anchor": "design the wheel to look like an old one",
+   "tool": "motion-canvas",
+   "visual": "Heumann's idea (vocab 9): the 'designed to look worn' outline draws first in `muted`, labelled 'LOOKS OLD'. A new wheel hairline sits beneath it.",
+   "changes": [
+    "muted outline on 'design the wheel'",
+    "label on 'like an old one'"
+   ],
+   "text": [
+    "LOOKS OLD"
+   ],
+   "facts": [
+    "5.2"
+   ],
+   "clock_start": 5.0,
+   "clock_end": 5.0,
+   "static_s": 1.3,
+   "start": 426.55,
+   "end": 429.09,
+   "duration": 2.54,
+   "cues": [
+    0.3,
+    1.63
+   ],
+   "words": "design the wheel to look like an old one",
+   "change_every_s": 1.3,
+   "chapter": "v5 profile",
+   "tags": [
+    "v5  PROFILE",
+    "v4  COMPROMISE",
+    "v3  MATHS",
+    "v2  CONE",
+    "v1  FLANGE",
+    "v0  CYLINDER"
+   ]
+  },
+  {
+   "id": "S88",
+   "beat": 7,
+   "anchor": "the main freight wheel in north america",
+   "tool": "motion-canvas",
+   "visual": "Text card: 'AAR2A' at 88 px, 'main freight wheel, North America' beneath in 34 px mono.",
+   "changes": [
+    "'AAR2A' on 'is called the aar2a'",
+    "descriptor on 'the main freight wheel'"
+   ],
+   "text": [
+    "AAR2A",
+    "main freight wheel, North America"
+   ],
+   "facts": [
+    "5.2"
+   ],
+   "clock_start": 5.0,
+   "clock_end": 5.0,
+   "static_s": 3.0,
+   "start": 429.09,
+   "end": 435.07,
+   "duration": 5.98,
+   "cues": [
+    3.03,
+    0.3
+   ],
+   "words": "the main freight wheel in north america is called the aar2a",
+   "change_every_s": 3.0,
+   "chapter": "v5 profile",
+   "tags": [
+    "v5  PROFILE",
+    "v4  COMPROMISE",
+    "v3  MATHS",
+    "v2  CONE",
+    "v1  FLANGE",
+    "v0  CYLINDER"
+   ]
+  },
+  {
+   "id": "S89",
+   "beat": 7,
+   "anchor": "it's been the standard since january",
+   "tool": "motion-canvas",
+   "visual": "The timeline extends to a final dot at 2020; 'STANDARD SINCE JANUARY 2020' types on beneath.",
+   "changes": [
+    "dot on 'twenty twenty'",
+    "text on 'the standard since january'"
+   ],
+   "text": [
+    "2020",
+    "STANDARD SINCE JANUARY 2020"
+   ],
+   "facts": [
+    "5.2"
+   ],
+   "clock_start": 5.0,
+   "clock_end": 5.0,
+   "static_s": 2.1,
+   "start": 435.07,
+   "end": 439.03,
+   "duration": 3.96,
+   "cues": [
+    2.4,
+    0.33
+   ],
+   "words": "it's been the standard since january twenty twenty",
+   "change_every_s": 2.0,
+   "chapter": "v5 profile",
+   "tags": [
+    "v5  PROFILE",
+    "v4  COMPROMISE",
+    "v3  MATHS",
+    "v2  CONE",
+    "v1  FLANGE",
+    "v0  CYLINDER"
+   ]
+  },
+  {
+   "id": "S90",
+   "beat": 7,
+   "anchor": "its designers started from wheels",
+   "tool": "motion-canvas",
+   "visual": "Worn rail and worn wheel profiles drawn in `muted` first, labelled 'STARTED FROM WORN'; on 'in service' the AAR2A outline snaps over the muted ghost in chalk (the end-of-v5 snap moment).",
+   "changes": [
+    "muted worn profiles on 'wheels and rails that had already worn'",
+    "AAR2A outline snaps on 'in service'"
+   ],
+   "text": [
+    "STARTED FROM WORN"
+   ],
+   "facts": [
+    "5.2"
+   ],
+   "clock_start": 5.0,
+   "clock_end": 5.0,
+   "static_s": 2.5,
+   "start": 439.03,
+   "end": 444.91,
+   "duration": 5.88,
+   "cues": [
+    1.79,
+    4.25
+   ],
+   "words": "its designers started from wheels and rails that had already worn in service",
+   "change_every_s": 2.9,
+   "chapter": "v5 profile",
+   "tags": [
+    "v5  PROFILE",
+    "v4  COMPROMISE",
+    "v3  MATHS",
+    "v2  CONE",
+    "v1  FLANGE",
+    "v0  CYLINDER"
+   ]
+  },
+  {
+   "id": "S91",
+   "beat": 7,
+   "anchor": "in service tests it wore its tread",
+   "tool": "motion-canvas",
+   "visual": "Number card: two bars, 'AAR1B' (full length, muted) and 'AAR2A' (about 60 percent, chalk), '40% LESS TREAD WEAR' at 52 px mono, qualifier 'IN SERVICE TESTS'.",
+   "changes": [
+    "bars draw on 'in service tests'",
+    "shorter bar on 'about forty percent less'",
+    "'AAR1B' label on 'the older aar1b'"
+   ],
+   "text": [
+    "40% LESS TREAD WEAR",
+    "AAR1B",
+    "AAR2A"
+   ],
+   "facts": [
+    "5.3"
+   ],
+   "clock_start": 5.0,
+   "clock_end": 5.0,
+   "static_s": 2.5,
+   "start": 444.91,
+   "end": 451.79,
+   "duration": 6.88,
+   "cues": [
+    0.3,
+    2.33,
+    4.35
+   ],
+   "words": "in service tests it wore its tread about forty percent less than the older aar1b",
+   "change_every_s": 2.3,
+   "chapter": "v5 profile",
+   "tags": [
+    "v5  PROFILE",
+    "v4  COMPROMISE",
+    "v3  MATHS",
+    "v2  CONE",
+    "v1  FLANGE",
+    "v0  CYLINDER"
+   ]
+  },
+  {
+   "id": "S92",
+   "beat": 7,
+   "anchor": "and it spreads the wear",
+   "tool": "motion-canvas",
+   "visual": "Profile with tick marks showing wear spread evenly across flange and tread (chalk ticks along both), label 'WEAR SPREAD EVENLY'. No colour.",
+   "changes": [
+    "ticks on 'spreads the wear more evenly'",
+    "labels on 'flange and tread'"
+   ],
+   "text": [
+    "WEAR SPREAD EVENLY"
+   ],
+   "facts": [
+    "5.3"
+   ],
+   "clock_start": 5.0,
+   "clock_end": 5.0,
+   "static_s": 2.3,
+   "start": 451.79,
+   "end": 456.47,
+   "duration": 4.68,
+   "cues": [
+    0.61,
+    2.91
+   ],
+   "words": "and it spreads the wear more evenly across flange and tread",
+   "change_every_s": 2.3,
+   "chapter": "v5 profile",
+   "tags": [
+    "v5  PROFILE",
+    "v4  COMPROMISE",
+    "v3  MATHS",
+    "v2  CONE",
+    "v1  FLANGE",
+    "v0  CYLINDER"
+   ]
+  },
+  {
+   "id": "S93",
+   "beat": 7,
+   "anchor": "worn wheel shapes are often similar",
+   "tool": "motion-canvas",
+   "visual": "Several worn outlines overlaid in `muted`, clustered closely: 'OFTEN SIMILAR'. On 'don't converge' they separate into three slightly different shapes: 'NO SINGLE SHAPE'.",
+   "changes": [
+    "outlines overlay on 'often similar'",
+    "spread on 'don't converge'",
+    "label on 'across fleets'"
+   ],
+   "text": [
+    "OFTEN SIMILAR",
+    "NO SINGLE SHAPE"
+   ],
+   "facts": [
+    "5.5"
+   ],
+   "clock_start": 5.0,
+   "clock_end": 5.0,
+   "static_s": 2.2,
+   "start": 456.47,
+   "end": 463.75,
+   "duration": 7.28,
+   "cues": [
+    1.75,
+    3.23,
+    5.05
+   ],
+   "words": "worn wheel shapes are often similar but they don't converge on a single shape across fleets",
+   "change_every_s": 2.4,
+   "chapter": "v5 profile",
+   "tags": [
+    "v5  PROFILE",
+    "v4  COMPROMISE",
+    "v3  MATHS",
+    "v2  CONE",
+    "v1  FLANGE",
+    "v0  CYLINDER"
+   ]
+  },
+  {
+   "id": "S94",
+   "beat": 7,
+   "anchor": "known issues the bargain is never closed",
+   "tool": "motion-canvas",
+   "visual": "Stamped row under the v5 tag: 'THE BARGAIN IS NEVER CLOSED', the word 'CLOSED' with a small chalk open-box (no colour). Soft hold.",
+   "changes": [
+    "row on 'the bargain'",
+    "open box on 'never closed'"
+   ],
+   "text": [
+    "THE BARGAIN IS NEVER CLOSED"
+   ],
+   "facts": [
+    "4.1",
+    "5.5"
+   ],
+   "clock_start": 5.0,
+   "clock_end": 5.0,
+   "static_s": 1.9,
+   "start": 463.75,
+   "end": 467.29,
+   "duration": 3.54,
+   "cues": [
+    0.99,
+    1.69
+   ],
+   "words": "known issues the bargain is never closed",
+   "change_every_s": 1.8,
+   "chapter": "v5 profile",
+   "tags": [
+    "v5  PROFILE",
+    "v4  COMPROMISE",
+    "v3  MATHS",
+    "v2  CONE",
+    "v1  FLANGE",
+    "v0  CYLINDER"
+   ]
+  },
+  {
+   "id": "S95",
+   "beat": 8,
+   "anchor": "that's the patch history",
+   "tool": "motion-canvas",
+   "visual": "CHANGELOG CARD: 'TRAIN WHEEL, RELEASE NOTES' (Archivo 88 px). The six tags stack down the side, one per row, in chalk.",
+   "changes": [
+    "title on 'patch'",
+    "tags stack on 'history'"
+   ],
+   "text": [
+    "TRAIN WHEEL, RELEASE NOTES"
+   ],
+   "facts": [
+    "none"
+   ],
+   "card": true,
+   "clock_start": 5.0,
+   "clock_end": 5.0,
+   "static_s": 1.6,
+   "start": 467.29,
+   "end": 469.71,
+   "duration": 2.42,
+   "cues": [
+    0.51,
+    0.79
+   ],
+   "words": "that's the patch history",
+   "change_every_s": 1.2,
+   "chapter": "close",
+   "tags": [
+    "v5  PROFILE",
+    "v4  COMPROMISE",
+    "v3  MATHS",
+    "v2  CONE",
+    "v1  FLANGE",
+    "v0  CYLINDER"
+   ]
+  },
+  {
+   "id": "S96",
+   "beat": 8,
+   "anchor": "a cone sloping about one in twenty",
+   "tool": "motion-canvas",
+   "visual": "Plan view of a gentle curve with a chalk wheelset glyph shifted slightly (SHIFT SHOWN 50x) and the tag '1 IN 20'. Muted ghost on the centreline.",
+   "changes": [
+    "curve draws on 'a cone'",
+    "'1 IN 20' on 'one in twenty'",
+    "wheelset shifts on 'steers a loaded train'"
+   ],
+   "text": [
+    "1 IN 20",
+    "SHIFT SHOWN 50x"
+   ],
+   "facts": [
+    "2.2",
+    "4.2"
+   ],
+   "clock_start": 5.0,
+   "clock_end": 5.0,
+   "static_s": 3.5,
+   "start": 469.71,
+   "end": 475.55,
+   "duration": 5.84,
+   "cues": [
+    0.3,
+    1.35,
+    2.29
+   ],
+   "words": "a cone sloping about one in twenty steers a loaded train round a bend",
+   "change_every_s": 1.9,
+   "chapter": "close",
+   "tags": [
+    "v5  PROFILE",
+    "v4  COMPROMISE",
+    "v3  MATHS",
+    "v2  CONE",
+    "v1  FLANGE",
+    "v0  CYLINDER"
+   ]
+  },
+  {
+   "id": "S97",
+   "beat": 8,
+   "anchor": "no sensor no motor no computer",
+   "tool": "motion-canvas",
+   "visual": "Three words type on and strike through one at a time: 'SENSOR', 'MOTOR', 'COMPUTER' (a text echo of the opening, with the third word new).",
+   "changes": [
+    "SENSOR on 'no sensor'",
+    "MOTOR on 'no motor'",
+    "COMPUTER on 'no computer'"
+   ],
+   "text": [
+    "SENSOR",
+    "MOTOR",
+    "COMPUTER"
+   ],
+   "facts": [
+    "2.2"
+   ],
+   "clock_start": 5.0,
+   "clock_end": 5.0,
+   "static_s": 1.8,
+   "start": 475.55,
+   "end": 479.41,
+   "duration": 3.86,
+   "cues": [
+    0.3,
+    1.17,
+    2.11
+   ],
+   "words": "no sensor no motor no computer",
+   "change_every_s": 1.3,
+   "chapter": "close",
+   "tags": [
+    "v5  PROFILE",
+    "v4  COMPROMISE",
+    "v3  MATHS",
+    "v2  CONE",
+    "v1  FLANGE",
+    "v0  CYLINDER"
+   ]
+  },
+  {
+   "id": "S98",
+   "beat": 8,
+   "anchor": "the cone steers the train",
+   "tool": "motion-canvas",
+   "visual": "Rows type on one at a time: 'THE CONE STEERS THE TRAIN', 'THE CONE IS ALSO THE PROBLEM', 'THE PRICE: A WEAVE THAT GROWS WITH SPEED'.",
+   "changes": [
+    "row one on 'the cone steers the train'",
+    "row two on 'the cone is also the problem'",
+    "row three on 'the price is a weave'"
+   ],
+   "text": [
+    "THE CONE STEERS THE TRAIN",
+    "THE CONE IS ALSO THE PROBLEM",
+    "THE PRICE: A WEAVE THAT GROWS WITH SPEED"
+   ],
+   "facts": [
+    "3.1",
+    "3.4"
+   ],
+   "clock_start": 5.0,
+   "clock_end": 5.0,
+   "static_s": 4.2,
+   "start": 479.41,
+   "end": 487.31,
+   "duration": 7.9,
+   "cues": [
+    0.3,
+    2.11,
+    3.67
+   ],
+   "words": "the cone steers the train the cone is also the problem the price is a weave that grows with speed",
+   "change_every_s": 2.6,
+   "chapter": "close",
+   "tags": [
+    "v5  PROFILE",
+    "v4  COMPROMISE",
+    "v3  MATHS",
+    "v2  CONE",
+    "v1  FLANGE",
+    "v0  CYLINDER"
+   ]
+  },
+  {
+   "id": "S99",
+   "beat": 8,
+   "anchor": "steeper you can take tighter bends",
+   "tool": "motion-canvas",
+   "visual": "Two lines: 'STEEPER: TIGHTER BENDS' and 'SHALLOWER: FASTER' with the cone wedge drawn steep above and shallow below.",
+   "changes": [
+    "line one on 'steeper you can take tighter bends'",
+    "line two on 'shallower you can go faster'"
+   ],
+   "text": [
+    "STEEPER: TIGHTER BENDS",
+    "SHALLOWER: FASTER"
+   ],
+   "facts": [
+    "4.1"
+   ],
+   "clock_start": 5.0,
+   "clock_end": 5.0,
+   "static_s": 2.6,
+   "start": 487.31,
+   "end": 492.13,
+   "duration": 4.82,
+   "cues": [
+    0.3,
+    2.21
+   ],
+   "words": "steeper you can take tighter bends shallower you can go faster",
+   "change_every_s": 2.4,
+   "chapter": "close",
+   "tags": [
+    "v5  PROFILE",
+    "v4  COMPROMISE",
+    "v3  MATHS",
+    "v2  CONE",
+    "v1  FLANGE",
+    "v0  CYLINDER"
+   ]
+  },
+  {
+   "id": "S100",
+   "beat": 8,
+   "anchor": "a better wheel isn't the sharp new cone",
+   "tool": "motion-canvas",
+   "visual": "The six-version stack (drawn in S95) lights the v5 row in `emphasis` while 'v2  CONE' dims; the words 'DESIGNED TO LOOK WORN' type under v5.",
+   "changes": [
+    "v5 row emphasised on 'a better wheel'",
+    "text on 'designed to look worn'"
+   ],
+   "text": [
+    "DESIGNED TO LOOK WORN"
+   ],
+   "facts": [
+    "5.2"
+   ],
+   "clock_start": 5.0,
+   "clock_end": 5.0,
+   "static_s": 3.2,
+   "start": 492.13,
+   "end": 497.67,
+   "duration": 5.54,
+   "cues": [
+    0.3,
+    3.5
+   ],
+   "words": "a better wheel isn't the sharp new cone it's one designed to look worn",
+   "change_every_s": 2.8,
+   "chapter": "close",
+   "tags": [
+    "v5  PROFILE",
+    "v4  COMPROMISE",
+    "v3  MATHS",
+    "v2  CONE",
+    "v1  FLANGE",
+    "v0  CYLINDER"
+   ]
+  },
+  {
+   "id": "S101",
+   "beat": 8,
+   "anchor": "and the lip you thought was holding",
+   "tool": "motion-canvas",
+   "visual": "Frozen last frame of HERO H1 (the curve plan, flange gap visible, no heat, thin chalk rail contact) with a 2D overlay: the word BACKUP appears in emphasis weight (the only emphasised word), the rest of the frame at `structure`. Hold.",
+   "changes": [
+    "lip glow on 'the lip you thought'",
+    "BACKUP on 'it's the backup'"
+   ],
+   "text": [
+    "BACKUP"
+   ],
+   "facts": [
+    "2.4"
+   ],
+   "under": "H1",
+   "clock_start": 5.0,
+   "clock_end": 5.0,
+   "static_s": 2.6,
+   "start": 497.67,
+   "end": 502.57,
+   "duration": 4.9,
+   "cues": [
+    0.35,
+    2.97
+   ],
+   "words": "and the lip you thought was holding the train on it's the backup",
+   "change_every_s": 2.5,
+   "chapter": "close",
+   "tags": [
+    "v5  PROFILE",
+    "v4  COMPROMISE",
+    "v3  MATHS",
+    "v2  CONE",
+    "v1  FLANGE",
+    "v0  CYLINDER"
+   ]
+  },
+  {
+   "id": "S102",
+   "beat": 8,
+   "anchor": "that's the wheel under a train",
+   "tool": "motion-canvas",
+   "visual": "Chalk wordmark lockup 'Designed Otherwise' reveals on the title words; the wheel glyph from S00a sits above it.",
+   "changes": [
+    "wheel glyph on 'that's the wheel under a train'",
+    "wordmark on 'designed otherwise'"
+   ],
+   "text": [
+    "Designed Otherwise"
+   ],
+   "facts": [],
+   "clock_start": 5.0,
+   "clock_end": 5.0,
+   "static_s": 2.1,
+   "start": 502.57,
+   "end": 506.83,
+   "duration": 4.26,
+   "cues": [
+    0.3,
+    2.19
+   ],
+   "words": "that's the wheel under a train designed otherwise",
+   "change_every_s": 2.1,
+   "chapter": "close",
+   "tags": [
+    "v5  PROFILE",
+    "v4  COMPROMISE",
+    "v3  MATHS",
+    "v2  CONE",
+    "v1  FLANGE",
+    "v0  CYLINDER"
+   ]
+  },
+  {
+   "id": "S103",
+   "beat": 8,
+   "anchor": "next time on designed otherwise",
+   "tool": "motion-canvas",
+   "visual": "End-screen space: the wordmark holds with the chalk frame; two empty chalk boxes for the end-screen elements. Last frame holds 1.5 s past the last word.",
+   "changes": [
+    "boxes appear on 'next time'"
+   ],
+   "text": [
+    "Designed Otherwise"
+   ],
+   "facts": [],
+   "clock_start": 5.0,
+   "clock_end": 5.0,
+   "static_s": 3.5,
+   "start": 506.83,
+   "end": 510.64,
+   "duration": 3.81,
+   "cues": [
+    0.3
+   ],
+   "words": "next time on designed otherwise",
+   "change_every_s": 3.8,
+   "chapter": "close",
+   "tags": [
+    "v5  PROFILE",
+    "v4  COMPROMISE",
+    "v3  MATHS",
+    "v2  CONE",
+    "v1  FLANGE",
+    "v0  CYLINDER"
+   ]
+  }
+ ]
+}

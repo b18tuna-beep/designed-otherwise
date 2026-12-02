@@ -64,12 +64,16 @@ def card(s, path, deg, mode, show_clock):
     d = ImageDraw.Draw(img)
     d.rectangle([96, 96, W - 96, H - 96], outline=TOK["grid"], width=2)
     hero = s["tool"] == "blender"
-    head = f"{s['id']}   {s['tool'].upper()}" + (f"   HERO CLIP: {s.get('clip')}" if hero else "") + f"   {s['start']:.1f}–{s['end']:.1f} s"
+    head = (f"{s['id']}   {s['tool'].upper()}" + (f"   HERO {s.get('clip')} {s.get('window', '')}" if hero else "")
+            + (f"   OVER FROZEN {s['under']}" if s.get("under") and not hero else "") + (f"   CARD" if s.get("card") else "") + f"   {s['start']:.1f}–{s['end']:.1f} s")
     d.text((120, 120), head, font=mono(30), fill=TOK["muted"])
     d.text((120, 160), s.get("chapter", ""), font=mono(26), fill=TOK["grid"] if False else TOK["muted"])
     y = 330
     for line in (s["text"] or ["(no on-screen text)"])[:4]:
-        d.text((120, y), line, font=disp(72), fill=TOK["chalk"] if s["text"] else TOK["muted"])
+        size = 72
+        while size > 36 and d.textlength(line, font=disp(size)) > W - 2 * 120 - (460 if "tags" not in s else 0):
+            size -= 4  # shrink long rows to fit the frame
+        d.text((120, y), line, font=disp(size), fill=TOK["chalk"] if s["text"] else TOK["muted"])
         y += 96
     if hero:
         d.rectangle([120, 560, 1250, 760], outline=TOK["grid"], width=3)
@@ -79,6 +83,12 @@ def card(s, path, deg, mode, show_clock):
     cues = "   ".join(f"{c:.1f}s {ch.split(' on ')[0][:34]}" for c, ch in zip(s["cues"], s["changes"]))
     d.multiline_text((120, 960), "\n".join(textwrap.wrap("changes: " + cues, 150)[:2]), font=mono(20), fill=TOK["chalk"], spacing=4)
     clock_dial(d, deg, mode, show_clock)
+    if s.get("tags") and not s.get("card"):
+        # P6: corner tag stack, newest first in chalk, earlier versions beneath in muted (inside the 96 px margin)
+        ty = 104
+        for k, tag in enumerate(s["tags"]):
+            d.text((W - 120, ty), tag, font=mono(34), fill=TOK["chalk"] if k == 0 else TOK["muted"], anchor="ra")
+            ty += 44
     img.save(path)
 
 
@@ -87,10 +97,10 @@ def main():
     sc = json.load(open(os.path.join(ROOT, "episodes", ep, "scenes", "scenes.json")))["scenes"]
     for sub in ("stills", "heroes", "overlays"):
         os.makedirs(os.path.join(out, sub), exist_ok=True)
-    clock_in = next(i for i, s in enumerate(sc) if s["id"] == "S00g")
+    clock_in = next((i for i, s in enumerate(sc) if s["id"] == "S00g"), len(sc))  # P5 only: P6 has a version-tag stack instead
     n_ov = 0
     for i, s in enumerate(sc):
-        show = i >= clock_in
+        show = i >= clock_in and "tags" not in s  # P6 scenes carry a tag stack, not the clock
         deg = (s["clock_start"] + s["clock_end"]) / 2 if s.get("clock_start") is not None else 0
         mode = "stopped" if s.get("chapter") == "clock stopped" and s["id"] not in ("S67",) else "run"
         png = os.path.join(out, "stills", f"{s['id']}.png")
