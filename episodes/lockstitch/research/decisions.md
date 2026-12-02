@@ -15,3 +15,8 @@
 - **Not found:** a source explaining thread-tension imbalance (stitch pulled to one side) for the "same on both sides" beat. Beat 3 therefore rests on definitions and one patent background; the checker or a later pass should find a textbook or manufacturer troubleshooting page. Also not found: Wilson's birth and death years; the case name of Howe v. Singer.
 - **Wikipedia** was only used to surface search leads, never as a source.
 - **Not researched:** shuttle vs hook speed comparison, modern bobbin geometry and speeds, zigzag and other stitch types, Thimonnier's riots, Jones/Madersperger, Grover and Baker double-loop stitch, Lerow and Blodgett patent specifics.
+
+## Fact check outcomes (2026-12-02, independent checker)
+- Cut from script: 1.5 Chapman, 3.4 chain-stitch mechanics, 4.5 Hunt's daughter, 5.5 "bungling device", 7.6 Howe's $2 million. "Thread never passes fully through" is cut (see fact-check.md).
+- Settled with two sources: pool fee $15 to $7 in 1860 (Howe $5 to $1); pool ended 1877; Howe's patent 1867; nine pooled patents; Howe returned in 1849; Hunt 1796 to 1859; Wilson 1824 to 1888. Hunt's machine year stays "early 1830s".
+- Chronology fix: Howe came home in 1849, before Singer's machine existed.
