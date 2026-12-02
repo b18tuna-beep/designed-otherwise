@@ -155,7 +155,8 @@ def build_h1():
         real.place(x, y, th, -drift, spin)
         ghost.place(x, y, th, 0.0, spin)
         push = 1.0 - 0.08 * p
-        place_camera(cam, (3.0, 2.6, 0.0), 43.0 * push, 78.0, 0.0, 100.0)
+        fx = 0.55 * x + 1.2
+        place_camera(cam, (fx, 0.55 * y + 0.2, 0.0), 29.0 * push, 78.0, 0.0, 100.0)
     return update
 
 
@@ -192,7 +193,7 @@ def build_h2():
         trace.data.vertices.foreach_set("co", V.reshape(-1))
         trace.data.update()
         # locked camera, then a slow pull back (max 8 percent) so the pattern grows
-        place_camera(cam, (0.0, 0.0, 0.0), 38.0 * (1.0 + 0.08 * max(0.0, (p - 0.25) / 0.75)), 82.0, 0.0, 100.0)
+        place_camera(cam, (x - 2.2, 0.0, 0.0), 29.0 * (1.0 + 0.08 * max(0.0, (p - 0.25) / 0.75)), 82.0, 0.0, 100.0)
     return update
 
 
@@ -200,7 +201,7 @@ def build_h2():
 def build_h3():
     xs = np.arange(-6, 6.01, 0.25)
     ribbon("rail", [(x, RAIL_IN - INNER + RAIL_W / 2) for x in xs], RAIL_W / 2, RAIL_H, DIM)
-    dm = Mat("wheel3", mixhex(T["grid"], T["muted"], 0.55), alt=T["chalk"])
+    dm = Mat("wheel3", mixhex(T["grid"], T["muted"], 0.7), alt=T["chalk"])
     pivot = empty("piv", (0, 0, ZC))
     spin = empty("spin")
     spin.parent = pivot
@@ -232,7 +233,7 @@ def build_h3():
         PATCH.set(emit=6.0 * lit)
         dm.set(mix=0.0)
         ell.hide_render = lit < 0.02
-        place_camera(cam, (0.0, 0.25, 0.22), 6.2 * (1.0 - 0.08 * p), 17.0, 150.0, 100.0)
+        place_camera(cam, (0.0, 0.3, 0.42), 7.6 * (1.0 - 0.08 * p), 15.0, 150.0, 100.0)
     return update
 
 
