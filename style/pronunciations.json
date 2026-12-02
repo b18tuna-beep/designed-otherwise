@@ -1,5 +1,5 @@
 {
- "_note": "Kokoro (misaki) phoneme overrides, applied at synthesis only; the word check still uses the plain script. British phoneme set: Q = əʊ, A = eɪ, I = aɪ. Secondary stress on 'tane' keeps isobutane from drifting toward 'isobutene'. Békésy: Hungarian BAY-kay-shee (é = eɪ, s = ʃ). prestin: PRES-tin; the light second stress keeps it from collapsing to 'Preston'. braccia: Italian BRAH-cha (historical length unit). Joly: John Joly, JOH-lee (not 'Jolie'). Bramah: Joseph Bramah, BRAH-muh. Beau de Rochas: Alphonse Beau de Rochas, French, boh duh rosh-AH. P6: Klingel KLING-el; Redtenbacher REHD-ten-bah-ker (German ch approximated as k); Heumann HOY-man; Shinkansen shin-KAHN-sen; AAR2A / AAR1B spelled out as separate words, 'A A R two A' / 'A A R one B' (spaces between the letter sounds so they do not run together). Stephenson STEE-ven-son (George Stephenson, not 'Steffensen'); Wickens WIK-enz.",
+ "_note": "Kokoro (misaki) phoneme overrides, applied at synthesis only; the word check still uses the plain script. British phoneme set: Q = əʊ, A = eɪ, I = aɪ. Secondary stress on 'tane' keeps isobutane from drifting toward 'isobutene'. Békésy: Hungarian BAY-kay-shee (é = eɪ, s = ʃ). prestin: PRES-tin; the light second stress keeps it from collapsing to 'Preston'. braccia: Italian BRAH-cha (historical length unit). Joly: John Joly, JOH-lee (not 'Jolie'). Bramah: Joseph Bramah, BRAH-muh. Beau de Rochas: Alphonse Beau de Rochas, French, boh duh rosh-AH. P6: Klingel KLING-el; Redtenbacher REHD-ten-bah-ker (German ch approximated as k); Heumann HOY-man; Shinkansen shin-KAHN-sen; AAR2A / AAR1B spelled out as separate words, 'A A R two A' / 'A A R one B' (spaces between the letter sounds so they do not run together). Stephenson STEE-ven-son (George Stephenson, not 'Steffensen'); Wickens WIK-enz. P8: intercalation in-ter-kuh-LAY-shun; Goodenough GOOD-en-uff; Whittingham WIT-ing-um; Yoshino yo-SHEE-no (Akira Yoshino); Michel Armand mee-SHEL ar-MAHN (French); Asahi Kasei AH-sah-hee KAH-say; disulfide dye-SUL-fide.",
  "isobutane": "ˌIsQbjˈuːtˌAn",
  "Békésy": "bˈAkAʃi",
  "prestin": "pɹˈɛsˌtɪn",
@@ -17,5 +17,14 @@
  "AAR2A": "ˈA ˈA ˈɑː tˈuː ˈA",
  "AAR1B": "ˈA ˈA ˈɑː wˈʌn bˈiː",
  "Stephenson": "stˈiːvənsən",
- "Wickens": "wˈɪkənz"
+ "Wickens": "wˈɪkənz",
+ "intercalation": "ɪntˌɜːkəlˈAʃən",
+ "Goodenough": "ɡˈʊdənˌʌf",
+ "Whittingham": "wˈɪtɪŋəm",
+ "Yoshino": "jɔʃˈiːnQ",
+ "Armand": "ɑːmˈɒn",
+ "Michel": "mɪʃˈɛl",
+ "Asahi": "ɑːsˈɑːhi",
+ "Kasei": "kˈɑːsˌA",
+ "disulfide": "dIsˈʌlfId"
 }
