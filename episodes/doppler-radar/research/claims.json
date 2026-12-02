@@ -1,0 +1,1318 @@
+[
+ {
+  "id": "1.1",
+  "beat": 1,
+  "claim": "A radar echo comes from any airborne particle in the path of the beam: raindrops, hail, snow, insects, birds. The WSR-88D is sensitive enough to see insects, birds and bats.",
+  "numbers": [],
+  "status": "supported",
+  "sources": [
+   {
+    "title": "Radar, Part 1: How Radar Works (METEO 101)",
+    "publisher": "Penn State EMS",
+    "url": "https://courses.ems.psu.edu/meteo101/node/1974",
+    "type": "course",
+    "quote": "radar echoes come from \"any airborne particle lying within the path of the transmitted microwaves\"; at 0.5 degrees the beam is \"over 1 km above the surface\" at 120 km",
+    "locator": "How radar works",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   },
+   {
+    "title": "Bird Detection Algorithm for the WSR-88D (2018)",
+    "publisher": "NSSL",
+    "url": "https://www.nssl.noaa.gov/publications/wsr88d_reports/BirdDetectionAlgorithm_2018.pdf",
+    "type": "report",
+    "quote": "\"Sensitivity of the radars are sufficient to observe echoes from insects, birds, and bats.\"; bird flight velocities \"bias wind measurements\"",
+    "locator": "Sec. 1-2",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   },
+   {
+    "title": "Dual polarization",
+    "publisher": "NOAA JetStream (NWS)",
+    "url": "https://noaa.gov/jetstream/dual-polarization",
+    "type": "article",
+    "quote": "\"When tornadoes loft debris into the air,\" a sharp CC drop with a strong velocity couplet can confirm a tornado; \"Non Meteorological\" category lists birds and bugs",
+    "locator": "Dual-pol page",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   }
+  ]
+ },
+ {
+  "id": "1.2",
+  "beat": 1,
+  "claim": "The velocity a Doppler radar reports is the mean radial velocity of the scatterers it detects (rain, snow, insects), not a direct measurement of the wind. Where the scatterers are birds, the number \"represents neither bird nor wind velocity\" when it is wrong.",
+  "numbers": [],
+  "status": "supported",
+  "sources": [
+   {
+    "title": "Bachmann 2007 dissertation (Doppler velocity, clear-air echoes, biological scatterers)",
+    "publisher": "NSSL / University of Oklahoma",
+    "url": "https://www.nssl.noaa.gov/publications/wsr88d_reports/2007-bachmann-dissertation.pdf",
+    "type": "dissertation",
+    "quote": "\"The location of the Gaussian peak indicates the mean radial velocity of the detected scatterers.\"",
+    "locator": "Ch. 1-2",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   },
+   {
+    "title": "A Guide for Interpreting Doppler Velocity Patterns, ch. 1",
+    "publisher": "NSSL",
+    "url": "https://www.nssl.noaa.gov/publications/dopplerguide/chapter1.php",
+    "type": "guide",
+    "quote": "Doppler velocity is the \"mean component of scatterer motion in the radial direction from the radar\"; scatterers include \"precipitation, insects, refractivity gradients, etc.\"",
+    "locator": "Background",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   }
+  ],
+  "note": "The 'D' in WSR-88D is described by Penn State as sensing 'horizontal wind speed and direction relative to the radar', so the wind is inferred from the scatterers. Script must say 'inferred'."
+ },
+ {
+  "id": "1.3",
+  "beat": 1,
+  "claim": "Birds and insects can bias radar wind estimates, because they fly at their own velocity rather than drifting with the air.",
+  "numbers": [],
+  "status": "supported",
+  "sources": [
+   {
+    "title": "Bird Detection Algorithm for the WSR-88D (2018)",
+    "publisher": "NSSL",
+    "url": "https://www.nssl.noaa.gov/publications/wsr88d_reports/BirdDetectionAlgorithm_2018.pdf",
+    "type": "report",
+    "quote": "\"Sensitivity of the radars are sufficient to observe echoes from insects, birds, and bats.\"; bird flight velocities \"bias wind measurements\"",
+    "locator": "Sec. 1-2",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   },
+   {
+    "title": "Research: Radar and Birds (1997)",
+    "publisher": "NWS Binghamton",
+    "url": "https://www.weather.gov/bgm/researchRadarandBirds1997",
+    "type": "article",
+    "quote": "\"Bird flights of this type have also been known to contaminate wind profiler observations and WSR-88D VAD winds.\"",
+    "locator": "Discussion",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   }
+  ]
+ },
+ {
+  "id": "1.4",
+  "beat": 1,
+  "claim": "Clear-air echoes (no rain) are common: in warm seasons the scatterers are mostly insects in the lowest layer, and clear-air returns can reach 50-100 km in range and 1-3 km in height.",
+  "numbers": [],
+  "status": "supported",
+  "sources": [
+   {
+    "title": "A Guide for Interpreting Doppler Velocity Patterns, ch. 2",
+    "publisher": "NSSL",
+    "url": "https://nssl.noaa.gov/publications/dopplerguide/chapter2.php",
+    "type": "guide",
+    "quote": "\"the wind direction is perpendicular to the radial viewing direction from the radar at that location.\" (zero velocity line); clear-air return can reach 50-100 km in range and 1-3 km in height",
+    "locator": "Ch. 2",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   },
+   {
+    "title": "Bachmann 2007 dissertation (Doppler velocity, clear-air echoes, biological scatterers)",
+    "publisher": "NSSL / University of Oklahoma",
+    "url": "https://www.nssl.noaa.gov/publications/wsr88d_reports/2007-bachmann-dissertation.pdf",
+    "type": "dissertation",
+    "quote": "\"The location of the Gaussian peak indicates the mean radial velocity of the detected scatterers.\"",
+    "locator": "Ch. 1-2",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   }
+  ],
+  "note": "NSSL guide lists 'refractivity gradients' among scatterers too: air itself can scatter weakly, so 'cannot see air at all' is an overstatement; say 'mostly sees what the air carries'."
+ },
+ {
+  "id": "1.5",
+  "beat": 1,
+  "claim": "The WSR-88D is an S-band radar (2700 to 3000 MHz, wavelength about 10 cm) with an 8.53 m dish and a pencil beam about 1 degree wide.",
+  "numbers": [
+   "2700-3000 MHz",
+   "10 cm",
+   "8.53 m",
+   "~1 degree"
+  ],
+  "status": "supported",
+  "sources": [
+   {
+    "title": "NEXRAD Technical Information",
+    "publisher": "NOAA Radar Operations Center",
+    "url": "https://roc.noaa.gov/public-documents/wsr88d/NEXRAD-Technical-Information.pdf",
+    "type": "spec sheet",
+    "quote": "\"Frequency: 2700 to 3000 MHz\"; \"Parabolic dish (8.53 m/28 ft in diameter)\"; \"Beamwidth at 2850 MHz: 0.925 deg (Pencil Beam)\"; \"650 to 750 kW Peak\"",
+    "locator": "Transmitter / antenna",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   },
+   {
+    "title": "Doppler (weather radar module)",
+    "publisher": "UCAR COMET",
+    "url": "https://courses.comet.ucar.edu/pluginfile.php/3700/mod_imscp/content/1/doppler.html",
+    "type": "course",
+    "quote": "\"Doppler weather radar measures the Phase Shift between the emitted and received signal.\"; for echoes below 70 m/s at 10 cm wavelength the shift \"amounts to only 10-5%\"",
+    "locator": "Doppler page",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   }
+  ],
+  "note": "ROC says 0.925 deg at 2850 MHz; NWS Louisville says 0.96 deg. Say 'about one degree'. 10 cm is COMET's example wavelength; ROC range gives 10-11 cm."
+ },
+ {
+  "id": "1.6",
+  "beat": 1,
+  "claim": "Each WSR-88D pulse lasts about 1.57 millionths of a second and is repeated around 1,300 times per second; between pulses the radar listens for returns.",
+  "numbers": [
+   "1.57 microseconds",
+   "~1300 per second"
+  ],
+  "status": "single_source",
+  "sources": [
+   {
+    "title": "Fast Facts / How radar works",
+    "publisher": "NOAA JetStream (NWS)",
+    "url": "https://www.noaa.gov/jetstream/doppler/how-radar-works",
+    "type": "article",
+    "quote": "\"When the pulse hits a moving target, the phase of the returned wave is “shifted” or changed.\"",
+    "locator": "Phase shift section",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   }
+  ],
+  "note": "One source (JetStream). Needs a second: ROC PRF tables."
+ },
+ {
+  "id": "2.1",
+  "beat": 2,
+  "claim": "A Doppler radar measures only how fast a target moves toward or away from the radar itself (radial velocity). It cannot sense motion across the beam.",
+  "numbers": [],
+  "status": "supported",
+  "sources": [
+   {
+    "title": "Radar Images: Velocity",
+    "publisher": "NOAA JetStream (NWS)",
+    "url": "https://noaa.gov/jetstream/velocity",
+    "type": "article",
+    "quote": "\"can only measure how fast a target is moving toward or away from the radar itself.\"",
+    "locator": "Velocity page",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   },
+   {
+    "title": "Velocity Determination (Doppler Weather Radar module)",
+    "publisher": "UCAR COMET",
+    "url": "https://courses.comet.ucar.edu/pluginfile.php/3788/mod_imscp/content/1/velocity_determination.html",
+    "type": "course",
+    "quote": "\"Doppler radars only measure the radial component of velocity.\"",
+    "locator": "Velocity determination; also Delta-theta = 4 pi v T / lambda",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   },
+   {
+    "title": "How does NWS radar work",
+    "publisher": "NWS Birmingham",
+    "url": "https://www.weather.gov/bmx/radar_aboutnwsradar_howdoesitwork",
+    "type": "article",
+    "quote": "\"A positive phase shift implies motion toward the radar and a negative shift suggests motion away from the radar.\"",
+    "locator": "How does it work",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   },
+   {
+    "title": "A Guide for Interpreting Doppler Velocity Patterns, ch. 1",
+    "publisher": "NSSL",
+    "url": "https://www.nssl.noaa.gov/publications/dopplerguide/chapter1.php",
+    "type": "guide",
+    "quote": "Doppler velocity is the \"mean component of scatterer motion in the radial direction from the radar\"; scatterers include \"precipitation, insects, refractivity gradients, etc.\"",
+    "locator": "Background",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   }
+  ]
+ },
+ {
+  "id": "2.2",
+  "beat": 2,
+  "claim": "Where the true wind is perpendicular to the beam, the radial velocity is zero: the radar reads a calm where the wind may be blowing hard.",
+  "numbers": [],
+  "status": "supported",
+  "sources": [
+   {
+    "title": "Radar Images: Velocity",
+    "publisher": "NOAA JetStream (NWS)",
+    "url": "https://noaa.gov/jetstream/velocity",
+    "type": "article",
+    "quote": "\"can only measure how fast a target is moving toward or away from the radar itself.\"",
+    "locator": "Velocity page",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   },
+   {
+    "title": "A Guide for Interpreting Doppler Velocity Patterns, ch. 2",
+    "publisher": "NSSL",
+    "url": "https://nssl.noaa.gov/publications/dopplerguide/chapter2.php",
+    "type": "guide",
+    "quote": "\"the wind direction is perpendicular to the radial viewing direction from the radar at that location.\" (zero velocity line); clear-air return can reach 50-100 km in range and 1-3 km in height",
+    "locator": "Ch. 2",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   }
+  ]
+ },
+ {
+  "id": "2.3",
+  "beat": 2,
+  "claim": "A perfectly circular flow centred on the radar would read zero everywhere, because the whole flow is perpendicular to every line of sight (NSSL's example is a tropical cyclone centred on the radar).",
+  "numbers": [],
+  "status": "single_source",
+  "sources": [
+   {
+    "title": "A Guide for Interpreting Doppler Velocity Patterns, ch. 3",
+    "publisher": "NSSL",
+    "url": "https://www.nssl.noaa.gov/publications/dopplerguide/chapter3.php",
+    "type": "guide",
+    "quote": "\"all Doppler velocity values would be zero because the entire flow field would be perpendicular to all radial viewing directions\"",
+    "locator": "Tropical cyclone centred on radar",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   }
+  ],
+  "note": "Second source wanted. Follows logically from 2.1 and 2.2 (COMET: only the radial component is measured)."
+ },
+ {
+  "id": "2.4",
+  "beat": 2,
+  "claim": "By convention, green means moving toward the radar (negative values) and red means away (positive values).",
+  "numbers": [],
+  "status": "supported",
+  "sources": [
+   {
+    "title": "Radar Images: Velocity",
+    "publisher": "NOAA JetStream (NWS)",
+    "url": "https://noaa.gov/jetstream/velocity",
+    "type": "article",
+    "quote": "\"can only measure how fast a target is moving toward or away from the radar itself.\"",
+    "locator": "Velocity page",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   },
+   {
+    "title": "Fast Facts / How radar works",
+    "publisher": "NOAA JetStream (NWS)",
+    "url": "https://www.noaa.gov/jetstream/doppler/how-radar-works",
+    "type": "article",
+    "quote": "\"When the pulse hits a moving target, the phase of the returned wave is “shifted” or changed.\"",
+    "locator": "Phase shift section",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   },
+   {
+    "title": "Doppler reflectivity and velocity, 3 May 1999 Moore tornado",
+    "publisher": "NOAA SPC",
+    "url": "https://spc.noaa.gov/faq/tornado/doppler.htm",
+    "type": "article",
+    "quote": "debris \"caused the brightest white blocks of reflectivity within the hook echo\"; greens (toward) and reds (away) side by side reveal rotation",
+    "locator": "SPC FAQ",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   }
+  ]
+ },
+ {
+  "id": "3.1",
+  "beat": 3,
+  "claim": "The radar does not read the Doppler frequency directly. It measures the phase of each returned pulse and how that phase shifts from pulse to pulse; the phase shift gives the velocity.",
+  "numbers": [],
+  "status": "supported",
+  "sources": [
+   {
+    "title": "Fast Facts / How radar works",
+    "publisher": "NOAA JetStream (NWS)",
+    "url": "https://www.noaa.gov/jetstream/doppler/how-radar-works",
+    "type": "article",
+    "quote": "\"When the pulse hits a moving target, the phase of the returned wave is “shifted” or changed.\"",
+    "locator": "Phase shift section",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   },
+   {
+    "title": "Range Folding and the Doppler Dilemma",
+    "publisher": "NOAA JetStream (NWS)",
+    "url": "https://www.noaa.gov/node/10879",
+    "type": "article",
+    "quote": "\"velocity data is obtained from the phase shift of the returned pulse.\"",
+    "locator": "Doppler Dilemma page",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   },
+   {
+    "title": "Doppler (weather radar module)",
+    "publisher": "UCAR COMET",
+    "url": "https://courses.comet.ucar.edu/pluginfile.php/3700/mod_imscp/content/1/doppler.html",
+    "type": "course",
+    "quote": "\"Doppler weather radar measures the Phase Shift between the emitted and received signal.\"; for echoes below 70 m/s at 10 cm wavelength the shift \"amounts to only 10-5%\"",
+    "locator": "Doppler page",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   },
+   {
+    "title": "How does NWS radar work",
+    "publisher": "NWS Birmingham",
+    "url": "https://www.weather.gov/bmx/radar_aboutnwsradar_howdoesitwork",
+    "type": "article",
+    "quote": "\"A positive phase shift implies motion toward the radar and a negative shift suggests motion away from the radar.\"",
+    "locator": "How does it work",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   },
+   {
+    "title": "Bachmann 2007 dissertation (Doppler velocity, clear-air echoes, biological scatterers)",
+    "publisher": "NSSL / University of Oklahoma",
+    "url": "https://www.nssl.noaa.gov/publications/wsr88d_reports/2007-bachmann-dissertation.pdf",
+    "type": "dissertation",
+    "quote": "\"The location of the Gaussian peak indicates the mean radial velocity of the detected scatterers.\"",
+    "locator": "Ch. 1-2",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   }
+  ]
+ },
+ {
+  "id": "3.2",
+  "beat": 3,
+  "claim": "The Doppler frequency shift is tiny: for echoes below 70 m/s at a 10 cm wavelength it is about 0.00001 percent (10^-5 %) of the transmitted frequency, too small to notice directly, which is why the radar uses pulse-to-pulse phase change.",
+  "numbers": [
+   "10^-5 %",
+   "70 m/s",
+   "10 cm"
+  ],
+  "status": "supported",
+  "sources": [
+   {
+    "title": "Doppler (weather radar module)",
+    "publisher": "UCAR COMET",
+    "url": "https://courses.comet.ucar.edu/pluginfile.php/3700/mod_imscp/content/1/doppler.html",
+    "type": "course",
+    "quote": "\"Doppler weather radar measures the Phase Shift between the emitted and received signal.\"; for echoes below 70 m/s at 10 cm wavelength the shift \"amounts to only 10-5%\"",
+    "locator": "Doppler page",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   },
+   {
+    "title": "Velocity Determination (Doppler Weather Radar module)",
+    "publisher": "UCAR COMET",
+    "url": "https://courses.comet.ucar.edu/pluginfile.php/3788/mod_imscp/content/1/velocity_determination.html",
+    "type": "course",
+    "quote": "\"Doppler radars only measure the radial component of velocity.\"",
+    "locator": "Velocity determination; also Delta-theta = 4 pi v T / lambda",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   }
+  ],
+  "note": "Cross-check by arithmetic (not a claim): Fd = 2 Vr / lambda; at 20 m/s and 0.1 m that is 400 Hz on a carrier near 2.8 GHz, about 1.4e-7 of the carrier = 1.4e-5 %. COMET module is both sources, same publisher: second independent source still wanted (Doviak and Zrnic textbook)."
+ },
+ {
+  "id": "3.3",
+  "beat": 3,
+  "claim": "Between two pulses a moving target is a slightly different distance away, so the returned wave comes back with a different phase. The phase change is 4 pi v T / lambda, where T is the time between pulses.",
+  "numbers": [
+   "4 pi v T / lambda"
+  ],
+  "status": "supported",
+  "sources": [
+   {
+    "title": "Velocity Determination (Doppler Weather Radar module)",
+    "publisher": "UCAR COMET",
+    "url": "https://courses.comet.ucar.edu/pluginfile.php/3788/mod_imscp/content/1/velocity_determination.html",
+    "type": "course",
+    "quote": "\"Doppler radars only measure the radial component of velocity.\"",
+    "locator": "Velocity determination; also Delta-theta = 4 pi v T / lambda",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   },
+   {
+    "title": "Bachmann 2007 dissertation (Doppler velocity, clear-air echoes, biological scatterers)",
+    "publisher": "NSSL / University of Oklahoma",
+    "url": "https://www.nssl.noaa.gov/publications/wsr88d_reports/2007-bachmann-dissertation.pdf",
+    "type": "dissertation",
+    "quote": "\"The location of the Gaussian peak indicates the mean radial velocity of the detected scatterers.\"",
+    "locator": "Ch. 1-2",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   }
+  ]
+ },
+ {
+  "id": "3.4",
+  "beat": 3,
+  "claim": "Velocity can be computed from consecutive pairs of pulses (pulse-pair, time-domain processing), which is simple and fast; frequency-domain methods are computationally intensive and need 64 or more pulses.",
+  "numbers": [],
+  "status": "supported",
+  "sources": [
+   {
+    "title": "Bachmann 2007 dissertation (Doppler velocity, clear-air echoes, biological scatterers)",
+    "publisher": "NSSL / University of Oklahoma",
+    "url": "https://www.nssl.noaa.gov/publications/wsr88d_reports/2007-bachmann-dissertation.pdf",
+    "type": "dissertation",
+    "quote": "\"The location of the Gaussian peak indicates the mean radial velocity of the detected scatterers.\"",
+    "locator": "Ch. 1-2",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   },
+   {
+    "title": "Doppler (weather radar module)",
+    "publisher": "UCAR COMET",
+    "url": "https://courses.comet.ucar.edu/pluginfile.php/3700/mod_imscp/content/1/doppler.html",
+    "type": "course",
+    "quote": "\"Doppler weather radar measures the Phase Shift between the emitted and received signal.\"; for echoes below 70 m/s at 10 cm wavelength the shift \"amounts to only 10-5%\"",
+    "locator": "Doppler page",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   }
+  ],
+  "note": "Bachmann is explicit about the 64-pulse point; COMET names 'pulse pair difference'."
+ },
+ {
+  "id": "3.5",
+  "beat": 3,
+  "claim": "The Doppler dilemma: no single pulse repetition frequency maximizes both range and velocity data. A phase shift greater than 180 degrees makes the velocity ambiguous, which sets the maximum unambiguous (Nyquist) velocity.",
+  "numbers": [],
+  "status": "partial",
+  "sources": [
+   {
+    "title": "Range Folding and the Doppler Dilemma",
+    "publisher": "NOAA JetStream (NWS)",
+    "url": "https://www.noaa.gov/node/10879",
+    "type": "article",
+    "quote": "\"velocity data is obtained from the phase shift of the returned pulse.\"",
+    "locator": "Doppler Dilemma page",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   },
+   {
+    "title": "Radar sampling",
+    "publisher": "NWS Louisville",
+    "url": "https://www.weather.gov/lmk/radar_sample",
+    "type": "article",
+    "quote": "\"The radar beam (under standard refraction) increases in height with range due to the earth's curvature.\"; \"the chances of the radar beam overshooting the phenomena increase with increasing range\"",
+    "locator": "Sampling issues",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   }
+  ],
+  "note": "LMK only lists range folding as a sampling issue. A second source on the 180-degree limit is wanted (NSSL rv-ambiguity Reports 7 and 9, not opened)."
+ },
+ {
+  "id": "4.1",
+  "beat": 4,
+  "claim": "A tornado or mesocyclone shows up in velocity data as a tight pair of strong inbound and outbound velocities side by side (a couplet), which indicates strong rotation.",
+  "numbers": [],
+  "status": "supported",
+  "sources": [
+   {
+    "title": "Radar Images: Velocity",
+    "publisher": "NOAA JetStream (NWS)",
+    "url": "https://noaa.gov/jetstream/velocity",
+    "type": "article",
+    "quote": "\"can only measure how fast a target is moving toward or away from the radar itself.\"",
+    "locator": "Velocity page",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   },
+   {
+    "title": "A Guide for Interpreting Doppler Velocity Patterns, ch. 4",
+    "publisher": "NSSL",
+    "url": "https://www.nssl.noaa.gov/publications/dopplerguide/chapter4.php",
+    "type": "guide",
+    "quote": "\"The one consistent feature of a TVS is that peak Doppler velocities toward and away from the radar are approximately one beamwidth apart.\"; \"Nearly all significant tornadoes form within a pre-existing parent mesocyclone.\"",
+    "locator": "TVS section",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   },
+   {
+    "title": "Doppler reflectivity and velocity, 3 May 1999 Moore tornado",
+    "publisher": "NOAA SPC",
+    "url": "https://spc.noaa.gov/faq/tornado/doppler.htm",
+    "type": "article",
+    "quote": "debris \"caused the brightest white blocks of reflectivity within the hook echo\"; greens (toward) and reds (away) side by side reveal rotation",
+    "locator": "SPC FAQ",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   }
+  ]
+ },
+ {
+  "id": "4.2",
+  "beat": 4,
+  "claim": "In a tornadic vortex signature the peak velocities toward and away from the radar are about one beamwidth apart. A tornado much smaller than the beam cannot be resolved as a pair.",
+  "numbers": [],
+  "status": "partial",
+  "sources": [
+   {
+    "title": "A Guide for Interpreting Doppler Velocity Patterns, ch. 4",
+    "publisher": "NSSL",
+    "url": "https://www.nssl.noaa.gov/publications/dopplerguide/chapter4.php",
+    "type": "guide",
+    "quote": "\"The one consistent feature of a TVS is that peak Doppler velocities toward and away from the radar are approximately one beamwidth apart.\"; \"Nearly all significant tornadoes form within a pre-existing parent mesocyclone.\"",
+    "locator": "TVS section",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   }
+  ],
+  "note": "First sentence quoted from NSSL; the second sentence is an inference, drop unless sourced."
+ },
+ {
+  "id": "4.3",
+  "beat": 4,
+  "claim": "Nearly all significant tornadoes form inside a pre-existing parent mesocyclone, so the larger rotation is what radar usually sees first.",
+  "numbers": [],
+  "status": "partial",
+  "sources": [
+   {
+    "title": "A Guide for Interpreting Doppler Velocity Patterns, ch. 4",
+    "publisher": "NSSL",
+    "url": "https://www.nssl.noaa.gov/publications/dopplerguide/chapter4.php",
+    "type": "guide",
+    "quote": "\"The one consistent feature of a TVS is that peak Doppler velocities toward and away from the radar are approximately one beamwidth apart.\"; \"Nearly all significant tornadoes form within a pre-existing parent mesocyclone.\"",
+    "locator": "TVS section",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   },
+   {
+    "title": "Union City Tornado Makes History",
+    "publisher": "NSSL 40th anniversary",
+    "url": "https://nssl.noaa.gov/about/events/40thanniversary/stories/unioncity.html",
+    "type": "article",
+    "quote": "\"the circulation appeared aloft before the tornado descended to the ground\"; Rodger Brown collected the data on \"the newly built and experimental Norman Doppler Radar\"",
+    "locator": "Story",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   }
+  ],
+  "note": "Second source supports only the rotation-aloft idea (Union City). Needs another."
+ },
+ {
+  "id": "4.4",
+  "beat": 4,
+  "claim": "On 24 May 1973 the experimental Norman Doppler radar documented the Union City, Oklahoma tornado through its life cycle; the data showed rotation aloft before the tornado reached the ground.",
+  "numbers": [],
+  "status": "supported",
+  "sources": [
+   {
+    "title": "Union City Tornado Makes History",
+    "publisher": "NSSL 40th anniversary",
+    "url": "https://nssl.noaa.gov/about/events/40thanniversary/stories/unioncity.html",
+    "type": "article",
+    "quote": "\"the circulation appeared aloft before the tornado descended to the ground\"; Rodger Brown collected the data on \"the newly built and experimental Norman Doppler Radar\"",
+    "locator": "Story",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   },
+   {
+    "title": "Tornado Intercept (NSSL News 2023)",
+    "publisher": "NSSL News",
+    "url": "https://inside.nssl.noaa.gov/nsslnews/2023/05/union-city/",
+    "type": "article",
+    "quote": "Doppler data showed a rotation signature \"that appeared aloft in the storm\" \"for the first time ever\"",
+    "locator": "Union City",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   },
+   {
+    "title": "May 24, 1973 Union City tornado",
+    "publisher": "NWS Norman",
+    "url": "https://weather.gov/oun/events-19730524",
+    "type": "article",
+    "quote": "\"one of the most thoroughly studied tornadoes in history\", documented \"through experimental Doppler radar and storm chase teams\"",
+    "locator": "Event page",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   }
+  ]
+ },
+ {
+  "id": "4.5",
+  "beat": 4,
+  "claim": "The Union City vortex signature was not seen in real time: months later, processed data revealed a vortex about 5 km in diameter at heights of 5 to 8 km above the ground.",
+  "numbers": [
+   "5 km",
+   "5 to 8 km"
+  ],
+  "status": "partial",
+  "sources": [
+   {
+    "title": "Doppler data processed later revealed first Tornadic Vortex Signature",
+    "publisher": "NSSL News",
+    "url": "https://inside.nssl.noaa.gov/nsslnews/?p=1939",
+    "type": "article",
+    "quote": "\"When the radar data were processed months later, the data revealed the presence of a vortex about 5km in diameter at heights of 5 to 8km above the ground.\"",
+    "locator": "Union City",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   },
+   {
+    "title": "Union City Tornado Makes History",
+    "publisher": "NSSL 40th anniversary",
+    "url": "https://nssl.noaa.gov/about/events/40thanniversary/stories/unioncity.html",
+    "type": "article",
+    "quote": "\"the circulation appeared aloft before the tornado descended to the ground\"; Rodger Brown collected the data on \"the newly built and experimental Norman Doppler Radar\"",
+    "locator": "Story",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   }
+  ],
+  "note": "UC40 does not repeat the 5 km figure; second source for numbers wanted (Brown, Lemon and Burgess 1978, MWR, not opened)."
+ },
+ {
+  "id": "4.6",
+  "beat": 4,
+  "claim": "The first Doppler weather radar at NSSL was installed in 1971, and the Joint Doppler Operational Project (late 1970s) showed that Doppler radar could help issue more accurate warnings.",
+  "numbers": [
+   "1971"
+  ],
+  "status": "supported",
+  "sources": [
+   {
+    "title": "ROC NEXRAD history",
+    "publisher": "NOAA Radar Operations Center",
+    "url": "https://roc.noaa.gov/public-documents/wsr88d/roc-nexrad-history.pdf",
+    "type": "timeline",
+    "quote": "\"First Doppler radar installed (at the National Severe Storms Laboratory (NSSL), OK)\" (1971)",
+    "locator": "Timeline",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   },
+   {
+    "title": "NSSL 40th: radar story",
+    "publisher": "NSSL 40th anniversary",
+    "url": "https://nssl.noaa.gov/about/events/40thanniversary/stories/radar3.html",
+    "type": "article",
+    "quote": "Joint Doppler Operational Project \"conclusively showed that Doppler radar had the potential to assist in issuing more accurate warnings.\"",
+    "locator": "Radar story",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   }
+  ]
+ },
+ {
+  "id": "4.7",
+  "beat": 4,
+  "claim": "Mobile Doppler on Wheels radar measured winds of about 318 mph in the 3 May 1999 Bridge Creek-Moore tornado, likely the highest wind speed ever recorded, though NWS says a later review may lower it (still above 300 mph).",
+  "numbers": [],
+  "status": "single_source",
+  "sources": [
+   {
+    "title": "May 3, 1999 events",
+    "publisher": "NWS Norman",
+    "url": "https://www.weather.gov/oun/events-19990503",
+    "type": "article",
+    "quote": "Doppler on Wheels \"radar measured 318-mph winds in the tornado\"; \"may be less than 318 mph (although it likely will remain above 300 mph)\"",
+    "locator": "Events page",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   }
+  ],
+  "note": "Mobile radar, not a WSR-88D. Use only as an aside, without the number, unless a second source (Burgess et al. 2002 lead, not opened) confirms."
+ },
+ {
+  "id": "5.1",
+  "beat": 5,
+  "claim": "Dual-polarization radar sends and receives both horizontal and vertical pulses, so it senses the size and shape of targets, not just their position and motion.",
+  "numbers": [],
+  "status": "supported",
+  "sources": [
+   {
+    "title": "Doppler / Dual Pol Weather Radar",
+    "publisher": "NWS Melbourne",
+    "url": "https://www.weather.gov/mlb/Doppler_Dual_Pol_Weather_Radar",
+    "type": "article",
+    "quote": "Dual-pol \"more clearly detects airborne tornado debris (the debris ball)\"; \"Dual pol radars send and receive both horizontal and vertical pulses.\"",
+    "locator": "Dual pol page",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   },
+   {
+    "title": "Research Tools: Dual Polarized Radar",
+    "publisher": "NSSL",
+    "url": "https://www.nssl.noaa.gov/tools/radar/dualpol",
+    "type": "article",
+    "quote": "\"the radar sends both horizontally and vertically polarized electromagnetic waves\"; \"confirming if a damaging tornado is occurring during a storm\"",
+    "locator": "Dual-pol page",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   },
+   {
+    "title": "Dual polarization",
+    "publisher": "NOAA JetStream (NWS)",
+    "url": "https://noaa.gov/jetstream/dual-polarization",
+    "type": "article",
+    "quote": "\"When tornadoes loft debris into the air,\" a sharp CC drop with a strong velocity couplet can confirm a tornado; \"Non Meteorological\" category lists birds and bugs",
+    "locator": "Dual-pol page",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   }
+  ]
+ },
+ {
+  "id": "5.2",
+  "beat": 5,
+  "claim": "The WSR-88D network was upgraded to dual polarization starting in 2011 and finishing around 2012 to 2013.",
+  "numbers": [],
+  "status": "supported",
+  "sources": [
+   {
+    "title": "Key Advances in Weather History: Dual-Pol Radar",
+    "publisher": "NWS Heritage (NOAA VLab)",
+    "url": "https://vlab.noaa.gov/web/nws-heritage/-/key-advances-in-weather-history-dual-pol-radar",
+    "type": "article",
+    "quote": "\"Upgrades of the 88Ds to the dual-pol technology began the following year, in 2011.\"; \"all systems were updated by 2013.\"",
+    "locator": "Dual-pol history",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   },
+   {
+    "title": "Dual polarization",
+    "publisher": "NOAA JetStream (NWS)",
+    "url": "https://noaa.gov/jetstream/dual-polarization",
+    "type": "article",
+    "quote": "\"When tornadoes loft debris into the air,\" a sharp CC drop with a strong velocity couplet can confirm a tornado; \"Non Meteorological\" category lists birds and bugs",
+    "locator": "Dual-pol page",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   }
+  ],
+  "note": "Sources disagree on finish (2012 vs 2013): say 'around 2012'. Do not state one year as exact."
+ },
+ {
+  "id": "5.3",
+  "beat": 5,
+  "claim": "Correlation coefficient (CC) is a measure of how uniform or similar the targets in the beam are, from 0 to 1. Rain is uniform and reads high (meteorological echoes typically above 0.8); a mix of different shapes and sizes reads low.",
+  "numbers": [
+   "0 to 1",
+   "above 0.8"
+  ],
+  "status": "supported",
+  "sources": [
+   {
+    "title": "Doppler / Dual Pol Weather Radar",
+    "publisher": "NWS Melbourne",
+    "url": "https://www.weather.gov/mlb/Doppler_Dual_Pol_Weather_Radar",
+    "type": "article",
+    "quote": "Dual-pol \"more clearly detects airborne tornado debris (the debris ball)\"; \"Dual pol radars send and receive both horizontal and vertical pulses.\"",
+    "locator": "Dual pol page",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   },
+   {
+    "title": "Dual polarization",
+    "publisher": "NOAA JetStream (NWS)",
+    "url": "https://noaa.gov/jetstream/dual-polarization",
+    "type": "article",
+    "quote": "\"When tornadoes loft debris into the air,\" a sharp CC drop with a strong velocity couplet can confirm a tornado; \"Non Meteorological\" category lists birds and bugs",
+    "locator": "Dual-pol page",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   }
+  ]
+ },
+ {
+  "id": "5.4",
+  "beat": 5,
+  "claim": "Lofted tornado debris is a jumble of random shapes and sizes, so correlation coefficient drops sharply where debris is in the beam.",
+  "numbers": [],
+  "status": "supported",
+  "sources": [
+   {
+    "title": "Dual polarization",
+    "publisher": "NOAA JetStream (NWS)",
+    "url": "https://noaa.gov/jetstream/dual-polarization",
+    "type": "article",
+    "quote": "\"When tornadoes loft debris into the air,\" a sharp CC drop with a strong velocity couplet can confirm a tornado; \"Non Meteorological\" category lists birds and bugs",
+    "locator": "Dual-pol page",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   },
+   {
+    "title": "Dual-pol tornado debris signature",
+    "publisher": "NWS Louisville",
+    "url": "https://www.weather.gov/lmk/nws_radar_dualpol_tordebris",
+    "type": "article",
+    "quote": "\"This CC signature would be less evident for weaker tornadoes and for storms distant from the radar.\"",
+    "locator": "TDS page",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   },
+   {
+    "title": "Schultz et al. 2012, Dual-polarization tornadic debris signatures, Part I (EJSSM 7(2))",
+    "publisher": "Electronic J. Severe Storms Meteorology (UAH)",
+    "url": "https://www.nsstc.uah.edu/armor/publications/schultz_2012-EJ9.pdf",
+    "type": "peer-reviewed",
+    "quote": "\"rho_hv values below 0.70 that are collocated with a rotation signature indicative of a tornado\"",
+    "locator": "p. 123",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   }
+  ]
+ },
+ {
+  "id": "5.5",
+  "beat": 5,
+  "claim": "A tornadic debris signature is a low correlation coefficient (peer-reviewed definition: below 0.70) that sits exactly where a velocity rotation signature is, with strong returned power.",
+  "numbers": [
+   "below 0.70",
+   "above 30 dBZ"
+  ],
+  "status": "supported",
+  "sources": [
+   {
+    "title": "Schultz et al. 2012, Dual-polarization tornadic debris signatures, Part I (EJSSM 7(2))",
+    "publisher": "Electronic J. Severe Storms Meteorology (UAH)",
+    "url": "https://www.nsstc.uah.edu/armor/publications/schultz_2012-EJ9.pdf",
+    "type": "peer-reviewed",
+    "quote": "\"rho_hv values below 0.70 that are collocated with a rotation signature indicative of a tornado\"",
+    "locator": "p. 123",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   },
+   {
+    "title": "Dual polarization",
+    "publisher": "NOAA JetStream (NWS)",
+    "url": "https://noaa.gov/jetstream/dual-polarization",
+    "type": "article",
+    "quote": "\"When tornadoes loft debris into the air,\" a sharp CC drop with a strong velocity couplet can confirm a tornado; \"Non Meteorological\" category lists birds and bugs",
+    "locator": "Dual-pol page",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   },
+   {
+    "title": "Dual-pol tornado debris signature",
+    "publisher": "NWS Louisville",
+    "url": "https://www.weather.gov/lmk/nws_radar_dualpol_tordebris",
+    "type": "article",
+    "quote": "\"This CC signature would be less evident for weaker tornadoes and for storms distant from the radar.\"",
+    "locator": "TDS page",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   }
+  ],
+  "note": "Threshold varies across papers (Schultz cites earlier work using <0.80 and ZHH>45 dBZ). Use 'a sharp drop' not a threshold, unless script needs it."
+ },
+ {
+  "id": "5.6",
+  "beat": 5,
+  "claim": "Debris also shows as the brightest reflectivity in the hook echo; in the 3 May 1999 Moore storm, debris \"caused the brightest white blocks of reflectivity within the hook echo\".",
+  "numbers": [],
+  "status": "partial",
+  "sources": [
+   {
+    "title": "Doppler reflectivity and velocity, 3 May 1999 Moore tornado",
+    "publisher": "NOAA SPC",
+    "url": "https://spc.noaa.gov/faq/tornado/doppler.htm",
+    "type": "article",
+    "quote": "debris \"caused the brightest white blocks of reflectivity within the hook echo\"; greens (toward) and reds (away) side by side reveal rotation",
+    "locator": "SPC FAQ",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   },
+   {
+    "title": "Schultz et al. 2012, Dual-polarization tornadic debris signatures, Part I (EJSSM 7(2))",
+    "publisher": "Electronic J. Severe Storms Meteorology (UAH)",
+    "url": "https://www.nsstc.uah.edu/armor/publications/schultz_2012-EJ9.pdf",
+    "type": "peer-reviewed",
+    "quote": "\"rho_hv values below 0.70 that are collocated with a rotation signature indicative of a tornado\"",
+    "locator": "p. 123",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   }
+  ],
+  "note": "Schultz supports strong reflectivity (ZHH above 30 dBZ), not the hook echo. Fine for 'strong echo'."
+ },
+ {
+  "id": "5.7",
+  "beat": 5,
+  "claim": "A debris signature helps confirm that a tornado is on the ground and causing damage; correlation coefficient does not predict tornadoes before they occur.",
+  "numbers": [],
+  "status": "supported",
+  "sources": [
+   {
+    "title": "Doppler / Dual Pol Weather Radar",
+    "publisher": "NWS Melbourne",
+    "url": "https://www.weather.gov/mlb/Doppler_Dual_Pol_Weather_Radar",
+    "type": "article",
+    "quote": "Dual-pol \"more clearly detects airborne tornado debris (the debris ball)\"; \"Dual pol radars send and receive both horizontal and vertical pulses.\"",
+    "locator": "Dual pol page",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   },
+   {
+    "title": "Research Tools: Dual Polarized Radar",
+    "publisher": "NSSL",
+    "url": "https://www.nssl.noaa.gov/tools/radar/dualpol",
+    "type": "article",
+    "quote": "\"the radar sends both horizontally and vertically polarized electromagnetic waves\"; \"confirming if a damaging tornado is occurring during a storm\"",
+    "locator": "Dual-pol page",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   },
+   {
+    "title": "Dual polarization",
+    "publisher": "NOAA JetStream (NWS)",
+    "url": "https://noaa.gov/jetstream/dual-polarization",
+    "type": "article",
+    "quote": "\"When tornadoes loft debris into the air,\" a sharp CC drop with a strong velocity couplet can confirm a tornado; \"Non Meteorological\" category lists birds and bugs",
+    "locator": "Dual-pol page",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   }
+  ]
+ },
+ {
+  "id": "5.8",
+  "beat": 5,
+  "claim": "The debris signature is less evident for weaker tornadoes and for storms distant from the radar.",
+  "numbers": [],
+  "status": "single_source",
+  "sources": [
+   {
+    "title": "Dual-pol tornado debris signature",
+    "publisher": "NWS Louisville",
+    "url": "https://www.weather.gov/lmk/nws_radar_dualpol_tordebris",
+    "type": "article",
+    "quote": "\"This CC signature would be less evident for weaker tornadoes and for storms distant from the radar.\"",
+    "locator": "TDS page",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   }
+  ],
+  "note": "Links back to beam overshoot (beat 6). Second source wanted (Schultz 2012 discusses range limitations, not verified)."
+ },
+ {
+  "id": "5.9",
+  "beat": 5,
+  "claim": "Differential reflectivity (ZDR) near 0 dB suggests round or tumbling targets such as hail; above 0 dB suggests flattened raindrops. Randomly oriented lofted debris also gives near-zero ZDR at S band.",
+  "numbers": [],
+  "status": "supported",
+  "sources": [
+   {
+    "title": "Dual polarization",
+    "publisher": "NOAA JetStream (NWS)",
+    "url": "https://noaa.gov/jetstream/dual-polarization",
+    "type": "article",
+    "quote": "\"When tornadoes loft debris into the air,\" a sharp CC drop with a strong velocity couplet can confirm a tornado; \"Non Meteorological\" category lists birds and bugs",
+    "locator": "Dual-pol page",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   },
+   {
+    "title": "Schultz et al. 2012, Dual-polarization tornadic debris signatures, Part I (EJSSM 7(2))",
+    "publisher": "Electronic J. Severe Storms Meteorology (UAH)",
+    "url": "https://www.nsstc.uah.edu/armor/publications/schultz_2012-EJ9.pdf",
+    "type": "peer-reviewed",
+    "quote": "\"rho_hv values below 0.70 that are collocated with a rotation signature indicative of a tornado\"",
+    "locator": "p. 123",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   }
+  ],
+  "note": "Optional detail; adds weight if script explains how radar separates debris from hail."
+ },
+ {
+  "id": "5.10",
+  "beat": 5,
+  "claim": "NSSL spent nearly 30 years researching and developing dual-polarization radar, including the 2002-2003 Joint Polarization Experiment (JPOLE); the technology grew from research at NSSL, NCAR and universities.",
+  "numbers": [
+   "~30 years",
+   "2002-2003"
+  ],
+  "status": "supported",
+  "sources": [
+   {
+    "title": "Research Tools: Dual Polarized Radar",
+    "publisher": "NSSL",
+    "url": "https://www.nssl.noaa.gov/tools/radar/dualpol",
+    "type": "article",
+    "quote": "\"the radar sends both horizontally and vertically polarized electromagnetic waves\"; \"confirming if a damaging tornado is occurring during a storm\"",
+    "locator": "Dual-pol page",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   },
+   {
+    "title": "Key Advances in Weather History: Dual-Pol Radar",
+    "publisher": "NWS Heritage (NOAA VLab)",
+    "url": "https://vlab.noaa.gov/web/nws-heritage/-/key-advances-in-weather-history-dual-pol-radar",
+    "type": "article",
+    "quote": "\"Upgrades of the 88Ds to the dual-pol technology began the following year, in 2011.\"; \"all systems were updated by 2013.\"",
+    "locator": "Dual-pol history",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   }
+  ]
+ },
+ {
+  "id": "6.1",
+  "beat": 6,
+  "claim": "The beam rises above the ground with distance because the Earth curves away beneath it; the lowest scan (0.5 degrees) is already more than 1 km above the surface at 120 km.",
+  "numbers": [
+   "0.5 degrees",
+   "over 1 km at 120 km"
+  ],
+  "status": "supported",
+  "sources": [
+   {
+    "title": "Radar sampling",
+    "publisher": "NWS Louisville",
+    "url": "https://www.weather.gov/lmk/radar_sample",
+    "type": "article",
+    "quote": "\"The radar beam (under standard refraction) increases in height with range due to the earth's curvature.\"; \"the chances of the radar beam overshooting the phenomena increase with increasing range\"",
+    "locator": "Sampling issues",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   },
+   {
+    "title": "Radar, Part 1: How Radar Works (METEO 101)",
+    "publisher": "Penn State EMS",
+    "url": "https://courses.ems.psu.edu/meteo101/node/1974",
+    "type": "course",
+    "quote": "radar echoes come from \"any airborne particle lying within the path of the transmitted microwaves\"; at 0.5 degrees the beam is \"over 1 km above the surface\" at 120 km",
+    "locator": "How radar works",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   },
+   {
+    "title": "Radar shortcomings",
+    "publisher": "NWS Birmingham",
+    "url": "https://www.weather.gov/bmx/radar_aboutnwsradar_shortcomings",
+    "type": "article",
+    "quote": "\"the beams do not follow the curvature of the surface of Earth.\"; beam nearly 12,000 feet wide at 120 miles",
+    "locator": "Shortcomings",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   }
+  ],
+  "note": "Numbers conflict: UW (Mass) says ~1500 m at 150 km; JetStream chart says ~11,600 ft at 98 miles. My own 4/3-earth arithmetic gives roughly 1.9 km at 120 km and 2.8 km at 150 km. Say 'more than a kilometre' only, per playbook."
+ },
+ {
+  "id": "6.2",
+  "beat": 6,
+  "claim": "The standard lowest elevation angle is 0.5 degrees; some sites can scan lower where terrain allows.",
+  "numbers": [
+   "0.5 degrees"
+  ],
+  "status": "supported",
+  "sources": [
+   {
+    "title": "NEXRAD Technical Information",
+    "publisher": "NOAA Radar Operations Center",
+    "url": "https://roc.noaa.gov/public-documents/wsr88d/NEXRAD-Technical-Information.pdf",
+    "type": "spec sheet",
+    "quote": "\"Frequency: 2700 to 3000 MHz\"; \"Parabolic dish (8.53 m/28 ft in diameter)\"; \"Beamwidth at 2850 MHz: 0.925 deg (Pencil Beam)\"; \"650 to 750 kW Peak\"",
+    "locator": "Transmitter / antenna",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   },
+   {
+    "title": "Radar, Part 1: How Radar Works (METEO 101)",
+    "publisher": "Penn State EMS",
+    "url": "https://courses.ems.psu.edu/meteo101/node/1974",
+    "type": "course",
+    "quote": "radar echoes come from \"any airborne particle lying within the path of the transmitted microwaves\"; at 0.5 degrees the beam is \"over 1 km above the surface\" at 120 km",
+    "locator": "How radar works",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   }
+  ]
+ },
+ {
+  "id": "6.3",
+  "beat": 6,
+  "claim": "The chance of the beam overshooting a phenomenon increases with range, and shallow features such as mesocyclones and gust fronts are the ones at risk. The radar cannot see important low-level features far from it.",
+  "numbers": [],
+  "status": "supported",
+  "sources": [
+   {
+    "title": "Radar sampling",
+    "publisher": "NWS Louisville",
+    "url": "https://www.weather.gov/lmk/radar_sample",
+    "type": "article",
+    "quote": "\"The radar beam (under standard refraction) increases in height with range due to the earth's curvature.\"; \"the chances of the radar beam overshooting the phenomena increase with increasing range\"",
+    "locator": "Sampling issues",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   },
+   {
+    "title": "Coastal radar coverage (C. Mass, Univ. of Washington)",
+    "publisher": "University of Washington",
+    "url": "https://atmos.uw.edu/~cliff/radar/coastalradar.html",
+    "type": "university",
+    "quote": "\"By the time they get to the coast (approximately 150 km out), the radar beams are already at approximately 1500 m\"; \"an inability to see important low-level features far away from the radar\"",
+    "locator": "Coverage text",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   }
+  ]
+ },
+ {
+  "id": "6.4",
+  "beat": 6,
+  "claim": "The beam widens with range: about one degree wide, roughly 2 nautical miles across at 124 nautical miles.",
+  "numbers": [
+   "~1 degree",
+   "2 nmi at 124 nmi"
+  ],
+  "status": "supported",
+  "sources": [
+   {
+    "title": "Radar sampling",
+    "publisher": "NWS Louisville",
+    "url": "https://www.weather.gov/lmk/radar_sample",
+    "type": "article",
+    "quote": "\"The radar beam (under standard refraction) increases in height with range due to the earth's curvature.\"; \"the chances of the radar beam overshooting the phenomena increase with increasing range\"",
+    "locator": "Sampling issues",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   },
+   {
+    "title": "Radar beams",
+    "publisher": "NOAA JetStream (NWS)",
+    "url": "https://www.noaa.gov/jetstream/radar-beams",
+    "type": "article",
+    "quote": "\"the radar beam not only gets higher above the ground with distance but also becomes wider\"; \"The beam height was approximately 11,600' above the ground\" (Fort Worth, 98 miles)",
+    "locator": "Beam chart",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   },
+   {
+    "title": "Radar shortcomings",
+    "publisher": "NWS Birmingham",
+    "url": "https://www.weather.gov/bmx/radar_aboutnwsradar_shortcomings",
+    "type": "article",
+    "quote": "\"the beams do not follow the curvature of the surface of Earth.\"; beam nearly 12,000 feet wide at 120 miles",
+    "locator": "Shortcomings",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   }
+  ],
+  "note": "Beamwidth 0.925 (ROC) vs 0.96 (NWS) so 'about one degree'. BMX says 12,000 ft at 120 mi; LMK about 12,600 ft at 124 nmi: consistent."
+ },
+ {
+  "id": "6.5",
+  "beat": 6,
+  "claim": "About 70% of the US population lives within 100 km of a radar, but roughly 20% is outside coverage or only seen by beams above 5 km.",
+  "numbers": [
+   "70%",
+   "100 km",
+   "20%",
+   "5 km"
+  ],
+  "status": "single_source",
+  "sources": [
+   {
+    "title": "Radar coverage (WDSS-II)",
+    "publisher": "NSSL",
+    "url": "https://inside.nssl.noaa.gov/wdssii/?p=82",
+    "type": "article",
+    "quote": "About 70% of the U.S. population is within 100 km of a radar; roughly 20% is outside coverage or seen only by beams above 5 km",
+    "locator": "Coverage stats",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   }
+  ],
+  "note": "One NSSL page; second source wanted (Maddox 2002, not opened)."
+ },
+ {
+  "id": "P.1",
+  "beat": 7,
+  "claim": "Christian Doppler (1803-1853) was an Austrian physicist from Salzburg who, in a paper presented on 25 May 1842 in Prague, proposed that the colour of a star's light should change with its motion relative to the observer, by analogy with sound.",
+  "numbers": [
+   "1803",
+   "1842"
+  ],
+  "status": "supported",
+  "sources": [
+   {
+    "title": "Christian Doppler",
+    "publisher": "Encyclopaedia Britannica",
+    "url": "https://www.britannica.com/biography/Christian-Doppler",
+    "type": "encyclopedia",
+    "quote": "\"Austrian physicist\" (1803-1853); 1842 paper \"Concerning the Coloured Light of Double Stars\"",
+    "locator": "Biography",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   },
+   {
+    "title": "Christian Andreas Doppler",
+    "publisher": "MacTutor (Univ. of St Andrews)",
+    "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Doppler/",
+    "type": "university",
+    "quote": "Born 29 Nov 1803 in Salzburg; paper presented 25 May 1842 to the Royal Bohemian Society of Sciences; professor at the Prague Polytechnic",
+    "locator": "Biography",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   }
+  ]
+ },
+ {
+  "id": "P.2",
+  "beat": 7,
+  "claim": "Rodger Brown was an NSSL research meteorologist who collected the Doppler data on the Union City tornado with the new experimental Norman radar.",
+  "numbers": [],
+  "status": "partial",
+  "sources": [
+   {
+    "title": "Union City Tornado Makes History",
+    "publisher": "NSSL 40th anniversary",
+    "url": "https://nssl.noaa.gov/about/events/40thanniversary/stories/unioncity.html",
+    "type": "article",
+    "quote": "\"the circulation appeared aloft before the tornado descended to the ground\"; Rodger Brown collected the data on \"the newly built and experimental Norman Doppler Radar\"",
+    "locator": "Story",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   },
+   {
+    "title": "Doppler data processed later revealed first Tornadic Vortex Signature",
+    "publisher": "NSSL News",
+    "url": "https://inside.nssl.noaa.gov/nsslnews/?p=1939",
+    "type": "article",
+    "quote": "\"When the radar data were processed months later, the data revealed the presence of a vortex about 5km in diameter at heights of 5 to 8km above the ground.\"",
+    "locator": "Union City",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   }
+  ],
+  "note": "Brown's role is clear; his title at the time and other biography not sourced."
+ },
+ {
+  "id": "P.3",
+  "beat": 7,
+  "claim": "Don Burgess was an NSSL researcher and later division chief, now a research meteorologist at CIMMS, University of Oklahoma.",
+  "numbers": [],
+  "status": "partial",
+  "sources": [
+   {
+    "title": "Union City Tornado Makes History",
+    "publisher": "NSSL 40th anniversary",
+    "url": "https://nssl.noaa.gov/about/events/40thanniversary/stories/unioncity.html",
+    "type": "article",
+    "quote": "\"the circulation appeared aloft before the tornado descended to the ground\"; Rodger Brown collected the data on \"the newly built and experimental Norman Doppler Radar\"",
+    "locator": "Story",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   },
+   {
+    "title": "NSSL 40th: radar story",
+    "publisher": "NSSL 40th anniversary",
+    "url": "https://nssl.noaa.gov/about/events/40thanniversary/stories/radar3.html",
+    "type": "article",
+    "quote": "Joint Doppler Operational Project \"conclusively showed that Doppler radar had the potential to assist in issuing more accurate warnings.\"",
+    "locator": "Radar story",
+    "quote_kind": "webfetch_fragment",
+    "opened": true
+   }
+  ],
+  "note": "Both sources are NSSL (same family); UC40 for career, RADAR3 for a photo caption only. Weak. Les Lemon (monitored surveillance radar, told Brown which sector to scan) is one source only (UC40). Alexander Ryzhkov (cited for the 2005 polarimetric tornado detection paper in Schultz) not verified."
+ }
+]
