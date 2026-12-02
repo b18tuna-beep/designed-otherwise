@@ -25,7 +25,9 @@ from mix import LOOPS, duration, loudness, mix, music_bed, sh  # noqa: E402
 MUSIC = [("Dreamscape - Density & Time.mp3", 1), ("Frame-Dragging - The Grey Room & Density & Time.mp3", 5)]
 _plan = os.path.join(EP, "audio", "music.json")
 if os.path.exists(_plan):
-    MUSIC = [(m["file"], m["from_beat"]) for m in json.load(open(_plan))]
+    # entries are {"file", "from_beat"} or {"file", "from_s"} (a scene start in seconds, P6: tracks change inside a beat)
+    MUSIC = [(m["file"], m["from_s"] if "from_s" in m else m["from_beat"], "from_s" in m) for m in json.load(open(_plan))]
+MUSIC = [m if len(m) == 3 else (m[0], m[1], False) for m in MUSIC]
 
 
 def norm(s):
@@ -117,9 +119,9 @@ def main():
 
     # music: one bed per track (2 or more, P3 uses 3 so no ~3.5 min Suno track has to loop), each crossfaded
     # (2 s) in at the start of its beat. Every bed runs 1 s past each of its boundaries so the fades overlap there.
-    bounds = [0.0] + [next(s["start"] for s in scenes["scenes"] if s["beat"] == b) for _, b in MUSIC[1:]] + [vdur]
+    bounds = [0.0] + [(b if is_s else next(s["start"] for s in scenes["scenes"] if s["beat"] == b)) for _, b, is_s in MUSIC[1:]] + [vdur]
     beds = []
-    for i, (f, _) in enumerate(MUSIC):
+    for i, (f, _, _s) in enumerate(MUSIC):
         length = bounds[i + 1] - bounds[i] + (1.0 if i > 0 else 0) + (1.0 if i < len(MUSIC) - 1 else 0)
         beds.append(music_bed(os.path.join(MUSIC_DIR, f), length, os.path.join(out, f"music-{chr(97 + i)}.wav")))
     bed = os.path.join(out, "music.wav")

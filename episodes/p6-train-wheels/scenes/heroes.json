@@ -1,0 +1,15 @@
+{
+  "_note": "Which Blender clip and which window of it each hero-composited scene uses (tools/anim/composite_heroes.py). start_s/end_s are seconds into the clip; a scene longer than its window holds the last frame; end_s equal to start_s freezes one frame. The 2D overlay for every scene listed here comes from the overlays project, in this order.",
+  "scenes": [
+    {"id": "S00c", "clip": "H1", "start_s": 0.0, "end_s": 2.5},
+    {"id": "S14", "clip": "H3", "start_s": 0.0, "end_s": 2.5},
+    {"id": "S22", "clip": "H1", "start_s": 2.5, "end_s": 6.0},
+    {"id": "S23", "clip": "H1", "start_s": 5.97, "end_s": 5.97},
+    {"id": "S25", "clip": "H1", "start_s": 6.0, "end_s": 9.0},
+    {"id": "S32", "clip": "H3", "start_s": 2.5, "end_s": 5.0},
+    {"id": "S33", "clip": "H3", "start_s": 4.97, "end_s": 4.97},
+    {"id": "S42", "clip": "H2", "start_s": 0.0, "end_s": 7.0},
+    {"id": "S43", "clip": "H2", "start_s": 6.97, "end_s": 6.97},
+    {"id": "S101", "clip": "H1", "start_s": 8.97, "end_s": 8.97}
+  ]
+}

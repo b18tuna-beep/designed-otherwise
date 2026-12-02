@@ -2,7 +2,7 @@
 
     python tools/anim/composite_heroes.py <ep> <episode.mp4> <heroes_dir> <overlay_frames_dir> <out.mp4>
 
-Heroes are the scenes with tool == "blender" or "footage" in episodes/<ep>/scenes/scenes.json, in order. Each one's clip is
+Heroes are listed in episodes/<ep>/scenes/heroes.json (clip + window per scene; P6) or, without it, are the scenes with tool == "blender" or "footage" in scenes.json, in order. Each one's clip is
 <heroes_dir>/<scene id>.mp4 if present, else <heroes_dir>/H<k>.mp4 (k = 1.. counting blender scenes only: P2 naming).
 Footage scenes (public-domain video, P3) are prepared as <heroes_dir>/<scene id>.mp4 and get an overlay scene like a hero.
 Overlay frames come from the episode's overlays Motion Canvas project (one overlay scene per hero, in the same
@@ -42,19 +42,33 @@ def main():
     os.makedirs(work, exist_ok=True)
     total = frames(episode)
     offset, spans = 0, []
-    k = 0
-    for s in [s for s in scenes if s["tool"] in ("blender", "footage")]:
-        k += s["tool"] == "blender"
+    # hero list: episodes/<ep>/scenes/heroes.json when present (clip + window per scene), else the scenes with tool blender/footage
+    hp = os.path.join(ROOT, "episodes", ep, "scenes", "heroes.json")
+    if os.path.exists(hp):
+        by_id = {s["id"]: s for s in scenes}
+        heroes = [(by_id[h["id"]], h) for h in json.load(open(hp))["scenes"]]
+    else:
+        heroes, k = [], 0
+        for s in [s for s in scenes if s["tool"] in ("blender", "footage")]:
+            k += s["tool"] == "blender"
+            heroes.append((s, {"clip": f"H{k}"}))
+    for s, h in heroes:
         f0, f1 = round(s["start"] * FPS), round(s["end"] * FPS)
         n = f1 - f0
         clip = os.path.join(heroes_dir, f"{s['id']}.mp4")
-        clip = clip if os.path.exists(clip) else os.path.join(heroes_dir, f"H{k}.mp4")
+        clip = clip if os.path.exists(clip) else os.path.join(heroes_dir, f"{h['clip']}.mp4")
         skip = HEAD_SKIP.get((ep, s["id"]), 0)
+        win = ""
+        if "start_s" in h:
+            skip = round(h["start_s"] * FPS)
+            win = f",trim=end_frame={max(round(h['end_s'] * FPS), skip + 1)}"
+            if win:
+                win = f",trim=start_frame=0:end_frame={max(round(h['end_s'] * FPS), skip + 1) - skip}"
         comp = os.path.join(work, f"{s['id']}.mp4")
         run("ffmpeg", "-loglevel", "error", "-y", "-i", clip,
             "-framerate", FPS, "-start_number", offset, "-i", os.path.join(ov_dir, "%06d.png"),
             "-filter_complex",
-            f"[0:v]fps={FPS},scale=1920:1080,trim=start_frame={skip},setpts=PTS-STARTPTS,tpad=stop_mode=clone:stop=-1[h];"
+            f"[0:v]fps={FPS},scale=1920:1080,trim=start_frame={skip},setpts=PTS-STARTPTS{win},setpts=PTS-STARTPTS,tpad=stop_mode=clone:stop=-1[h];"
             f"[1:v]trim=end_frame={n},setpts=PTS-STARTPTS,format=rgba[o];[h][o]overlay=eof_action=pass:format=auto[v]",
             "-map", "[v]", "-frames:v", n, *ENC, comp)
         spans.append((comp, f0, f1))

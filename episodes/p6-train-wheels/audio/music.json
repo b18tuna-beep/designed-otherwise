@@ -1,0 +1,42 @@
+[
+ {
+  "file": "Dreamscape - Density & Time.mp3",
+  "from_s": 0,
+  "note": "calm cold open; eases out before the sting"
+ },
+ {
+  "file": "Workbench II - Suno.mp3",
+  "from_s": 36.31,
+  "note": "v0 and v1 (S01)"
+ },
+ {
+  "file": "Take It Apart - Suno.mp3",
+  "from_s": 93.89,
+  "note": "v2 cone (S16)"
+ },
+ {
+  "file": "Long Exposure - Suno.mp3",
+  "from_s": 217.43,
+  "note": "v3 maths and history (S40)"
+ },
+ {
+  "file": "Wrong Turn - Suno.mp3",
+  "from_s": 290.85,
+  "note": "weave numbers and hunting (S57); the only tension bed, ear-check in QA"
+ },
+ {
+  "file": "Under the Hood - Suno.mp3",
+  "from_s": 334.31,
+  "note": "v4 compromise (S65); plan cue said 345 s, snapped to the scene start"
+ },
+ {
+  "file": "The Click - Suno.mp3",
+  "from_s": 395.87,
+  "note": "v5 worn wheel (S80)"
+ },
+ {
+  "file": "How It Was Made - Suno.mp3",
+  "from_s": 467.29,
+  "note": "close (S95)"
+ }
+]
