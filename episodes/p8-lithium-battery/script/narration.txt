@@ -6,18 +6,14 @@ That detour is the power.
 So what shuts the road?
 And why does the same part also work as a fuse?
 Today, we open a battery cell.
-Open a lithium-ion cell and you find layers, pressed close together.
 On one side, a graphite electrode. The same material you find in many pencils.
 On the other, a second electrode that stores lithium.
-Both of them hold lithium ions.
 Between them, a liquid. The electrolyte.
 Use your phone, and lithium ions travel through that liquid from one electrode to the other.
 Charge it, and they travel back.
 Engineers call this a rocking chair. The ions rock back and forth.
 Meanwhile, the electrons go the other way. Around the outside. Through the circuit.
-That circuit is your phone.
 Ions inside. Electrons outside.
-Something has to enforce that.
 It's a thin plastic film called the separator.
 You might picture a sieve. A mesh that ions slip through and electrons can't.
 That's not what's going on.
@@ -26,58 +22,37 @@ No contact, so no path for electrons through the cell.
 The only road inside is the liquid in its pores.
 And that road is for ions.
 The pores are far wider than a lithium ion. So size isn't what stops the electrons.
-The film does.
-Dry, most separators don't carry ions either. They only start working once the pores fill with liquid.
 So the long way round isn't a choice. It's the only way there is.
-Let's hold one. There isn't much to hold.
 It's plastic. Usually polyethylene or polypropylene.
 Most are about twenty to twenty-five micrometers thick. Some are thinner.
-A micrometer is a thousandth of a millimeter.
 And roughly forty percent of that film is empty space. Pores.
 Each one well under a micrometer across.
-Soak the film in electrolyte, and those holes become the road.
-So why does it matter so much that this film keeps things apart?
 Because if the two electrodes touched inside the cell, that would be an internal short circuit.
 A large current would flow between them.
 And it would turn into heat instead of powering anything.
 The separator exists to prevent that.
-Thin. Full of holes. And in charge of keeping two electrodes apart.
 But that's only its first job.
 The film is also a fuse.
 If the cell gets hot enough, the plastic softens. The pores close. Ions can no longer flow.
-And with no ions moving, the current stops.
 Polyethylene melts at roughly a hundred and thirty degrees Celsius. That's where the pores close.
-Polypropylene holds on longer. It melts around a hundred and sixty-five.
 So many separators use both. Polypropylene on the outside. Polyethylene in the middle.
-The middle layer does the fuse job.
 The outer layers keep the film's shape and strength.
-Now, who thought of building a fuse into it? Hard to say.
 A twenty-ten review in Polymer Journal describes a company called Asahi Kasei developing a microporous polyethylene separator with this fuse function.
-Asahi Kasei was where Akira Yoshino worked. Remember that name. We'll meet him again.
-Other companies were patenting shutdown films too.
+Asahi Kasei was Akira Yoshino's employer.
 Now the honest part. A fuse has limits.
 If a cell keeps heating after the pores close, the film can eventually melt, shrink or fail.
 And then the electrodes can touch.
-That's why separators are layered. And sometimes coated.
-Some carry a ceramic coating, which raises the temperature where the film fails.
-It doesn't make the film immune.
 This is design margin. Not a prediction about the phone in your hand.
-A fuse that closes its own pores is clever. It isn't a guarantee.
-So the ions cross the road. Then what?
 The Nobel committee describes the lithium-ion battery as not based on chemical reactions that break down the electrodes.
 Instead, lithium ions flow back and forth between the anode and the cathode.
-So how does graphite hold them?
 The word is intercalation.
 It means inserting something between layers.
 Graphite is stacked sheets of carbon. Lithium ions slot in between.
-At most, about one lithium for every six carbon atoms.
-That's the theoretical limit for graphite.
+In theory, at most about one lithium for every six carbon atoms.
 Is nothing used up, then? Not quite.
 Small side reactions slowly consume some lithium. That's part of why cells age.
-Hold that thought. It comes back.
 The rocking-chair idea needs both electrodes to host ions.
 Michel Armand, a battery researcher, proposed the idea in the nineteen seventies.
-But a rocking chair needs the right pieces. And early lithium cells used the wrong one.
 The first rechargeable lithium cells used metallic lithium.
 Charge them again and again, and thin whiskers of lithium grew from the metal.
 Sometimes a whisker reached the other electrode. Short circuit.
@@ -88,67 +63,47 @@ In the early nineteen seventies, he built a working lithium battery with a titan
 The anode was lithium metal. So not yet a lithium-ion battery.
 John Goodenough, at the University of Texas at Austin.
 In nineteen eighty, he published the cobalt oxide cathode. It took the voltage from about two volts to about four.
-He lived to a hundred. At the time, he was the oldest person ever to receive a Nobel Prize.
+At the time, he was the oldest person ever to receive a Nobel Prize.
 Then Akira Yoshino. Born in nineteen forty-eight. Japanese. A researcher at Asahi Kasei.
 In nineteen eighty-five, he built the carbon-anode cell.
 It became the first commercially viable lithium-ion battery.
 Sony began selling lithium-ion cells in nineteen ninety-one.
-Yoshino tells one more story, from the nineteen eighties.
 In a test, a steel weight was dropped on his new cell. An hour later, it showed no sign of danger.
 His earlier metallic lithium cell caught fire about twenty seconds after being hit.
 That's his own account of one test. Not a promise about every cell.
-All three won a Nobel Prize for it.
 Back to the graphite. It has a speed limit.
 Charge very fast, and lithium can plate as metal on the graphite surface. Instead of slotting between its layers.
 Argonne National Laboratory says plating is thought to be the main culprit behind lost life in fast charging.
-And plating is also promoted by cold.
 Some of that plated lithium can't be recovered.
 It turns into disconnected, dead lithium. Or it reacts with the electrolyte.
-Either way, the cell permanently loses some lithium.
 That research is about extreme fast charging. A full charge in about fifteen minutes or less.
 Not an ordinary phone charger.
 Still, University of Michigan researchers say fast chargers wear out a lithium-ion battery more quickly than standard charging.
-And Argonne lists a rapid temperature rise among the problems.
 Heat speeds ageing, too. Generally.
 On the graphite, the cell grows a film that's only nanometers thick.
-It forms from breakdown products of the electrolyte.
 It lets lithium ions through. And it blocks electrons.
-Same trick as the separator. Smaller.
 But growing it uses up a little lithium. And heat makes it grow faster.
-That's the lithium we said would come back.
-It does depend on the cell. The trends are different for different chemistries.
-What about sitting at full charge?
-Michigan researchers advise minimizing the time a battery spends at a hundred percent, or at zero.
-Tests from the National Renewable Energy Laboratory add a catch.
-At fifty-five degrees Celsius, fade was greater at a hundred percent than at ninety.
+Michigan researchers advise minimizing time at a hundred percent, or at zero.
+In one national laboratory study, at fifty-five degrees Celsius, fade was greater at a hundred percent than at ninety.
 At twenty-five, the trend wasn't so tidy.
-So heat and a full charge together are the hard case.
 Here's a rule that sounds backwards.
 A lithium-ion cell or battery shipped by air on its own must be at no more than thirty percent of its rated capacity.
 That's the rule for freight.
 It's not a claim about any particular phone.
 Since January twenty twenty-six, the international air transport edition has applied the same limit to batteries packed with equipment.
 For batteries already inside equipment, it recommends the limit. It doesn't require it.
-Why thirty?
 The limit comes from tests by the U.S. Federal Aviation Administration. On one kind of cell: lithium cobalt oxide.
 At thirty percent charge, a cell vented, without thermal runaway.
 At fifty and a hundred percent, the cells went into thermal runaway.
 The air transport association says a lower state of charge makes a cell less prone to it.
-It's a transport precaution.
-The rule arrived in the twenty-fifteen, twenty-sixteen edition of the international aviation technical instructions. In force from April twenty sixteen.
-Even then, the aviation body's own working paper said it was never accepted as a safe level for all.
-So it's a precaution. Not a magic number.
+It's a transport precaution. The aviation body's own paper says it was never accepted as a safe level for all.
 Is it the same reason you'd store a battery half full? No.
 Apple advises, for long storage of its notebooks, about fifty percent charge in a cool place.
-Michigan researchers advise minimizing time at a hundred and at zero.
 The shipping rule is about what happens if a cell fails.
 The storage advice is about ageing.
-Two rules. Two reasons.
-So here's the battery in your hand.
 Ions rock back and forth inside.
 Electrons take the long way, through your phone.
 A plastic film, full of holes, keeps the electrodes apart.
 And closes its own pores if things get too hot.
-The electrons do the work. The film makes them take the road.
 That's the battery in your phone. Designed otherwise.
 Next time on Designed Otherwise.
