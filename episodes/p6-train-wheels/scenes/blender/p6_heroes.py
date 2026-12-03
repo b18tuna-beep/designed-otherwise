@@ -163,7 +163,7 @@ def build_h1():
         real.place(x, y, th, -drift, spin)
         ghost.place(x, y, th, 0.0, spin)
         push = 1.0 - 0.08 * p
-        place_camera(cam, (x + 0.9, y + 0.1, 0.0), 14.0 * push, 78.0, 0.0, 100.0)
+        place_camera(cam, (x + 0.9, y + 0.1, 0.0), 16.0 * push, 78.0, 0.0, 100.0)
     return update
 
 
@@ -237,10 +237,10 @@ def build_h3():
         pivot.location = (0, shift * 0.98, ZC)
         spin.rotation_euler = (0, -t * 0.9, 0)
         lit = float(smoothstep(3.3, 4.0, t))
-        PATCH.set(emit=9.0 * lit)
-        tm.set(emit=0.35 * lit)
+        PATCH.set(emit=2.2 * lit)
+        tm.set(emit=0.12 * lit)
         ell.hide_render = lit < 0.02
-        place_camera(cam, (0.05, 0.25, 0.22), 5.4 * (1.0 - 0.08 * p), 30.0, 115.0, 100.0)
+        place_camera(cam, (0.05, 0.25, 0.42), 6.5 * (1.0 - 0.08 * p), 30.0, 115.0, 100.0)
     return update
 
 
