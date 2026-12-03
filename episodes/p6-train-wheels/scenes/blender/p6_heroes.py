@@ -26,7 +26,7 @@ lights()
 cam = camera(100)
 
 RW, FL_W, FL_H, TREAD = 0.40, 0.06, 0.07, 0.30   # wheel radius, flange width and height, tread width
-INNER = 0.52                                     # wheel inner (flange) face from the track centre
+INNER = 0.48                                     # wheel inner (flange) face from the track centre
 RAIL_IN, RAIL_W, RAIL_H = 0.68, 0.14, 0.14       # rail inner face from the centre, head width, height
 SLOPE = 1.0 / 20.0
 ZC = RAIL_H + RW - 0.008                         # wheel centre height
@@ -55,13 +55,21 @@ def empty(name, loc=(0, 0, 0)):
     return e
 
 
-def wheel_mesh(name, mat, dish=0.05):
+def wheel_mesh(name, mat, dish=0.05, tread_mat=None):
     r_end = RW - (TREAD - 0.02) * SLOPE
+    W = FL_W + TREAD
     segs = [[(0, 0), (RW + FL_H, 0)], [(RW + FL_H, 0), (RW + FL_H, FL_W)], [(RW + FL_H, FL_W), (RW, FL_W + 0.02)],
-            [(RW, FL_W + 0.02), (r_end, FL_W + TREAD)], [(r_end, FL_W + TREAD), (0.3, FL_W + TREAD)],
-            [(0.3, FL_W + TREAD), (0.26, FL_W + TREAD - dish)], [(0.26, FL_W + TREAD - dish), (0, FL_W + TREAD - dish)]]
+            [(RW, FL_W + 0.02), (r_end, W)], [(r_end, W), (0.3, W)],
+            [(0.3, W), (0.26, W - dish)], [(0.26, W - dish), (0.07, W - dish)], [(0.07, W - dish), (0.07, W - dish + 0.05)],
+            [(0.07, W - dish + 0.05), (0.0, W - dish + 0.05)]]
     V, F = revolve(segs, 72)
-    return put(make_obj(name, V, F, [mat.m], smooth=True), mat)
+    ob = make_obj(name, V, F, [mat.m] + ([tread_mat.m] if tread_mat else []), smooth=True)
+    if tread_mat:
+        per = 72
+        for k, poly in enumerate(ob.data.polygons):
+            seg = k // per
+            poly.material_index = 1 if seg in (1, 2, 3) else 0
+    return ob
 
 
 class Wheelset:
@@ -76,8 +84,8 @@ class Wheelset:
             m.parent = spin
             m.rotation_euler = (-math.pi / 2 if side > 0 else math.pi / 2, 0, 0)
             if spokes:
-                for k in range(3):
-                    sp = put(box("%s_sp%d%d" % (tag, side, k), -0.24, 0.24, -0.012, 0.012, -0.025, 0.025), DIM)
+                for k in range(6):
+                    sp = put(box("%s_sp%d%d" % (tag, side, k), 0.08, 0.24, -0.012, 0.012, -0.025, 0.025), DIM)
                     sp.parent = spin
                     sp.rotation_euler = (0, k * math.pi / 3, 0)
                     sp.location = (0, side * (FL_W + TREAD - 0.045), 0)
@@ -143,7 +151,7 @@ def build_h1():
     sleepers(trk, np.arange(-11.5, 15.5, 0.85), GRIDM)
     real = Wheelset("real", CHALK)
     ghost = Wheelset("ghost", GHOST, spokes=False)
-    D_MAX = 0.085
+    D_MAX = 0.12
 
     def update(vf, f):
         p = (vf - 1) / (MODES["h1"] - 1)
@@ -155,13 +163,12 @@ def build_h1():
         real.place(x, y, th, -drift, spin)
         ghost.place(x, y, th, 0.0, spin)
         push = 1.0 - 0.08 * p
-        fx = 0.55 * x + 1.2
-        place_camera(cam, (fx, 0.55 * y + 0.2, 0.0), 29.0 * push, 78.0, 0.0, 100.0)
+        place_camera(cam, (x + 0.9, y + 0.1, 0.0), 14.0 * push, 78.0, 0.0, 100.0)
     return update
 
 
 # ------------------------------------------------------------------ H2: weave plan
-LAM, AMP = 6.2, 0.34
+LAM, AMP = 3.4, 0.30
 
 
 def build_h2():
@@ -193,7 +200,7 @@ def build_h2():
         trace.data.vertices.foreach_set("co", V.reshape(-1))
         trace.data.update()
         # locked camera, then a slow pull back (max 8 percent) so the pattern grows
-        place_camera(cam, (x - 2.2, 0.0, 0.0), 29.0 * (1.0 + 0.08 * max(0.0, (p - 0.25) / 0.75)), 82.0, 0.0, 100.0)
+        place_camera(cam, (x - 1.3, 0.0, 0.0), 15.0 * (1.0 + 0.08 * max(0.0, (p - 0.25) / 0.75)), 82.0, 0.0, 100.0)
     return update
 
 
@@ -201,39 +208,39 @@ def build_h2():
 def build_h3():
     xs = np.arange(-6, 6.01, 0.25)
     ribbon("rail", [(x, RAIL_IN - INNER + RAIL_W / 2) for x in xs], RAIL_W / 2, RAIL_H, DIM)
-    dm = Mat("wheel3", mixhex(T["grid"], T["muted"], 0.7), alt=T["chalk"])
+    dm = Mat("wheel3", mixhex(T["grid"], T["muted"], 0.7))
+    tm = Mat("tread3", mixhex(T["muted"], T["chalk"], 0.55), emit_color=T["chalk"])
+    tm.set(emit=0.0)
     pivot = empty("piv", (0, 0, ZC))
     spin = empty("spin")
     spin.parent = pivot
-    m = wheel_mesh("w", dm)
+    m = wheel_mesh("w", dm, tread_mat=tm)
     m.parent = spin
     m.rotation_euler = (-math.pi / 2, 0, 0)
-    for k in range(3):
-        sp = put(box("sp%d" % k, -0.24, 0.24, -0.012, 0.012, -0.025, 0.025), GRIDM)
+    for k in range(6):
+        sp = put(box("sp%d" % k, 0.08, 0.24, -0.012, 0.012, -0.025, 0.025), GRIDM)
         sp.parent = spin
         sp.rotation_euler = (0, k * math.pi / 3, 0)
         sp.location = (0, FL_W + TREAD - 0.045, 0)
     for i, x in enumerate(np.arange(-5.5, 6, 0.85)):
-        s2 = put(box("sl%d" % i, x - 0.085, x + 0.085, -1.0, 1.4, 0.0, 0.05), GRIDM)
-    # contact ellipse: flat disc on the rail head under the tread
-    bpy.ops.mesh.primitive_circle_add(vertices=48, radius=1.0, fill_type="NGON", location=(0, RAIL_IN - INNER + RAIL_W / 2, RAIL_H + 0.002))
+        put(box("sl%d" % i, x - 0.085, x + 0.085, -1.0, 1.4, 0.0, 0.05), GRIDM)
+    bpy.ops.mesh.primitive_circle_add(vertices=48, radius=1.0, fill_type="NGON", location=(0.06, RAIL_IN - INNER + RAIL_W / 2, RAIL_H + 0.003))
     ell = bpy.context.object
-    ell.scale = (0.11, 0.065, 1.0)
+    ell.scale = (0.2, 0.075, 1.0)
     put(ell, PATCH)
-    gap0 = RAIL_IN - INNER - FL_W                    # flange outer face to rail inner face (0.10)
+    gap0 = RAIL_IN - INNER - FL_W
 
     def update(vf, f):
         p = (vf - 1) / (MODES["h3"] - 1)
         t = p * MODES["h3"] / 30.0
-        # first 2.5 s: the flange rides against the rail head (S14), then it eases away as the patch lights (S32)
-        shift = gap0 * (1.0 - 0.0) * (1.0 - float(smoothstep(2.3, 3.1, t))) + 0.0
+        shift = gap0 * (1.0 - float(smoothstep(2.3, 3.1, t)))
         pivot.location = (0, shift * 0.98, ZC)
         spin.rotation_euler = (0, -t * 0.9, 0)
-        lit = float(smoothstep(3.5, 4.2, t))
-        PATCH.set(emit=6.0 * lit)
-        dm.set(mix=0.0)
+        lit = float(smoothstep(3.3, 4.0, t))
+        PATCH.set(emit=9.0 * lit)
+        tm.set(emit=0.35 * lit)
         ell.hide_render = lit < 0.02
-        place_camera(cam, (0.0, 0.3, 0.42), 7.6 * (1.0 - 0.08 * p), 15.0, 150.0, 100.0)
+        place_camera(cam, (0.05, 0.25, 0.22), 5.4 * (1.0 - 0.08 * p), 30.0, 115.0, 100.0)
     return update
 
 
