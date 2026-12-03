@@ -1,8 +1,8 @@
 [
  {
-  "file": "Dreamscape - Density & Time.mp3",
+  "file": "Long Exposure - Suno.mp3",
   "from_s": 0,
-  "note": "calm cold open; eases out before the sting"
+  "note": "hook bed, calm; swapped in for Dreamscape (QA 1: bright, >2k -13 dB, peak 2-4k -7.9 dB); measured >2k -30.6 dB"
  },
  {
   "file": "Workbench II - Suno.mp3",
@@ -12,27 +12,22 @@
  {
   "file": "Take It Apart - Suno.mp3",
   "from_s": 93.89,
-  "note": "v2 cone (S16)"
- },
- {
-  "file": "Long Exposure - Suno.mp3",
-  "from_s": 217.43,
-  "note": "v3 maths and history (S40)"
+  "note": "v2 cone and v3 maths, one bed to the weave (S16 to S56); 196 s fits the 215 s track, no loop"
  },
  {
   "file": "Wrong Turn - Suno.mp3",
   "from_s": 290.85,
-  "note": "weave numbers and hunting (S57); the only tension bed, ear-check in QA"
+  "note": "weave numbers and hunting (S57); QA 1: dark, fine"
  },
  {
   "file": "Under the Hood - Suno.mp3",
   "from_s": 334.31,
-  "note": "v4 compromise (S65); plan cue said 345 s, snapped to the scene start"
+  "note": "v4 compromise (S65)"
  },
  {
-  "file": "The Click - Suno.mp3",
+  "file": "Kitchen Table Hymn - Suno.mp3",
   "from_s": 395.87,
-  "note": "v5 worn wheel (S80)"
+  "note": "v5 worn wheel (S80); swapped in for The Click (QA 1: >2k -16 dB, peak -4.7 dB); measured >2k -29.1 dB; P5 track repeat, no darker non-P5 reveal bed exists"
  },
  {
   "file": "How It Was Made - Suno.mp3",

@@ -13,7 +13,7 @@ export type P = [number, number];
 export const sig = createSignal;
 export const ease = easeInOutCubic;
 export const M = C.muted;
-export const TAGS6 = ['v0  CYLINDER', 'v1  FLANGE', 'v2  CONE', 'v3  MATHS', 'v4  COMPROMISE TAPER', 'v5  PROFILE'];
+export const TAGS6 = ['v0  CYLINDER', 'v1  FLANGE', 'v2  CONE', 'v3  MATHS', 'v4  COMPROMISE', 'v5  PROFILE'];
 export const CARDS = new Set(['S01', 'S10', 'S16', 'S40', 'S65', 'S80', 'S95']);
 export const NAMES = new Set(['S36', 'S44', 'S48', 'S53', 'S72', 'S85', 'S88']);
 
@@ -51,7 +51,7 @@ const NUM = /^(\d|UNDER 1|v\d)|( MM| KM| LB|KM\/H|%|PER SECOND|YEARS)/;
 // version tag stack (top left): newest in chalk, older versions muted beneath
 export const TagStack = ({tags}: {tags: string[]}) => (
   <Node>
-    {tags.map((t, i) => <Mono text={t} x={-864} y={-452 + 42 * i} size={TY.small_label} color={i === 0 ? C.chalk : M} offset={[-1, 0]} />)}
+    {tags.map((t, i) => <Mono text={t.replace(/ TAPER/, '')} x={-864} y={-452 + 42 * i} size={TY.small_label} color={i === 0 ? C.chalk : M} offset={[-1, 0]} />)}
   </Node>
 );
 
