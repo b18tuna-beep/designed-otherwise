@@ -16,11 +16,11 @@ const ov: Record<string, () => Tpl> = {
     <Lab text="HEAT" x={P[0] + 250} y={P[1] + 185} size={TY.small_label} color={C.chalk} opacity={g} />
     <Node opacity={sq}>{[-1, 0, 1].map(k => <Line points={[[P[0] + 150, P[1] - 60 + k * 36], [P[0] + 230, P[1] - 80 + k * 56]]} stroke={C.chalk} lineWidth={LW.structure} lineCap="round" />)}</Node></Node>,
     ambient: function* () { yield* waitFor(cue('S14', 0)); yield* g(1, 0.8, ease); yield* waitFor(Math.max(0, cue('S14', 1) - cue('S14', 0) - 0.8)); yield* sq(1, 0.4); yield* waitFor(Math.max(0, dur('S14') - cue('S14', 1) - 1.6)); yield* all2(g, 0); }}; },
-  S23: () => { const d = sig(0); const [a, b] = HeroPos.H1wheels; return {base: <Node>
+  S23: () => { const d = sig(0); const [a, b] = HeroPos.H1wheels; return {tx: 560, base: <Node>
     <Ln pts={[a, b]} p={d} w={LW.emphasis} />
     <Circle x={a[0]} y={a[1]} size={70} stroke={C.chalk} lineWidth={LW.emphasis} end={d} /><Circle x={b[0]} y={b[1]} size={110} stroke={C.chalk} lineWidth={LW.emphasis} end={d} /></Node>, ambient: function* () { yield* waitFor(at('S23', 0)); yield* d(1, 1.0, ease); }}; },
-  S33: () => { const p = sig(0); const P = HeroPos.H3contact; return {base: <Circle x={P[0]} y={P[1]} size={() => 120 + 30 * Math.sin(p() * Math.PI)} stroke={C.chalk} lineWidth={LW.emphasis} />, ambient: function* () { yield* waitFor(at('S33', 0)); yield* p(1, 0.8, ease); }}; },
-  S43: () => { const b = sig(0); return {base: <Node opacity={b}><Line points={[[-880, -165], [-880, -150], [220, -150], [220, -165]]} stroke={C.chalk} lineWidth={LW.emphasis} /><Lab text="ONE CYCLE" x={-330} y={-215} size={TY.small_label} /></Node>, ambient: function* () { yield* waitFor(at('S43', 0)); yield* b(1, 0.6, ease); }}; },
+  S33: () => { const p = sig(0); const P = HeroPos.H3patch; return {tx: -560, base: <Circle x={P[0]} y={P[1]} size={() => 120 + 30 * Math.sin(p() * Math.PI)} stroke={C.chalk} lineWidth={LW.emphasis} />, ambient: function* () { yield* waitFor(at('S33', 0)); yield* p(1, 0.8, ease); }}; },
+  S43: () => { const b = sig(0); return {base: <Node opacity={b}><Line points={[[-400, -320], [-400, -305], [700, -305], [700, -320]]} stroke={C.chalk} lineWidth={LW.emphasis} /><Lab text="ONE CYCLE" x={150} y={-365} size={TY.small_label} /></Node>, ambient: function* () { yield* waitFor(at('S43', 0)); yield* b(1, 0.6, ease); }}; },
   S101: () => ({noTags: true, base: <Node />}),
 };
 function* all2(s: any, v: number) { yield* s(v, 0.8, ease); }

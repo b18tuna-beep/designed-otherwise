@@ -63,7 +63,7 @@ const style = (t: string, id: string, i: number, y: number) => {
   return <Lab text={t} y={y} />;
 };
 
-export interface Tpl {base?: any; ambient?: () => any; keep?: boolean; y0?: number; hide?: boolean; steps?: any[]; noText?: boolean; noTags?: boolean}
+export interface Tpl {base?: any; ambient?: () => any; keep?: boolean; y0?: number; hide?: boolean; steps?: any[]; noText?: boolean; noTags?: boolean; tx?: number}
 
 // build one scene: template drawing (optional) + tag stack + text items revealed at the cues
 export const buildScene = (id: string, tpl: Tpl = {}): Built => {
@@ -81,6 +81,6 @@ export const buildScene = (id: string, tpl: Tpl = {}): Built => {
       {!CARDS.has(id) && !tpl.noTags && tags.length ? <TagStack tags={tags} /> : null}
     </Node>
   );
-  const steps = tpl.steps ?? (tpl.noText ? [] : groups.map(g => <Node>{g}</Node>));
+  const steps = tpl.steps ?? (tpl.noText ? [] : groups.map(g => <Node x={tpl.tx ?? 0}>{g}</Node>));
   return {base, steps, ambient: tpl.ambient, drift: tpl.keep === false ? false : undefined};
 };
