@@ -72,7 +72,7 @@ export const buildScene = (id: string, tpl: Tpl = {}): Built => {
   const nCue = Math.max(1, (m.cues ?? []).length);
   const groups: any[][] = Array.from({length: nCue}, () => []);
   const lines = texts.length;
-  const y0 = tpl.y0 ?? (NAMES.has(id) ? 0 : 440 - 64 * Math.max(0, lines - 1));
+  const y0 = NAMES.has(id) ? 0 : Math.min(tpl.y0 ?? 324, 324 - 64 * Math.max(0, lines - 1));
   texts.forEach((t, i) => groups[Math.min(i, nCue - 1)].push(style(t, id, i, y0 + 64 * i)));
   const tags: string[] = m.tags ?? [];
   const base = (

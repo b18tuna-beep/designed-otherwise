@@ -71,11 +71,12 @@ export const FrontSet = ({x = 0, y = 0, s = 1, shift = 0, gx = 250, R = 130, cyl
 export const OneWheel = ({x = 0, y = 0, s = 1, p = 1, lip = LW.structure, slope = 0.14, color = C.chalk, rail = true, shiftX = 0, ghost = false, tan = 0, hollow = 0, dim = 0}: any) => {
   const prof = (): P[] => {
     const h = hollow ? v(hollow) : 0;
+    const slope_ = v(slope);
     const base: P[] = [[-110, -200], [-110, 150], [-70, 150], [-66, 112]];
     const n = 14;
     for (let i = 0; i <= n; i++) {
       const u = i / n, X = -66 + 240 * u;
-      base.push([X, 112 - slope * 240 * u + h * 38 * Math.exp(-((u - 0.45) ** 2) / 0.05)]);
+      base.push([X, 112 - slope_ * 240 * u + h * 38 * Math.exp(-((u - 0.45) ** 2) / 0.05)]);
     }
     base.push([174, -200]);
     return base;
@@ -87,7 +88,7 @@ export const OneWheel = ({x = 0, y = 0, s = 1, p = 1, lip = LW.structure, slope 
       <Line points={[[-260, 190], [320, 190]]} stroke={GRID} lineWidth={LW.emphasis} opacity={p} />
       <Line points={prof} closed stroke={color} lineWidth={LW.structure} fill={ghost ? undefined : PANEL} lineDash={ghost ? [12, 10] : undefined} end={p} lineJoin="round" />
       <Line points={lipPts} stroke={color} lineWidth={lip} end={p} />
-      <Circle x={60} y={() => 112 - slope * 126 - 2} size={16} fill={C.chalk} opacity={() => clamp(v(p) * 2 - 1)} />
+      <Circle x={60} y={() => 112 - v(slope) * 126 - 2} size={16} fill={C.chalk} opacity={() => clamp(v(p) * 2 - 1)} />
       {tan ? <Line points={[[-66, 112], [174, 112 - slope * 240 * 1.0]]} stroke={C.muted} lineWidth={LW.hairline + 1} lineDash={[10, 8]} opacity={tan} /> : null}
       {dim ? (
         <Node opacity={dim}>
