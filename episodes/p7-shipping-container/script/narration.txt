@@ -9,8 +9,6 @@ And the engineer who pressed his old employer to let go.
 Steel boxes for freight are not new.
 In nineteen forty-eight, the US Army tested a rigid, reusable steel container. It called it the Transporter.
 In late nineteen fifty-two, it fielded another, the CONEX box.
-Even earlier, a Polish engineer named Stanislas Rodowicz patented lift-off bodies for rail wagons. Around nineteen nineteen to nineteen twenty-two.
-It never entered normal service.
 Then, on the twenty-sixth of April, nineteen fifty-six, a converted tanker sailed from Newark.
 On deck, about fifty-eight truck bodies.
 That was the idea of Malcom McLean, a trucking entrepreneur from North Carolina.
@@ -21,8 +19,7 @@ Each box stayed inside its owner's system.
 So the steel box alone was not what changed shipping.
 It needed new cranes, ships, ports, trucks, trains and storage.
 And it needed agreed sizes.
-That is where this gets interesting. Because one part of the box turns out to matter more than it looks.
-Start by asking what holds it up.
+So start by asking what holds it up.
 Look at the walls. Thin, corrugated steel. About a millimeter and a half thick.
 The roof is tested with three hundred kilograms. A person's weight.
 The walls are tested for cargo pressing out from inside.
@@ -37,10 +34,7 @@ A full box takes the weight of about a hundred and ninety tonnes of boxes on top
 Nine boxes high, one under eight. Pressed down through its four bottom corners.
 In that nineteen ninety test, each corner post is known to have been tested to about eighty-six tonnes.
 That is why damage to a corner post matters so much. Buckling can seriously cut its strength.
-And it is not only for stacking.
-On a train, the box is anchored through its bottom corner openings. And pushed with twice its own weight in the shunting test.
-Lifting, stacking, anchoring. The demanding jobs all go through the corners.
-Thin walls, strong corners. So now, one corner up close.
+Thin walls, strong corners. Now, one corner up close.
 Pick one casting up. About ten kilograms.
 It has openings in its top, bottom, side and end faces.
 The top opening takes a twistlock. The others take lashings, crane hooks and other securing gear.
@@ -53,29 +47,20 @@ Because a stack of boxes from different companies only works if every corner fit
 The man who designed it was Keith Tantlinger.
 He was born in California in nineteen nineteen. A mechanical engineer who studied at Berkeley.
 In the war, he designed tooling for B-17 bombers at Douglas Aircraft.
-Later, he worked for Brown Trailers, then Sea-Land, then Fruehauf.
 Sea-Land was McLean's shipping company.
 In the nineteen fifties, at Sea-Land, he designed the corner casting. And the twistlock to go with it.
 The patent was filed on the eighth of April, nineteen fifty-eight. It was granted on the twenty-seventh of March, nineteen sixty-two. And it belonged to Sea-Land.
-He went on to hold seventy-nine patents.
 But a good design is not a standard.
 Every big shipping line had its own boxes. And several pushed their own corner designs.
 In nineteen sixty-one, an American committee settled on boxes eight feet wide, eight feet tall, and ten, twenty, thirty or forty feet long.
 The same year, ISO, the International Organization for Standardization, set up its own container committee. It first met in New York.
-Its rule: avoid proprietary and patented solutions.
-One standards scholar traced the forty foot length to railway rules.
 And that scholar writes that Sea-Land and Matson, the two biggest container lines, would not accept the committee's sizes.
 Then Congress changed the Merchant Marine Act, so those sizes got no preference.
 Vincent Grey chaired ISO's container committee in those years. He later said the international sizes matched neither Sea-Land's boxes nor Matson's.
 The corner fittings were different from theirs too.
-Even the width was a bargain.
-In nineteen sixty-three, the Dutch delegation proposed a slightly wider box. Two thousand five hundred millimeters, instead of two thousand four hundred thirty-eight. So no space would be lost.
-The difference: sixty-two millimeters.
-The eight foot width stayed, in exchange for keeping the forty foot length.
 That scholar's finding is the heart of this.
 Road limits were treated as flexible. Corner fitting compatibility was a hard requirement.
 And it was the hardest part of the fight. Tantlinger later described the process as a bitter one.
-Now the part that rests on his own memory.
 Tantlinger later recalled that by then he was at Fruehauf, and he went to his old employer.
 He wanted Sea-Land's patent released. So one fitting could be shared.
 Levinson says McLean agreed, and the industry could use Sea-Land's patents free.
@@ -87,7 +72,6 @@ So he showed half-scale models of the modified fitting.
 And at The Hague, in nineteen sixty-five, he said, the design was accepted unanimously.
 That is his account, from a lecture around nineteen eighty-two. Other sources confirm the patent was given away. Not those details.
 ISO published the Series One sizes in February nineteen sixty-eight. A second edition followed in October nineteen seventy.
-And the corner fitting standard, ISO eleven sixty-one, was first published around nineteen seventy.
 In twenty eleven, Mike Bohlman, who chaired ISO's container committee, said it plainly.
 The basic concepts that made containerization possible, and that are in today's standards, came from Keith.
 Here is what the shared corners buy you.
@@ -95,16 +79,11 @@ A twenty foot box is six thousand and fifty-eight millimeters long. A forty foot
 Put two twenties end to end, with about three inches between them, and you have one forty.
 The boxes are built slightly short of nominal, to leave room for the twistlocks.
 Below deck, boxes slide into cell guides. A ship's insurers' guide says no further external support is generally required.
-On deck, stacks more than three high get lashing rods for extra strength. And the rods take the force first.
-The standard even spread to land. Later European swap bodies came out stackable, with eight corner fittings.
-And in the nineteen nineties, a survey concluded a bigger forty-nine foot box would not pay off. The existing base of boxes, ships, cranes and trains was too big to change.
 Because every box shared the same corners and sizes, carriers on land and sea could handle each other's boxes anywhere.
 Container leasing companies appeared.
 One standards scholar says the ISO standard caused a revolution in the nineteen seventies.
 Economists who compared trade among rich countries estimated that the spread of containerization raised it by several hundred percent over twenty years.
 Not the corners alone. The whole system: ports, railways, ships.
 But the corners were the part everyone had to share.
-In nineteen seventy-two, a United Nations and maritime conference adopted the Convention for Safe Containers.
-Uniform rules, for safety and for international transport.
 So the next time something arrives at your door, think of eight small blocks of steel.
 The box existed for decades. What everyone had to agree on was the sizes and the corners.
